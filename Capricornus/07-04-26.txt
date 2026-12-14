@@ -1,0 +1,10 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Algedi	04/07/2026	98	5	43.7	15	52	23.2
+PsiCapricorni	04/07/2026	112	33	46	12	50	34.7
+ThetaCapricorni	04/07/2026	106	3	22.5	6	12	47.5
+lotaCapricorni	04/07/2026	106	53	47.7	2	30	43.2
+ZetaCapricorni	04/07/2026	112	30	59.2	3	17	10.3
+Nashira	04/07/2026	108	9	14.7	-1	6	44.6
+DenebAlgedi	04/07/2026	108	13	58.0	-3	16	59.6
+Dabih	04/07/2026	100	32	5.4	15	47	32.0
+OmegaCapricorni	04/07/2026	114	31	48.8	12	1	37.5

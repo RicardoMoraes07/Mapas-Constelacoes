@@ -1,0 +1,10 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Algedi	13/06/2026	-90	-90	-90	-90	-90	-90
+PsiCapricorni	13/06/2026	-90	-90	-90	-90	-90	-90
+ThetaCapricorni	13/06/2026	-90	-90	-90	-90	-90	-90
+IlotaCapricorni	13/06/2026	-90	-90	-90	-90	-90	-90
+ZetaCapricorni	13/06/2026	-90	-90	-90	-90	-90	-90
+Nashira	13/06/2026	-90	-90	-90	-90	-90	-90
+DenebAlgedi	13/06/2026	-90	-90	-90	-90	-90	-90
+Dabih	13/06/2026	-90	-90	-90	-90	-90	-90
+OmegaCapricorni	13/06/2026	-90	-90	-90	-90	-90	-90

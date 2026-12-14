@@ -1,0 +1,41 @@
+CORREÇÕES DE COORDENADAS — Capricornus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+Nenhum arquivo modificado: todas as coordenadas conferem com o Stellarium (diferenças menores que 0,3°, ou até 0,8° perto do horizonte).
+
+Total: 0 linha(s) corrigida(s) em 0 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-22-26.txt | Algedi | -90 -90 -90 / -90 -90 -90 -> 101 33 14.8 / 4 56 41.6 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | PsiCapricorni | -90 -90 -90 / -90 -90 -90 -> 115 45 04.0 / 2 47 44.2 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | ThetaCapricorni | -90 -90 -90 / -90 -90 -90 -> 109 49 04.4 / -4 30 56.9 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | IlotaCapricorni | -90 -90 -90 / -90 -90 -90 -> 110 53 49.6 / -8 20 43.4 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | ZetaCapricorni | -90 -90 -90 / -90 -90 -90 -> 116 29 18.2 / -7 07 40.1 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | Nashira | -90 -90 -90 / -90 -90 -90 -> 112 26 44.2 / -12 20 26.9 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | DenebAlgedi | -90 -90 -90 / -90 -90 -90 -> 112 38 57.5 / -14 04 48.0 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | Dabih | -90 -90 -90 / -90 -90 -90 -> 103 54 40.0 / 4 57 09.4 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | OmegaCapricorni | -90 -90 -90 / -90 -90 -90 -> 117 44 10.0 / 2 10 39.0 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | Algedi | -90 -90 -90 / -90 -90 -90 -> 91 21 31.0 / 38 09 05.0 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | Dabih | -90 -90 -90 / -90 -90 -90 -> 94 19 52.7 / 37 57 44.3 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | ThetaCapricorni | -90 -90 -90 / -90 -90 -90 -> 99 55 35.4 / 27 56 22.6 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | lotaCapricorni | -90 -90 -90 / -90 -90 -90 -> 100 27 37.8 / 24 03 31.7 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | ZetaCapricorni | -90 -90 -90 / -90 -90 -90 -> 106 40 22.8 / 24 13 39.7 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | Nashira | -90 -90 -90 / -90 -90 -90 -> 101 22 54.5 / 19 52 38.6 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | DenebAlgedi | -90 -90 -90 / -90 -90 -90 -> 101 16 48.0 / 18 08 02.8 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | PsiCapricorni | -90 -90 -90 / -90 -90 -90 -> 108 16 51.6 / 33 49 09.8 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-28-26.txt | OmegaCapricorni | -90 -90 -90 / -90 -90 -90 -> 110 24 03.6 / 32 42 52.9 | constelação ausente da aba 28/07 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Algedi | -90 -90 -90 / -90 -90 -90 -> 83 42 32.8 / 57 42 59.4 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Dabih | -90 -90 -90 / -90 -90 -90 -> 88 05 01.0 / 57 32 25.1 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ThetaCapricorni | -90 -90 -90 / -90 -90 -90 -> 95 13 53.8 / 47 21 04.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | lotaCapricorni | -90 -90 -90 / -90 -90 -90 -> 95 35 57.5 / 43 26 44.9 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ZetaCapricorni | -90 -90 -90 / -90 -90 -90 -> 103 23 02.8 / 43 09 05.8 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Nashira | -90 -90 -90 / -90 -90 -90 -> 96 24 26.6 / 39 12 56.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | DenebAlgedi | -90 -90 -90 / -90 -90 -90 -> 96 09 09.4 / 37 28 40.1 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | PsiCapricorni | -90 -90 -90 / -90 -90 -90 -> 107 13 58.1 / 52 30 21.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | OmegaCapricorni | -90 -90 -90 / -90 -90 -90 -> 109 48 06.8 / 51 08 53.5 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+
+Total: 27 linha(s) preenchida(s) em 3 arquivo(s).
