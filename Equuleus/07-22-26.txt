@@ -1,0 +1,5 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Kitalpha	22/07/2026	79	32	14.3	13	23	19.4
+GammaEquulei	22/07/2026	74	21	35.8	12	53	05.9
+DeltaEquulei	22/07/2026	74	52	00.7	11	59	25.4
+BetaEquulei	22/07/2026	78	40	19.7	11	12	15.4

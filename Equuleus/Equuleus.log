@@ -1,0 +1,153 @@
+LOG DA CONSTELAÇÃO: Equuleus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Equuleus   |   Arquivos gerados: 31  (17 com dados da planilha, 14 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Equuleus' (52 linhas), 'Equuleus ' (14 linhas), 'Equules' (4 linhas)  -> padronizado como 'Equuleus' / pasta 'Equuleus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Equuleus. Lista de estrelas copiada do dia 10/07/2026: Kitalpha, GammaEquulei, DeltaEquulei, BetaEquulei
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Equuleus. Lista de estrelas copiada do dia 15/08/2026: GammaEquulei, DeltaEquulei, BetaEquulei, Kitalpha
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   '6Equulei' aparece só em 2 de 17 dias: 16/07/2026, 25/07/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 187 BetaEquulei: Alt(sec): segundos com 2 casas decimais ('07.60') — esperado 1
+      - linha 189 GammaEquulei: Alt(sec): segundos com 2 casas decimais ('01.50') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 172 GammaEquulei: Az(sec): segundos com 2 casas decimais ('04.70') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 125 Kitalpha: Az(sec): célula convertida pelo Excel em data (13/02/2026) -> reconstruída como '13.2'
+      linha 125 Kitalpha: [83 | 34 | 13/02/2026 | 2 | 14 | 58.4] -> [83 | 34 | 13.2 | 2 | 14 | 58.4]
+      linha 126 GammaEquulei: Az(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 126 GammaEquulei: [78 | 30 | 30/08/2026 | 1 | 56 | 00.0] -> [78 | 30 | 30.8 | 1 | 56 | 00.0]
+      linha 127 DeltaEquulei: [78 | 57 | 45.3 | 1 | 0 | 45.9] -> [78 | 57 | 45.3 | 1 | 0 | 45.9]
+      linha 128 BetaEquulei: Az(sec): célula convertida pelo Excel em data (30/01/2026) -> reconstruída como '30.1'
+      linha 128 BetaEquulei: [82 | 39 | 30/01/2026 | 0 | 4 | 50.0] -> [82 | 39 | 30.1 | 0 | 4 | 50.0]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 184 GammaEquulei: [77 | 31 | 33.5 | 04 | 49 | 17.7] -> [77 | 31 | 33.5 | 04 | 49 | 17.7]
+      linha 185 DeltaEquulei: [77 | 59 | 24.9 | 03 | 55 | 48.6] -> [77 | 59 | 24.9 | 03 | 55 | 48.6]
+      linha 186 BetaEquulei: [81 | 41 | 58.4 | 03 | 03 | 38.6] -> [81 | 41 | 58.4 | 03 | 03 | 38.6]
+      linha 187 Kitalpha: [82 | 35 | 59.5 | 05 | 10 | 13.9] -> [82 | 35 | 59.5 | 05 | 10 | 13.9]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 457 Kitalpha: Az(sec): célula convertida pelo Excel em data (15/08/2026) -> reconstruída como '15.8'
+      linha 457 Kitalpha: [81 | 35 | 15/08/2026 | 7 | 56 | 36.3] -> [81 | 35 | 15.8 | 7 | 56 | 36.3]
+      linha 458 BetaEquulei: [80 | 42 | 03.0 | 5 | 47 | 42.8] -> [80 | 42 | 03.0 | 5 | 47 | 42.8]
+      linha 459 DeltaEquulei: [76 | 58 | 04.3" | 6 | 38 | 41.0] -> [76 | 58 | 04.3 | 6 | 38 | 41.0]
+      linha 460 GammaEquulei: [76 | 29 | 26.0 | 7 | 32 | 31.6] -> [76 | 29 | 26.0 | 7 | 32 | 31.6]
+      linha 461 6Equulei: [76 | 34 | 58.8 | 7 | 31 | 46.9] -> [76 | 34 | 58.8 | 7 | 31 | 46.9]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 446 Kitalpha: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 446 Kitalpha: Alt(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 446 Kitalpha: [80 | 35 | 18/09/2026 | 10 | 39 | 10/09/2026] -> [80 | 35 | 18.9 | 10 | 39 | 10.9]
+      linha 447 BetaEquulei: Alt(sec): célula convertida pelo Excel em data (03/05/2026) -> reconstruída como '3.5'
+      linha 447 BetaEquulei: [79 | 42 | 41.2 | 8 | 29 | 03/05/2026] -> [79 | 42 | 41.2 | 8 | 29 | 3.5]
+      linha 448 DeltaEquulei: Alt(sec): célula convertida pelo Excel em data (26/02/2026) -> reconstruída como '26.2'
+      linha 448 DeltaEquulei: [75 | 56 | 51.0 | 9 | 18 | 26/02/2026] -> [75 | 56 | 51.0 | 9 | 18 | 26.2]
+      linha 449 GammaEquulei: Alt(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 449 GammaEquulei: [75 | 27 | 25.0 | 10 | 12 | 17/08/2026] -> [75 | 27 | 25.0 | 10 | 12 | 17.8]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 184 GammaEquulei: [74 | 21 | 35.8 | 12 | 53 | 05.9] -> [74 | 21 | 35.8 | 12 | 53 | 05.9]
+      linha 185 DeltaEquulei: [74 | 52 | 00.7 | 11 | 59 | 25.4] -> [74 | 52 | 00.7 | 11 | 59 | 25.4]
+      linha 186 BetaEquulei: [78 | 40 | 19.7 | 11 | 12 | 15.4] -> [78 | 40 | 19.7 | 11 | 12 | 15.4]
+      linha 187 Kitalpha: [79 | 32 | 14.3 | 13 | 23 | 19.4] -> [79 | 32 | 14.3 | 13 | 23 | 19.4]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 457 Kitalpha: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 457 Kitalpha: [78 | 25 | 12/02/2026 | 16 | 9 | 40.7] -> [78 | 25 | 12.2 | 16 | 9 | 40.7]
+      linha 458 BetaEquulei: Az(sec): célula convertida pelo Excel em data (10/03/2026) -> reconstruída como '10.3'
+      linha 458 BetaEquulei: [77 | 34 | 10/03/2026 | 13 | 57 | 54.6] -> [77 | 34 | 10.3 | 13 | 57 | 54.6]
+      linha 459 DeltaEquulei: [73 | 42 | 43.2 | 14 | 42 | 16.0] -> [73 | 42 | 43.2 | 14 | 42 | 16.0]
+      linha 460 GammaEquulei: [73 | 11 | 07.7" | 15 | 35 | 33.6] -> [73 | 11 | 07.7 | 15 | 35 | 33.6]
+      linha 461 6Equulei: [73 | 16 | 51.8 | 15 | 35 | 01.3"] -> [73 | 16 | 51.8 | 15 | 35 | 01.3]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 186 Kitalpha: [77 | 18 | 51.1 | 18 | 48 | 54.6] -> [77 | 18 | 51.1 | 18 | 48 | 54.6]
+      linha 187 BetaEquulei: Az(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 187 BetaEquulei: [76 | 28 | 30/09/2026 | 16 | 36 | 07.60] -> [76 | 28 | 30.9 | 16 | 36 | 07.60]
+      linha 188 DeltaEquulei: Az(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 188 DeltaEquulei: [72 | 33 | 28/03/2026 | 17 | 17 | 57.5] -> [72 | 33 | 28.3 | 17 | 17 | 57.5]
+      linha 189 GammaEquulei: [72 | 0 | 39.7 | 18 | 11 | 01.50] -> [72 | 0 | 39.7 | 18 | 11 | 01.50]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 184 GammaEquulei: [70 | 44 | 42.4 | 20 | 52 | 33.8] -> [70 | 44 | 42.4 | 20 | 52 | 33.8]
+      linha 185 DeltaEquulei: [71 | 18 | 57.9 | 20 | 00 | 07.1] -> [71 | 18 | 57.9 | 20 | 00 | 07.1]
+      linha 186 BetaEquulei: [75 | 18 | 17.8 | 19 | 21 | 34.9] -> [75 | 18 | 17.8 | 19 | 21 | 34.9]
+      linha 187 Kitalpha: [76 | 07 | 43.7 | 21 | 34 | 40.3] -> [76 | 07 | 43.7 | 21 | 34 | 40.3]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 183 GammaEquulei: [69 | 22 | 13.6 | 23 | 31 | 41.4] -> [69 | 22 | 13.6 | 23 | 31 | 41.4]
+      linha 184 DeltaEquulei: [69 | 58 | 11.2 | 22 | 39 | 50.5] -> [69 | 58 | 11.2 | 22 | 39 | 50.5]
+      linha 185 BetaEquulei: [74 | 02 | 32.3 | 22 | 05 | 02.2] -> [74 | 02 | 32.3 | 22 | 05 | 02.2]
+      linha 186 Kitalpha: [74 | 50 | 48.4 | 24 | 18 | 49.1] -> [74 | 50 | 48.4 | 24 | 18 | 49.1]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 180 GammaEquulei: [67 | 59 | 19.8 | 26 | 06 | 46.3] -> [67 | 59 | 19.8 | 26 | 06 | 46.3]
+      linha 181 DeltaEquulei: [68 | 37 | 04.6 | 25 | 15 | 30.9] -> [68 | 37 | 04.6 | 25 | 15 | 30.9]
+      linha 182 BetaEquulei: [72 | 46 | 58.6 | 24 | 44 | 18.9] -> [72 | 46 | 58.6 | 24 | 44 | 18.9]
+      linha 183 Kitalpha: [73 | 34 | 11.9 | 26 | 58 | 44.7] -> [73 | 34 | 11.9 | 26 | 58 | 44.7]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 181 GammaEquulei: [66 | 28 | 43.0 | 28 | 41 | 20.3] -> [66 | 28 | 43.0 | 28 | 41 | 20.3]
+      linha 182 DeltaEquulei: [67 | 08 | 33.2 | 27 | 50 | 47.2] -> [67 | 08 | 33.2 | 27 | 50 | 47.2]
+      linha 183 BetaEquulei: [71 | 24 | 47.9 | 27 | 23 | 48.0] -> [71 | 24 | 47.9 | 27 | 23 | 48.0]
+      linha 184 Kitalpha: [72 | 10 | 37.4 | 29 | 38 | 57.6] -> [72 | 10 | 37.4 | 29 | 38 | 57.6]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 181 GammaEquulei: [64 | 53 | 00.2 | 31 | 13 | 32.2] -> [64 | 53 | 00.2 | 31 | 13 | 32.2]
+      linha 182 DeltaEquulei: [65 | 35 | 10.0 | 30 | 23 | 46.9] -> [65 | 35 | 10.0 | 30 | 23 | 46.9]
+      linha 183 BetaEquulei: [69 | 58 | 27.4 | 30 | 01 | 21.3] -> [69 | 58 | 27.4 | 30 | 01 | 21.3]
+      linha 184 Kitalpha: [70 | 42 | 39.7 | 32 | 17 | 13.4] -> [70 | 42 | 39.7 | 32 | 17 | 13.4]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 172 GammaEquulei: [63 | 8 | 04.70 | 33 | 43 | 51.8] -> [63 | 8 | 04.70 | 33 | 43 | 51.8]
+      linha 173 DeltaEquulei: [63 | 52 | 55.4 | 32 | 54 | 59.3] -> [63 | 52 | 55.4 | 32 | 54 | 59.3]
+      linha 174 BetaEquulei: Az(sec): célula convertida pelo Excel em data (09/10/2026) -> reconstruída como '9.1'
+      linha 174 BetaEquulei: [68 | 24 | 09/10/2026 | 32 | 37 | 43.6] -> [68 | 24 | 9.1 | 32 | 37 | 43.6]
+      linha 175 Kitalpha: Az(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 175 Kitalpha: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 175 Kitalpha: [69 | 6 | 17/06/2026 | 34 | 54 | 29/05/2026] -> [69 | 6 | 17.6 | 34 | 54 | 29.5]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 171 GammaEquulei: [59 | 16 | 18.5 | 38 | 38 | 52.4] -> [59 | 16 | 18.5 | 38 | 38 | 52.4]
+      linha 172 DeltaEquulei: [60 | 07 | 29.5 | 37 | 52 | 15.1] -> [60 | 07 | 29.5 | 37 | 52 | 15.1]
+      linha 173 BetaEquulei: [64 | 56 | 53.1 | 37 | 46 | 47.8] -> [64 | 56 | 53.1 | 37 | 46 | 47.8]
+      linha 174 Kitalpha: [65 | 33 | 33.1 | 40 | 04 | 57.9] -> [65 | 33 | 33.1 | 40 | 04 | 57.9]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 168 GammaEquulei: [57 | 04 | 42.7 | 41 | 02 | 20.0] -> [57 | 04 | 42.7 | 41 | 02 | 20.0]
+      linha 169 DeltaEquulei: [57 | 59 | 42.2 | 40 | 17 | 03.9] -> [57 | 59 | 42.2 | 40 | 17 | 03.9]
+      linha 170 BetaEquulei: [62 | 59 | 29.7 | 40 | 18 | 30.5] -> [62 | 59 | 29.7 | 40 | 18 | 30.5]
+      linha 171 Kitalpha: [63 | 32 | 23.3 | 42 | 37 | 25.8] -> [63 | 32 | 23.3 | 42 | 37 | 25.8]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 191 GammaEquulei: [54 | 42 | 22.6 | 43 | 21 | 17.7] -> [54 | 42 | 22.6 | 43 | 21 | 17.7]
+      linha 192 DeltaEquulei: [55 | 41 | 37.0 | 42 | 37 | 33.9] -> [55 | 41 | 37.0 | 42 | 37 | 33.9]
+      linha 193 BetaEquulei: [60 | 52 | 32.1 | 42 | 46 | 35.9] -> [60 | 52 | 32.1 | 42 | 46 | 35.9]
+      linha 194 Kitalpha: [61 | 20 | 45.7 | 45 | 06 | 14.0] -> [61 | 20 | 45.7 | 45 | 06 | 14.0]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 190 GammaEquulei: [52 | 07 | 06.3 | 45 | 36 | 17.3] -> [52 | 07 | 06.3 | 45 | 36 | 17.3]
+      linha 191 DeltaEquulei: [53 | 11 | 06.1 | 44 | 54 | 19.9] -> [53 | 11 | 06.1 | 44 | 54 | 19.9]
+      linha 192 BetaEquulei: [58 | 33 | 50.2 | 45 | 11 | 46.1] -> [58 | 33 | 50.2 | 45 | 11 | 46.1]
+      linha 193 Kitalpha: [58 | 56 | 14.7 | 47 | 32 | 01.4] -> [58 | 56 | 14.7 | 47 | 32 | 01.4]

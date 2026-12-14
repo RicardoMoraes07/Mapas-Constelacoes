@@ -1,0 +1,5 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Kitalpha	01/07/2026	-90	-90	-90	-90	-90	-90
+GammaEquulei	01/07/2026	-90	-90	-90	-90	-90	-90
+DeltaEquulei	01/07/2026	-90	-90	-90	-90	-90	-90
+BetaEquulei	01/07/2026	-90	-90	-90	-90	-90	-90
