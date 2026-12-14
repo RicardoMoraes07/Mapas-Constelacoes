@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaDoradus	31/07/2026	-90	-90	-90	-90	-90	-90
+GammaDoradus	31/07/2026	-90	-90	-90	-90	-90	-90
+BetaDoradus	31/07/2026	-90	-90	-90	-90	-90	-90
+DeltaDoradus	31/07/2026	-90	-90	-90	-90	-90	-90
+36Doradus	31/07/2026	-90	-90	-90	-90	-90	-90

@@ -1,0 +1,20 @@
+CORREÇÕES DE COORDENADAS — Dorado
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-22-26.txt | AlphaDoradus | 205 14 11.8 / -05 55 31.3 -> 198 30 31.4 / -11 09 53.3 | desvio de 8.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | GammaDoradus | 205 43 08.5 / -10 21 26.9 -> 197 56 38.4 / -15 35 18.8 | desvio de 9.2° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | BetaDoradus | 204 17 05.9 / 04 42 58.8 -> 199 59 20.9 / -0 00 54.9 | desvio de 6.4° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | DeltaDoradus | 202 06 42.8 / 07 25 32.5 -> 198 29 48.3 / 2 47 30.5 | desvio de 5.9° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | 36Doradus | 204 56 35.6 / 07 02 29.3 -> 201 08 53.1 / 1 50 52.1 | desvio de 6.4° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+
+Total: 5 linha(s) corrigida(s) em 1 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-04-26.txt | AlphaDoradus | (estrela ausente no arquivo) -> 206 25 11.3 / -4 39 37.8 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+06-04-26.txt | GammaDoradus | (estrela ausente no arquivo) -> 207 05 52.8 / -9 06 41.4 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+
+Total: 2 linha(s) preenchida(s) em 1 arquivo(s).
