@@ -1,0 +1,734 @@
+LOG DA CONSTELAÇÃO: Draco
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Draco   |   Arquivos gerados: 31  (31 com dados da planilha, 0 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Draco' (462 linhas)  -> padronizado como 'Draco' / pasta 'Draco'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   Nenhum — a constelação aparece em todos os dias.
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'ChiDraconis' (12 dia(s)) e 'ChiDraconisA' (18 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'ChiDraconis': 13/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 18/08/2026
+        'ChiDraconisA': 01/06/2026, 07/06/2026, 10/06/2026, 16/06/2026, 22/06/2026, 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+   'EpsilonDraconis' (13 dia(s)) e 'EpsilonDraconisB' (17 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'EpsilonDraconis': 13/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 06/08/2026, 18/08/2026
+        'EpsilonDraconisB': 01/06/2026, 07/06/2026, 10/06/2026, 16/06/2026, 22/06/2026, 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+   'KappaDraconis' (26 dia(s)) e 'KapparDraconis' (5 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'KappaDraconis': 01/06/2026, 04/06/2026, 10/06/2026, 19/06/2026, 25/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 18/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'KapparDraconis': 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 01/07/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   '2Draconis' aparece só em 7 de 31 dias: 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 07/07/2026, 16/07/2026, 25/07/2026
+   'Altais' ausente em 1 de 31 dias: 04/06/2026
+   'ChiDraconis' aparece só em 12 de 31 dias: 13/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 18/08/2026
+   'ChiDraconisA' ausente em 13 de 31 dias: 04/06/2026, 13/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 18/08/2026
+   'Eltanin' ausente em 1 de 31 dias: 04/06/2026
+   'EpsilonDraconis' aparece só em 13 de 31 dias: 13/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 06/08/2026, 18/08/2026
+   'EpsilonDraconisB' ausente em 14 de 31 dias: 04/06/2026, 13/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 06/08/2026, 18/08/2026
+   'Giausar' ausente em 1 de 31 dias: 18/08/2026
+   'Glausar' aparece só em 1 de 31 dias: 18/08/2026
+   'Grumium' ausente em 1 de 31 dias: 04/06/2026
+   'KappaDraconis' ausente em 5 de 31 dias: 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 01/07/2026
+   'KapparDraconis' aparece só em 5 de 31 dias: 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 01/07/2026
+   'NuDraconis' ausente em 1 de 31 dias: 04/06/2026
+   'Rastaban' ausente em 1 de 31 dias: 04/06/2026
+   'TauDraconis' ausente em 1 de 31 dias: 04/06/2026
+   'ThetaDraconis' ausente em 1 de 31 dias: 18/08/2026
+   'ZetaDraconis' ausente em 1 de 31 dias: 04/06/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   07/06/2026 e 22/06/2026: 15 de 15 estrela(s) com Az/Alt EXATAMENTE iguais — as posições deveriam mudar de um dia para outro. Estrelas: Giausar, KapparDraconis, Thuban, Edasich, ThetaDraconis, EtaDraconis, ZetaDraconis, ChiDraconisA, TauDraconis, EpsilonDraconisB, Altais, Grumium, Eltanin, Rastaban, NuDraconis
+
+2.4 Problemas por dia
+   [07/06/2026] aba '07062026 - Concluído'
+      - linha 161 Giausar: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 175 NuDraconis: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [10/06/2026] aba '10062026 - concluído'
+      - linha 311 Giausar: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 325 Rastaban: Alt(deg): valor malformado ('02.°') — corrigido automaticamente para '02', CONFERIR
+   [13/06/2026] aba '13062026 - Concluído'
+      - linha 143 Giausar: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 154 Grumium: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [19/06/2026] aba '19062026 - concluído'
+      - linha 287 ZetaDraconis: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [22/06/2026] aba '22062026- Concluído'
+      - linha 160 Giausar: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 174 NuDraconis: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [25/06/2026] aba '25062026 - concluido'
+      - linha 163 KappaDraconis: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 123 Altais: Az(sec): segundos com 2 casas decimais ('02.30') — esperado 1
+   [06/08/2026] aba '06082026 - concluído'
+      - linha 166 Thuban: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [12/08/2026] aba '12082026 - concluído'
+      - linha 172 ChiDraconisA: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 174 EpsilonDraconisB: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 165 Giausar: Azimute (308.03°) destoa da trajetória da estrela nos dias vizinhos em ~30° — possível erro de digitação
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 67 Thuban: Az(sec): segundos com 2 casas decimais ('05.50') — esperado 1
+      - linha 72 ChiDraconisA: Alt(sec): segundos com 2 casas decimais ('08.90') — esperado 1
+      - linha 73 TauDraconis: Alt(sec): segundos com 2 casas decimais ('04.50') — esperado 1
+      - linha 75 Altais: Alt(sec): segundos com 2 casas decimais ('04.30') — esperado 1
+      - linha 78 Rastaban: Az(sec): segundos com 2 casas decimais ('03.40') — esperado 1
+      - linha 79 NuDraconis: Alt(sec): segundos com 2 casas decimais ('06.60') — esperado 1
+   [21/08/2026] aba '21082026 - concluído'
+      - linha 161 ZetaDraconis: Az(deg) fora do intervalo 0–359 (452)
+      - linha 162 ChiDraconisA: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 161 ZetaDraconis: Azimute (452.80°) destoa da trajetória da estrela nos dias vizinhos em ~100° — possível erro de digitação
+   [24/08/2026] aba '24082026 - Concluído'
+      - linha 161 EpsilonDraconisB: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 166 NuDraconis: Az(sec): valor malformado ('51.') — corrigido automaticamente para '51', CONFERIR
+   [27/08/2026] aba '27082026 - concluído'
+      - linha 182 ChiDraconisA: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [30/08/2026] aba '30082026 - concluído'
+      - linha 181 ChiDraconisA: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 316 Giausar: [352° | 23' | 55.9" | 1 | 03' |  04.5"] -> [352 | 23 | 55.9 | 1 | 03 | 04.5]
+      linha 317 2Draconis: [352° | 46' | 53.7" | 1 | 11' | 07.4"] -> [352 | 46 | 53.7 | 1 | 11 | 07.4]
+      linha 318 KappaDraconis: [357° | 45' | 49.0" | 1 | 47' | 11.1"] -> [357 | 45 | 49.0 | 1 | 47 | 11.1]
+      linha 319 Thuban: [06° |  59' | 43.7" | 6 | 11' | 04.2"] -> [06 | 59 | 43.7 | 6 | 11 | 04.2]
+      linha 320 Edasich: [17° | 56' | 54.2" | 6 | 58' | 14.0"] -> [17 | 56 | 54.2 | 6 | 58 | 14.0]
+      linha 321 ThetaDraconis: [21° | 56' | 53.9" | 4 | 20' | 35.0"] -> [21 | 56 | 53.9 | 4 | 20 | 35.0]
+      linha 322 EtaDraconis: [21° | 48' | 03.5" | 0 | 34' | 51.4"] -> [21 | 48 | 03.5 | 0 | 34 | 51.4]
+      linha 323 ZetaDraconis: [21° | 29' | 20.8" | -6 | 21' | 27.1"] -> [21 | 29 | 20.8 | -6 | 21 | 27.1]
+      linha 324 ChiDraconisA: [17° | 16' | 40.1" | -14 | 59' | 09.2"] -> [17 | 16 | 40.1 | -14 | 59 | 09.2]
+      linha 325 TauDraconis: [17° | 33' | 02.5" | -18 | 59' | 38.7"] -> [17 | 33 | 02.5 | -18 | 59 | 38.7]
+      linha 326 EpsilonDraconisB: [20° | 45' | 03.1" | -21 | 37' | 58.5"] -> [20 | 45 | 03.1 | -21 | 37 | 58.5]
+      linha 327 Altais: [23° | 32' | 31.8" | -18 | 27' | 30.7"] -> [23 | 32 | 31.8 | -18 | 27 | 30.7]
+      linha 328 Grumium: [31° | 51' | 11.9" | -6 | 58' | 33.5"] -> [31 | 51 | 11.9 | -6 | 58 | 33.5]
+      linha 329 NuDraconis: [32° | 05' | 13.7" | -3 | 15' | 31.4"] -> [32 | 05 | 13.7 | -3 | 15 | 31.4]
+      linha 330 Rastaban: [34° | 29' | 19.6" | -1 | 14' | 26.6"] -> [34 | 29 | 19.6 | -1 | 14 | 26.6]
+      linha 331 Eltanin: [36° | 59' | 46.0" | -5 | 13' | 50.2"] -> [36 | 59 | 46.0 | -5 | 13 | 50.2]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 358 KappaDraconis: [356° | 45' | 26.8" | 01° | 42' | 20.9"] -> [356 | 45 | 26.8 | 01 | 42 | 20.9]
+      linha 359 Thuban: [05° | 45' | 34.4" | 06° | 31' | 46.2"] -> [05 | 45 | 34.4 | 06 | 31 | 46.2]
+      linha 360 Edasich: [16° | 40' | 33.9" | 07° | 49' | 23.5"] -> [16 | 40 | 33.9 | 07 | 49 | 23.5]
+      linha 361 ThetaDraconis: [20° | 48' | 05.9" | 05° | 21' | 50.4"] -> [20 | 48 | 05.9 | 05 | 21 | 50.4]
+      linha 362 EtaDraconis: [20° | 50' | 04.8" | 01° | 30' | 41.4"] -> [20 | 50 | 04.8 | 01 | 30 | 41.4]
+      linha 363 Giausar: [351° | 26' | 17.3" | 00° | 44' | 49.9"] -> [351 | 26 | 17.3 | 00 | 44 | 49.9]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 161 Giausar: [350° | 29' | 03.3'' | -00° | 07' | 04.7''] -> [350 | 29 | 03.3 | -00 | 07 | 04.7]
+      linha 162 KapparDraconis: [355° | 44' | 42.4'' | 01° | 12' | 20.3''] -> [355 | 44 | 42.4 | 01 | 12 | 20.3]
+      linha 163 Thuban: [04° | 29' | 28.6'' | 06° | 39' | 03.6''] -> [04 | 29 | 28.6 | 06 | 39 | 03.6]
+      linha 164 Edasich: [15° | 20' | 37.9'' | 08° | 29' | 08.6''] -> [15 | 20 | 37.9 | 08 | 29 | 08.6]
+      linha 165 ThetaDraconis: [19° | 35' | 25.1'' | 06° | 10' | 46.9''] -> [19 | 35 | 25.1 | 06 | 10 | 46.9]
+      linha 166 EtaDraconis: [19° | 48' | 33.7'' | 02° | 08' | 58.1''] -> [19 | 48 | 33.7 | 02 | 08 | 58.1]
+      linha 167 ZetaDraconis: [20° | 05' | 11.4'' | -04° | 20' | 27.4''] -> [20 | 05 | 11.4 | -04 | 20 | 27.4]
+      linha 168 ChiDraconisA: [17° | 03' | 27.0'' | -13° | 17' | 07.0''] -> [17 | 03 | 27.0 | -13 | 17 | 07.0]
+      linha 169 TauDraconis: [17° | 23' | 49.4'' | -17° | 16' | 49.7''] -> [17 | 23 | 49.4 | -17 | 16 | 49.7]
+      linha 170 EpsilonDraconisB: [20° | 48' | 54.3'' | -19° | 36' | 59.3''] -> [20 | 48 | 54.3 | -19 | 36 | 59.3]
+      linha 171 Altais: [23° | 14' | 33.6'' | -16° | 12' | 29.4''] -> [23 | 14 | 33.6 | -16 | 12 | 29.4]
+      linha 172 Grumium: [30° | 25' | 22.8'' | -04° | 03' | 38.1''] -> [30 | 25 | 22.8 | -04 | 03 | 38.1]
+      linha 173 Eltanin: [35° | 23' | 11.0'' | -01° | 54' | 33.5''] -> [35 | 23 | 11.0 | -01 | 54 | 33.5]
+      linha 174 Rastaban: [32° | 37' | 58.7'' | 01° | 09' | 09.0''] -> [32 | 37 | 58.7 | 01 | 09 | 09.0]
+      linha 175 NuDraconis: [30° | 21' | 22.1'' | -00° | 38' | 07.3''] -> [30 | 21 | 22.1 | -00 | 38 | 07.3]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 311 Giausar: [349° | 32' | 22.9" | -00° | 05' |  06.8"] -> [349 | 32 | 22.9 | -00 | 05 | 06.8]
+      linha 312 2Draconis: [349° | 53' | 48.4" | 00° | 05' | 06.6"] -> [349 | 53 | 48.4 | 00 | 05 | 06.6]
+      linha 313 KappaDraconis: [354° | 43' | 45.4" | 01° | 17' | 01.0"] -> [354 | 43 | 45.4 | 01 | 17 | 01.0]
+      linha 314 Thuban: [03° |  11' | 37.4" | 06° | 55' | 08.9"] -> [03 | 11 | 37.4 | 06 | 55 | 08.9]
+      linha 315 Edasich: [13° | 57' | 08.8" | 09° | 15' | 17.8"] -> [13 | 57 | 08.8 | 09 | 15 | 17.8]
+      linha 316 ThetaDraconis: [18° | 18' | 49.5" | 07° | 10' | 10.9"] -> [18 | 18 | 49.5 | 07 | 10 | 10.9]
+      linha 317 EtaDraconis: [18° | 43' | 25.8" | 03° | 15' | 45.6"] -> [18 | 43 | 25.8 | 03 | 15 | 45.6]
+      linha 318 ZetaDraconis: [19° | 18' | 20.4" | -03° | 04' | 32.0"] -> [19 | 18 | 20.4 | -03 | 04 | 32.0]
+      linha 319 ChiDraconisA: [16° | 43' | 08.9" | -12° | 30' | 11.6"] -> [16 | 43 | 08.9 | -12 | 30 | 11.6]
+      linha 320 TauDraconis: [17° | 15' | 36.5" | -16° | 28' | 38.0"] -> [17 | 15 | 36.5 | -16 | 28 | 38.0]
+      linha 321 EpsilonDraconisB: [20° | 46' | 41.3" | -18° | 39' | 01.0"] -> [20 | 46 | 41.3 | -18 | 39 | 01.0]
+      linha 322 Altais: [23° | 01' | 00.6" | -15° | 08' | 02.7"] -> [23 | 01 | 00.6 | -15 | 08 | 02.7]
+      linha 323 Grumium: [29° | 36' | 20.8" | -02° | 04' | 25.5"] -> [29 | 36 | 20.8 | -02 | 04 | 25.5]
+      linha 324 NuDraconis: [29° | 23' | 26.1" | 01° | 07' | 01.7"] -> [29 | 23 | 26.1 | 01 | 07 | 01.7]
+      linha 325 Rastaban: Alt(deg): valor malformado '02.°' corrigido para '02'
+      linha 325 Rastaban: [31° | 35' | 22.8" | 02.° | 51' | 42.8"] -> [31 | 35 | 22.8 | 02 | 51 | 42.8]
+      linha 326 Eltanin: [34° | 28' | 08.1" | 00° | 11' | 41.5"] -> [34 | 28 | 08.1 | 00 | 11 | 41.5]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 143 Giausar: [348° | 38' | 42.0'' | -00° | 29' | 06.5''] -> [348 | 38 | 42.0 | -00 | 29 | 06.5]
+      linha 144 KapparDraconis: [353° | 45' | 11.8'' | 01° | 04' | 29.9''] -> [353 | 45 | 11.8 | 01 | 04 | 29.9]
+      linha 145 Thuban: [01° | 55' | 25.9'' | 07° | 05' | 04.0''] -> [01 | 55 | 25.9 | 07 | 05 | 04.0]
+      linha 146 Edasich: [12° | 34' | 01.8'' | 09° | 55' | 33.2''] -> [12 | 34 | 01.8 | 09 | 55 | 33.2]
+      linha 147 ThetaDraconis: [17° | 01' | 54.9'' | 08° | 02' | 51.4''] -> [17 | 01 | 54.9 | 08 | 02 | 51.4]
+      linha 148 EtaDraconis: [17° | 37' | 38.0'' | 04° | 07' | 58.9''] -> [17 | 37 | 38.0 | 04 | 07 | 58.9]
+      linha 149 ZetaDraconis: [18° | 30' | 10.0'' | -01° | 50' | 01.4''] -> [18 | 30 | 10.0 | -01 | 50 | 01.4]
+      linha 150 ChiDraconis: [16° | 20' | 47.0'' | -11° | 40' | 28.9''] -> [16 | 20 | 47.0 | -11 | 40 | 28.9]
+      linha 151 TauDraconis: [17° | 04' | 42.0'' | -15° | 37' | 11.0''] -> [17 | 04 | 42.0 | -15 | 37 | 11.0]
+      linha 152 EpsilonDraconis: [20° | 40' | 55.8'' | -17° | 37' | 51.9''] -> [20 | 40 | 55.8 | -17 | 37 | 51.9]
+      linha 153 Altais: [22° | 44' | 13.0'' | -14° | 01' | 10.1''] -> [22 | 44 | 13.0 | -14 | 01 | 10.1]
+      linha 154 Grumium: [28° | 45' | 05.5'' | -00° | 37' | 15.8''] -> [28 | 45 | 05.5 | -00 | 37 | 15.8]
+      linha 155 Eltanin: [33° | 30' | 47.5'' | 01° | 35' | 18.1''] -> [33 | 30 | 47.5 | 01 | 35 | 18.1]
+      linha 156 Rastaban: [30° | 30' | 54.5'' | 04° | 16' | 02.4''] -> [30 | 30 | 54.5 | 04 | 16 | 02.4]
+      linha 157 NuDraconis: [28° | 23' | 37.4'' | 02° | 22' | 47.8''] -> [28 | 23 | 37.4 | 02 | 22 | 47.8]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 157 Giausar: [347° | 45' | 49.9'' | -01° | 42' | 22.0''] -> [347 | 45 | 49.9 | -01 | 42 | 22.0]
+      linha 158 KapparDraconis: [352° | 46' | 42.6'' | 00° | 21' | 49.9''] -> [352 | 46 | 42.6 | 00 | 21 | 49.9]
+      linha 159 Thuban: [00° | 37' | 52.0'' | 07° | 01' | 36.2''] -> [00 | 37 | 52.0 | 07 | 01 | 36.2]
+      linha 160 Edasich: [11° | 07' | 42.6'' | 10° | 24' | 43.7''] -> [11 | 07 | 42.6 | 10 | 24 | 43.7]
+      linha 161 ThetaDraconis: [15° | 41' | 20.6'' | 08° | 43' | 44.8''] -> [15 | 41 | 20.6 | 08 | 43 | 44.8]
+      linha 162 EtaDraconis: [16° | 28' | 26.3'' | 04° | 46' | 08.2''] -> [16 | 28 | 26.3 | 04 | 46 | 08.2]
+      linha 163 ZetaDraconis: [17° | 38' | 57.0'' | -01° | 37' | 12.6''] -> [17 | 38 | 57.0 | -01 | 37 | 12.6]
+      linha 164 ChiDraconisA: [15° | 56' | 03.0'' | -10° | 53' | 46.0''] -> [15 | 56 | 03.0 | -10 | 53 | 46.0]
+      linha 165 TauDraconis: [16° | 51' | 27.4'' | -14° | 48' | 08.5''] -> [16 | 51 | 27.4 | -14 | 48 | 08.5]
+      linha 166 EpsilonDraconisB: [20° | 32' | 29.3'' | -16° | 38' | 42.4''] -> [20 | 32 | 29.3 | -16 | 38 | 42.4]
+      linha 167 Altais: [22° | 24' | 28.3'' | -12° | 56' | 39.8''] -> [22 | 24 | 28.3 | -12 | 56 | 39.8]
+      linha 168 Grumium: [27° | 49' | 46.3'' | 00° | 02' | 00.5''] -> [27 | 49 | 46.3 | 00 | 02 | 00.5]
+      linha 169 Eltanin: [32° | 28' | 52.0'' | 02° | 47' | 08.0''] -> [32 | 28 | 52.0 | 02 | 47 | 08.0]
+      linha 170 Rastaban: [29° | 21' | 46.2'' | 05° | 29' | 03.0''] -> [29 | 21 | 46.2 | 05 | 29 | 03.0]
+      linha 171 NuDraconis: [27° | 19' | 29.6'' | 03° | 25' | 19.8''] -> [27 | 19 | 29.6 | 03 | 25 | 19.8]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 280 Giausar: [346° | 53' | 56.1" | -01° | 41' |  37.1"] -> [346 | 53 | 56.1 | -01 | 41 | 37.1]
+      linha 281 2Draconis: [347° | 13' | 24.3" | 01° | 24' | 27.5"] -> [347 | 13 | 24.3 | 01 | 24 | 27.5]
+      linha 282 KappaDraconis: [351° | 48' | 28.3" | 00° | 24' | 55.7"] -> [351 | 48 | 28.3 | 00 | 24 | 55.7]
+      linha 283 Thuban: [359° |  19' | 08.6" | 07° | 06' | 02.1"] -> [359 | 19 | 08.6 | 07 | 06 | 02.1]
+      linha 284 Edasich: [09° | 38' | 19.5" | 10° | 57' | 38.8"] -> [09 | 38 | 19.5 | 10 | 57 | 38.8]
+      linha 285 ThetaDraconis: [14° | 17' | 09.2" | 09° | 30' | 44.8"] -> [14 | 17 | 09.2 | 09 | 30 | 44.8]
+      linha 286 EtaDraconis: [15° | 15' | 51.0" | 05° | 38' | 51.2"] -> [15 | 15 | 51.0 | 05 | 38 | 51.2]
+      linha 287 ZetaDraconis: [16° | 44' | 38.5" | -00° | 13' | 34.2"] -> [16 | 44 | 38.5 | -00 | 13 | 34.2]
+      linha 288 ChiDraconis: [15° | 28' | 52.9" | -10° | 10' | 13.5"] -> [15 | 28 | 52.9 | -10 | 10 | 13.5]
+      linha 289 TauDraconis: [16° | 35' | 47.6" | -14° | 01' | 40.5"] -> [16 | 35 | 47.6 | -14 | 01 | 40.5]
+      linha 290 EpsilonDraconis: [20° | 21' | 14.8" | -15° | 41' | 42.1"] -> [20 | 21 | 14.8 | -15 | 41 | 42.1]
+      linha 291 Altais: [22° | 01' | 39.3" | -11° | 54' | 43.7"] -> [22 | 01 | 39.3 | -11 | 54 | 43.7]
+      linha 292 Grumium: [26° | 50' | 12.2" | 01° | 37' | 19.1"] -> [26 | 50 | 12.2 | 01 | 37 | 19.1]
+      linha 293 NuDraconis: [26° | 10' | 51.9" | 04° | 49' | 29.7"] -> [26 | 10 | 51.9 | 04 | 49 | 29.7]
+      linha 294 Rastaban: [28° | 07' | 45.0" | 06° | 55' | 57.7"] -> [28 | 07 | 45.0 | 06 | 55 | 57.7]
+      linha 295 Eltanin: [31° | 22' | 05.9" | 04°  | 25' | 29.6"] -> [31 | 22 | 05.9 | 04 | 25 | 29.6]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 160 Giausar: [350° | 29' | 03.3'' | -00° | 07' | 04.7''] -> [350 | 29 | 03.3 | -00 | 07 | 04.7]
+      linha 161 KapparDraconis: [355° | 44' | 42.4'' | 01° | 12' | 20.3''] -> [355 | 44 | 42.4 | 01 | 12 | 20.3]
+      linha 162 Thuban: [04° | 29' | 28.6'' | 06° | 39' | 03.6''] -> [04 | 29 | 28.6 | 06 | 39 | 03.6]
+      linha 163 Edasich: [15° | 20' | 37.9'' | 08° | 29' | 08.6''] -> [15 | 20 | 37.9 | 08 | 29 | 08.6]
+      linha 164 ThetaDraconis: [19° | 35' | 25.1'' | 06° | 10' | 46.9''] -> [19 | 35 | 25.1 | 06 | 10 | 46.9]
+      linha 165 EtaDraconis: [19° | 48' | 33.7'' | 02° | 08' | 58.1''] -> [19 | 48 | 33.7 | 02 | 08 | 58.1]
+      linha 166 ZetaDraconis: [20° | 05' | 11.4'' | -04° | 20' | 27.4''] -> [20 | 05 | 11.4 | -04 | 20 | 27.4]
+      linha 167 ChiDraconisA: [17° | 03' | 27.0'' | -13° | 17' | 07.0''] -> [17 | 03 | 27.0 | -13 | 17 | 07.0]
+      linha 168 TauDraconis: [17° | 23' | 49.4'' | -17° | 16' | 49.7''] -> [17 | 23 | 49.4 | -17 | 16 | 49.7]
+      linha 169 EpsilonDraconisB: [20° | 48' | 54.3'' | -19° | 36' | 59.3''] -> [20 | 48 | 54.3 | -19 | 36 | 59.3]
+      linha 170 Altais: [23° | 14' | 33.6'' | -16° | 12' | 29.4''] -> [23 | 14 | 33.6 | -16 | 12 | 29.4]
+      linha 171 Grumium: [30° | 25' | 22.8'' | -04° | 03' | 38.1''] -> [30 | 25 | 22.8 | -04 | 03 | 38.1]
+      linha 172 Eltanin: [35° | 23' | 11.0'' | -01° | 54' | 33.5''] -> [35 | 23 | 11.0 | -01 | 54 | 33.5]
+      linha 173 Rastaban: [32° | 37' | 58.7'' | 01° | 09' | 09.0''] -> [32 | 37 | 58.7 | 01 | 09 | 09.0]
+      linha 174 NuDraconis: [30° | 21' | 22.1'' | -00° | 38' | 07.3''] -> [30 | 21 | 22.1 | -00 | 38 | 07.3]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 162 Giausar: [345 | 17 | 46.0 | -03 | 40 | 00.0] -> [345 | 17 | 46.0 | -03 | 40 | 00.0]
+      linha 163 KappaDraconis: [349 | 57 | 56.1 | -00 | 53 | 56.4] -> [349 | 57 | 56.1 | -00 | 53 | 56.4]
+      linha 164 Thuban: [356 | 45 | 23.6 | 06 | 50 | 04.0] -> [356 | 45 | 23.6 | 06 | 50 | 04.0]
+      linha 165 Edasich: [06 | 39 | 03.6 | 11 | 42 | 44.3] -> [06 | 39 | 03.6 | 11 | 42 | 44.3]
+      linha 166 ThetaDraconis: [11 | 26 | 11.2 | 10 | 42 | 08.0] -> [11 | 26 | 11.2 | 10 | 42 | 08.0]
+      linha 167 EtaDraconis: [12 | 47 | 25.7 | 06 | 53 | 39.4] -> [12 | 47 | 25.7 | 06 | 53 | 39.4]
+      linha 168 ZetaDraconis: [14 | 51 | 35.1 | 00 | 44 | 04.9] -> [14 | 51 | 35.1 | 00 | 44 | 04.9]
+      linha 169 ChiDraconisA: [14 | 29 | 02.3 | -08 | 41 | 19.8] -> [14 | 29 | 02.3 | -08 | 41 | 19.8]
+      linha 170 TauDraconis: [15 | 57 | 39.4 | -12 | 25 | 31.2] -> [15 | 57 | 39.4 | -12 | 25 | 31.2]
+      linha 171 EpsilonDraconisB: [19 | 50 | 05.1 | -13 | 44 | 28.8] -> [19 | 50 | 05.1 | -13 | 44 | 28.8]
+      linha 172 Altais: [21 | 07 | 47.0 | -09 | 49 | 27.2] -> [21 | 07 | 47.0 | -09 | 49 | 27.2]
+      linha 173 Grumium: [24 | 43 | 40.6 | 03 | 45 | 27.8] -> [24 | 43 | 40.6 | 03 | 45 | 27.8]
+      linha 174 Eltanin: [29 | 00 | 16.9 | 07 | 05 | 06.8] -> [29 | 00 | 16.9 | 07 | 05 | 06.8]
+      linha 175 Rastaban: [25 | 32 | 16.7 | 09 | 21 | 42.9] -> [25 | 32 | 16.7 | 09 | 21 | 42.9]
+      linha 176 NuDraconis: [23 | 46 | 37.9 | 07 | 03 | 01.6] -> [23 | 46 | 37.9 | 07 | 03 | 01.6]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 303 Giausar: [344 | 31 | 35.2 | -4 | 26 | 55.8] -> [344 | 31 | 35.2 | -4 | 26 | 55.8]
+      linha 304 2Draconis: Alt(sec): célula convertida pelo Excel em data (10/01/2026) -> reconstruída como '10.1'
+      linha 304 2Draconis: [344 | 48 | 44.6 | -4 | 9 | 10/01/2026] -> [344 | 48 | 44.6 | -4 | 9 | 10.1]
+      linha 305 KappaDraconis: [349 | 3 | 34.5 | -1 | 27 | 34.9] -> [349 | 3 | 34.5 | -1 | 27 | 34.9]
+      linha 306 Thuban: [355 | 27 | 36.1 | 6 | 35 | 49.9] -> [355 | 27 | 36.1 | 6 | 35 | 49.9]
+      linha 307 Edasich: Alt(sec): célula convertida pelo Excel em data (30/03/2026) -> reconstruída como '30.3'
+      linha 307 Edasich: [5 | 5 | 41.5 | 11 | 57 | 30/03/2026] -> [5 | 5 | 41.5 | 11 | 57 | 30.3]
+      linha 308 ThetaDraconis: [9 | 55 | 55.3 | 11 | 11 | 05.1"] -> [9 | 55 | 55.3 | 11 | 11 | 05.1]
+      linha 309 EtaDraconis: [11 | 28 | 36.2 | 7 | 26 | 50.7] -> [11 | 28 | 36.2 | 7 | 26 | 50.7]
+      linha 310 ZetaDraconis: [13 | 50 | 42.3 | 1 | 23 | 42.8] -> [13 | 50 | 42.3 | 1 | 23 | 42.8]
+      linha 311 ChiDraconis: [13 | 55 | 36.6 | -8 | 2 | 07.3"] -> [13 | 55 | 36.6 | -8 | 2 | 07.3]
+      linha 312 TauDraconis: Az(sec): célula convertida pelo Excel em data (02/05/2026) -> reconstruída como '2.5'
+      linha 312 TauDraconis: [15 | 35 | 02/05/2026 | -11 | 41 | 47.6] -> [15 | 35 | 2.5 | -11 | 41 | 47.6]
+      linha 313 EpsilonDraconis: Az(sec): célula convertida pelo Excel em data (22/03/2026) -> reconstruída como '22.3'
+      linha 313 EpsilonDraconis: [19 | 30 | 22/03/2026 | -12 | 49 | 39.6] -> [19 | 30 | 22.3 | -12 | 49 | 39.6]
+      linha 314 Altais: Az(sec): célula convertida pelo Excel em data (19/02/2026) -> reconstruída como '19.2'
+      linha 314 Altais: Alt(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 314 Altais: [20 | 36 | 19/02/2026 | -8 | 51 | 16/05/2026] -> [20 | 36 | 19.2 | -8 | 51 | 16.5]
+      linha 315 Grumium: Az(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 315 Grumium: [23 | 34 | 03/04/2026 | 4 | 52 | 42.5] -> [23 | 34 | 3.4 | 4 | 52 | 42.5]
+      linha 316 NuDraconis: Alt(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 316 NuDraconis: [22 | 27 | 49.4 | 8 | 7 | 27/02/2026] -> [22 | 27 | 49.4 | 8 | 7 | 27.2]
+      linha 317 Rastaban: Az(sec): célula convertida pelo Excel em data (11/06/2026) -> reconstruída como '11.6'
+      linha 317 Rastaban: [24 | 7 | 11/06/2026 | 10 | 30 | 49.0] -> [24 | 7 | 11.6 | 10 | 30 | 49.0]
+      linha 318 Eltanin: [27 | 41 | 56.0 | 8 | 23 | 39.1] -> [27 | 41 | 56.0 | 8 | 23 | 39.1]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 54 Giausar: [343 | 48 | 49.4 | -5 | 9 | 34.4] -> [343 | 48 | 49.4 | -5 | 9 | 34.4]
+      linha 55 KapparDraconis: [348 | 12 | 13.0 | -1 | 57 | 38.2] -> [348 | 12 | 13.0 | -1 | 57 | 38.2]
+      linha 56 Thuban: [354 | 12 | 33.5 | 6 | 23 | 33.9] -> [354 | 12 | 33.5 | 6 | 23 | 33.9]
+      linha 57 Edasich: Az(sec): célula convertida pelo Excel em data (07/06/2026) -> reconstruída como '7.6'
+      linha 57 Edasich: [3 | 34 | 07/06/2026 | 12 | 12 | 40.8] -> [3 | 34 | 7.6 | 12 | 12 | 40.8]
+      linha 58 ThetaDraconis: Alt(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 58 ThetaDraconis: [8 | 26 | 42.8 | 11 | 40 | 10/07/2026] -> [8 | 26 | 42.8 | 11 | 40 | 10.7]
+      linha 59 EtaDraconis: Az(sec): célula convertida pelo Excel em data (21/02/2026) -> reconstruída como '21.2'
+      linha 59 EtaDraconis: [10 | 10 | 21/02/2026 | 8 | 0 | 35.2] -> [10 | 10 | 21.2 | 8 | 0 | 35.2]
+      linha 60 ZetaDraconis: [12 | 49 | 36.7 | 2 | 4 | 31.9] -> [12 | 49 | 36.7 | 2 | 4 | 31.9]
+      linha 61 ChiDraconis: Az(sec): célula convertida pelo Excel em data (02/04/2026) -> reconstruída como '2.4'
+      linha 61 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 61 ChiDraconis: [13 | 21 | 02/04/2026 | -7 | 20 | 27/03/2026] -> [13 | 21 | 2.4 | -7 | 20 | 27.3]
+      linha 62 TauDraconis: Alt(sec): célula convertida pelo Excel em data (16/01/2026) -> reconstruída como '16.1'
+      linha 62 TauDraconis: [15 | 10 | 37.6 | -10 | 55 | 16/01/2026] -> [15 | 10 | 37.6 | -10 | 55 | 16.1]
+      linha 63 EpsilonDraconis: Az(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 63 EpsilonDraconis: Alt(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 63 EpsilonDraconis: [19 | 8 | 11/05/2026 | -11 | 52 | 18/09/2026] -> [19 | 8 | 11.5 | -11 | 52 | 18.9]
+      linha 64 Altais: Alt(sec): célula convertida pelo Excel em data (12/08/2026) -> reconstruída como '12.8'
+      linha 64 Altais: [20 | 2 | 46.6 | -7 | 51 | 12/08/2026] -> [20 | 2 | 46.6 | -7 | 51 | 12.8]
+      linha 65 Grumium: Az(sec): célula convertida pelo Excel em data (24/03/2026) -> reconstruída como '24.3'
+      linha 65 Grumium: [22 | 23 | 24/03/2026 | 5 | 59 | 51.3] -> [22 | 23 | 24.3 | 5 | 59 | 51.3]
+      linha 66 Eltanin: Az(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 66 Eltanin: Alt(sec): célula convertida pelo Excel em data (21/01/2026) -> reconstruída como '21.1'
+      linha 66 Eltanin: [26 | 22 | 24/06/2026 | 9 | 41 | 21/01/2026] -> [26 | 22 | 24.6 | 9 | 41 | 21.1]
+      linha 67 Rastaban: Az(sec): célula convertida pelo Excel em data (23/01/2026) -> reconstruída como '23.1'
+      linha 67 Rastaban: Alt(sec): célula convertida pelo Excel em data (05/04/2026) -> reconstruída como '5.4'
+      linha 67 Rastaban: [22 | 41 | 23/01/2026 | 11 | 39 | 05/04/2026] -> [22 | 41 | 23.1 | 11 | 39 | 5.4]
+      linha 68 NuDraconis: Az(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 68 NuDraconis: Alt(sec): célula convertida pelo Excel em data (28/04/2026) -> reconstruída como '28.4'
+      linha 68 NuDraconis: [21 | 8 | 19/01/2026 | 9 | 11 | 28/04/2026] -> [21 | 8 | 19.1 | 9 | 11 | 28.4]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 301 Giausar: Alt(sec): célula convertida pelo Excel em data (23/07/2026) -> reconstruída como '23.7'
+      linha 301 Giausar: [343 | 7 | 33.5 | -5 | 57 | 23/07/2026] -> [343 | 7 | 33.5 | -5 | 57 | 23.7]
+      linha 302 KappaDraconis: [347 | 21 | 44.8 | -1 | 54 | 48.2] -> [347 | 21 | 44.8 | -1 | 54 | 48.2]
+      linha 303 Thuban: Az(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 303 Thuban: [352 | 57 | 21/08/2026 | 6 | 12 | 49.8] -> [352 | 57 | 21.8 | 6 | 12 | 49.8]
+      linha 304 Edasich: Alt(sec): célula convertida pelo Excel em data (09/06/2026) -> reconstruída como '9.6'
+      linha 304 Edasich: [2 | 0 | 38.7 | 12 | 25 | 09/06/2026] -> [2 | 0 | 38.7 | 12 | 25 | 9.6]
+      linha 305 ThetaDraconis: Alt(sec): célula convertida pelo Excel em data (02/05/2026) -> reconstruída como '2.5'
+      linha 305 ThetaDraconis: [6 | 54 | 48.0 | 12 | 7 | 02/05/2026] -> [6 | 54 | 48.0 | 12 | 7 | 2.5]
+      linha 306 EtaDraconis: Az(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 306 EtaDraconis: [8 | 49 | 24/01/2026 | 8 | 34 | 24.0] -> [8 | 49 | 24.1 | 8 | 34 | 24.0]
+      linha 307 ZetaDraconis: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 307 ZetaDraconis: [11 | 45 | 51.6 | 2 | 54 | 28/07/2026] -> [11 | 45 | 51.6 | 2 | 54 | 28.7]
+      linha 308 ChiDraconis: Az(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 308 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (31/08/2026) -> reconstruída como '31.8'
+      linha 308 ChiDraconis: [12 | 44 | 16/02/2026 | -6 | 42 | 31/08/2026] -> [12 | 44 | 16.2 | -6 | 42 | 31.8]
+      linha 309 TauDraconis: [14 | 43 | 57.0 | -10 | 11 | 54.4] -> [14 | 43 | 57.0 | -10 | 11 | 54.4]
+      linha 310 EpsilonDraconis: Az(sec): célula convertida pelo Excel em data (21/01/2026) -> reconstruída como '21.1'
+      linha 310 EpsilonDraconis: [18 | 43 | 21/01/2026 | -10 | 57 | 48.1] -> [18 | 43 | 21.1 | -10 | 57 | 48.1]
+      linha 311 Altais: Az(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 311 Altais: [19 | 26 | 19/03/2026 | -6 | 54 | 27.0] -> [19 | 26 | 19.3 | -6 | 54 | 27.0]
+      linha 312 Grumium: Alt(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 312 Grumium: [21 | 8 | 37.8 | 7 | 9 | 18/09/2026] -> [21 | 8 | 37.8 | 7 | 9 | 18.9]
+      linha 313 NuDraconis: Az(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 313 NuDraconis: Alt(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 313 NuDraconis: [19 | 44 | 30/06/2026 | 10 | 15 | 19/05/2026] -> [19 | 44 | 30.6 | 10 | 15 | 19.5]
+      linha 314 Rastaban: Alt(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 314 Rastaban: [21 | 10 | 48.3 | 12 | 46 | 03/04/2026] -> [21 | 10 | 48.3 | 12 | 46 | 3.4]
+      linha 315 Eltanin: [24 | 57 | 56.9 | 10 | 58 | 59.3] -> [24 | 57 | 56.9 | 10 | 58 | 59.3]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 309 Giausar: Alt(sec): célula convertida pelo Excel em data (20/05/2026) -> reconstruída como '20.5'
+      linha 309 Giausar: [342 | 27 | 55.4 | -6 | 50 | 20/05/2026] -> [342 | 27 | 55.4 | -6 | 50 | 20.5]
+      linha 310 2Draconis: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 310 2Draconis: Alt(sec): célula convertida pelo Excel em data (20/08/2026) -> reconstruída como '20.8'
+      linha 310 2Draconis: [342 | 42 | 27/05/2026 | -6 | 30 | 20/08/2026] -> [342 | 42 | 27.5 | -6 | 30 | 20.8]
+      linha 311 KappaDraconis: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 311 KappaDraconis: Alt(sec): célula convertida pelo Excel em data (17/05/2026) -> reconstruída como '17.5'
+      linha 311 KappaDraconis: [346 | 32 | 18/09/2026 | -2 | 49 | 17/05/2026] -> [346 | 32 | 18.9 | -2 | 49 | 17.5]
+      linha 312 Thuban: Az(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 312 Thuban: [351 | 42 | 15/02/2026 | 5 | 47 | 54.3] -> [351 | 42 | 15.2 | 5 | 47 | 54.3]
+      linha 313 Edasich: Az(sec): célula convertida pelo Excel em data (31/07/2026) -> reconstruída como '31.7'
+      linha 313 Edasich: [0 | 25 | 31/07/2026 | 12 | 26 | 05.5"] -> [0 | 25 | 31.7 | 12 | 26 | 05.5]
+      linha 314 ThetaDraconis: Az(sec): célula convertida pelo Excel em data (24/02/2026) -> reconstruída como '24.2'
+      linha 314 ThetaDraconis: Alt(sec): célula convertida pelo Excel em data (27/09/2026) -> reconstruída como '27.9'
+      linha 314 ThetaDraconis: [5 | 20 | 24/02/2026 | 12 | 22 | 27/09/2026] -> [5 | 20 | 24.2 | 12 | 22 | 27.9]
+      linha 315 EtaDraconis: [7 | 25 | 53.5 | 8 | 55 | 36.3] -> [7 | 25 | 53.5 | 8 | 55 | 36.3]
+      linha 316 ZetaDraconis: Az(sec): célula convertida pelo Excel em data (29/07/2026) -> reconstruída como '29.7'
+      linha 316 ZetaDraconis: [10 | 39 | 29/07/2026 | 3 | 23 | 35.0] -> [10 | 39 | 29.7 | 3 | 23 | 35.0]
+      linha 317 ChiDraconis: Az(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 317 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (31/07/2026) -> reconstruída como '31.7'
+      linha 317 ChiDraconis: [12 | 5 | 16/05/2026 | -6 | 8 | 31/07/2026] -> [12 | 5 | 16.5 | -6 | 8 | 31.7]
+      linha 318 TauDraconis: [14 | 14 | 57.1 | -9 | 31 | 52.4] -> [14 | 14 | 57.1 | -9 | 31 | 52.4]
+      linha 319 EpsilonDraconis: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 319 EpsilonDraconis: [18 | 15 | 45.4 | -10 | 6 | 18/06/2026] -> [18 | 15 | 45.4 | -10 | 6 | 18.6]
+      linha 320 Altais: Alt(sec): célula convertida pelo Excel em data (12/08/2026) -> reconstruída como '12.8'
+      linha 320 Altais: [18 | 46 | 51.7 | -6 | 1 | 12/08/2026] -> [18 | 46 | 51.7 | -6 | 1 | 12.8]
+      linha 321 Grumium: [19 | 49 | 40.0 | 8 | 5 | 40.9] -> [19 | 49 | 40.0 | 8 | 5 | 40.9]
+      linha 322 NuDraconis: Az(sec): célula convertida pelo Excel em data (22/07/2026) -> reconstruída como '22.7'
+      linha 322 NuDraconis: [18 | 16 | 22/07/2026 | 11 | 7 | 53.1] -> [18 | 16 | 22.7 | 11 | 7 | 53.1]
+      linha 323 Rastaban: Az(sec): célula convertida pelo Excel em data (25/03/2026) -> reconstruída como '25.3'
+      linha 323 Rastaban: [19 | 35 | 25/03/2026 | 13 | 42 | 35.9] -> [19 | 35 | 25.3 | 13 | 42 | 35.9]
+      linha 324 Eltanin: Az(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 324 Eltanin: [23 | 28 | 25/04/2026 | 12 | 5 | 59.8] -> [23 | 28 | 25.4 | 12 | 5 | 59.8]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 228 Giausar: [341 | 51 | 50.7 | -7 | 38 | 33.9] -> [341 | 51 | 50.7 | -7 | 38 | 33.9]
+      linha 229 KappaDraconis: Alt(sec): célula convertida pelo Excel em data (21/06/2026) -> reconstruída como '21.6'
+      linha 229 KappaDraconis: [345 | 46 | 6.1 | -3 | 51 | 21/06/2026] -> [345 | 46 | 6.1 | -3 | 51 | 21.6]
+      linha 230 Thuban: Az(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 230 Thuban: [350 | 30 | 19/03/2026 | 5 | 16 | 23.0] -> [350 | 30 | 19.3 | 5 | 16 | 23.0]
+      linha 231 Edasich: Alt(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 231 Edasich: [358 | 52 | 55.7 | 12 | 23 | 27/03/2026] -> [358 | 52 | 55.7 | 12 | 23 | 27.3]
+      linha 232 ThetaDraconis: [3 | 47 | 47.7 | 12 | 34 | 00.0] -> [3 | 47 | 47.7 | 12 | 34 | 00.0]
+      linha 233 EtaDraconis: Az(sec): célula convertida pelo Excel em data (06/04/2026) -> reconstruída como '6.4'
+      linha 233 EtaDraconis: [6 | 3 | 06/04/2026 | 9 | 11 | 51.1] -> [6 | 3 | 6.4 | 9 | 11 | 51.1]
+      linha 234 ZetaDraconis: Az(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 234 ZetaDraconis: Alt(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 234 ZetaDraconis: [9 | 3 | 28/05/2026 | 3 | 42 | 30/08/2026] -> [9 | 3 | 28.5 | 3 | 42 | 30.8]
+      linha 235 ChiDraconis: [11 | 25 | 34.9 | -5 | 32 | 9.3] -> [11 | 25 | 34.9 | -5 | 32 | 9.3]
+      linha 236 TauDraconis: Alt(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 236 TauDraconis: [13 | 44 | 35.6 | -8 | 49 | 12/06/2026] -> [13 | 44 | 35.6 | -8 | 49 | 12.6]
+      linha 237 EpsilonDraconis: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 237 EpsilonDraconis: [17 | 46 | 12/02/2026 | -9 | 12 | 31.4] -> [17 | 46 | 12.2 | -9 | 12 | 31.4]
+      linha 238 Altais: Alt(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 238 Altais: [18 | 5 | 51.7 | -5 | 6 | 16/03/2026] -> [18 | 5 | 51.7 | -5 | 6 | 16.3]
+      linha 239 Grumium: Az(sec): célula convertida pelo Excel em data (16/07/2026) -> reconstruída como '16.7'
+      linha 239 Grumium: [18 | 30 | 16/07/2026 | 8 | 56 | 12.0] -> [18 | 30 | 16.7 | 8 | 56 | 12.0]
+      linha 240 NuDraconis: Az(sec): célula convertida pelo Excel em data (11/06/2026) -> reconstruída como '11.6'
+      linha 240 NuDraconis: [16 | 48 | 11/06/2026 | 11 | 55 | 35.0] -> [16 | 48 | 11.6 | 11 | 55 | 35.0]
+      linha 241 Rastaban: [17 | 59 | 58.2 | 14 | 34 | 36.2] -> [17 | 59 | 58.2 | 14 | 34 | 36.2]
+      linha 242 Eltanin: Az(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 242 Eltanin: [21 | 58 | 18/06/2026 | 13 | 8 | 3.2] -> [21 | 58 | 18.6 | 13 | 8 | 3.2]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 168 Giausar: [341 | 17 | 32.9 | -08 | 31 | 40.9] -> [341 | 17 | 32.9 | -08 | 31 | 40.9]
+      linha 169 KappaDraconis: [345 | 01 | 07.3 | -04 | 30 | 13.1] -> [345 | 01 | 07.3 | -04 | 30 | 13.1]
+      linha 170 Thuban: [349 | 18 | 49.0 | 04 | 55 | 43.0] -> [349 | 18 | 49.0 | 04 | 55 | 43.0]
+      linha 171 Edasich: [357 | 19 | 13.1 | 12 | 21 | 47.6] -> [357 | 19 | 13.1 | 12 | 21 | 47.6]
+      linha 172 ThetaDraconis: [02 | 13 | 12.4 | 12 | 46 | 36.3] -> [02 | 13 | 12.4 | 12 | 46 | 36.3]
+      linha 173 EtaDraconis: [04 | 39 | 10.2 | 09 | 32 | 31.9] -> [04 | 39 | 10.2 | 09 | 32 | 31.9]
+      linha 174 ZetaDraconis: [08 | 25 | 07.7 | 04 | 18 | 29.8] -> [08 | 25 | 07.7 | 04 | 18 | 29.8]
+      linha 175 ChiDraconisA: [10 | 43 | 50.1 | -04 | 59 | 49.1] -> [10 | 43 | 50.1 | -04 | 59 | 49.1]
+      linha 176 TauDraconis: [13 | 12 | 03.1 | -08 | 10 | 03.9] -> [13 | 12 | 03.1 | -08 | 10 | 03.9]
+      linha 177 EpsilonDraconisB: [17 | 14 | 01.8 | -08 | 21 | 59.4] -> [17 | 14 | 01.8 | -08 | 21 | 59.4]
+      linha 178 Altais: [17 | 22 | 00.6 | -04 | 08 | 30.4] -> [17 | 22 | 00.6 | -04 | 08 | 30.4]
+      linha 179 Grumium: [17 | 06 | 56.4 | 09 | 52 | 26.3] -> [17 | 06 | 56.4 | 09 | 52 | 26.3]
+      linha 180 Eltanin: [20 | 23 | 19.9 | 14 | 12 | 11.3] -> [20 | 23 | 19.9 | 14 | 12 | 11.3]
+      linha 181 Rastaban: [16 | 20 | 01.4 | 15 | 27 | 20.6] -> [16 | 20 | 01.4 | 15 | 27 | 20.6]
+      linha 182 NuDraconis: [15 | 15 | 59.2 | 12 | 45 | 47.8] -> [15 | 15 | 59.2 | 12 | 45 | 47.8]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 302 Giausar: Alt(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 302 Giausar: [340 | 46 | 00.2 | -9 | 25 | 10/04/2026] -> [340 | 46 | 00.2 | -9 | 25 | 10.4]
+      linha 303 2Draconis: Alt(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 303 2Draconis: [340 | 57 | 39.8 | -9 | 3 | 21/07/2026] -> [340 | 57 | 39.8 | -9 | 3 | 21.7]
+      linha 304 KappaDraconis: Az(sec): célula convertida pelo Excel em data (30/03/2026) -> reconstruída como '30.3'
+      linha 304 KappaDraconis: [344 | 18 | 30/03/2026 | -5 | 17 | 07.3"] -> [344 | 18 | 30.3 | -5 | 17 | 07.3]
+      linha 305 Thuban: Az(sec): célula convertida pelo Excel em data (23/05/2026) -> reconstruída como '23.5'
+      linha 305 Thuban: [348 | 9 | 23/05/2026 | 4 | 25 | 43.1] -> [348 | 9 | 23.5 | 4 | 25 | 43.1]
+      linha 306 Edasich: [355 | 46 | 39.6 | 12 | 13 | 00.1] -> [355 | 46 | 39.6 | 12 | 13 | 00.1]
+      linha 307 ThetaDraconis: [0 | 38 | 58.7 | 12 | 51 | 56.3] -> [0 | 38 | 58.7 | 12 | 51 | 56.3]
+      linha 308 EtaDraconis: Alt(sec): célula convertida pelo Excel em data (13/04/2026) -> reconstruída como '13.4'
+      linha 308 EtaDraconis: [3 | 14 | 39.7 | 9 | 45 | 13/04/2026] -> [3 | 14 | 39.7 | 9 | 45 | 13.4]
+      linha 309 ZetaDraconis: Alt(sec): célula convertida pelo Excel em data (24/09/2026) -> reconstruída como '24.9'
+      linha 309 ZetaDraconis: [7 | 16 | 06.0 | 4 | 42 | 24/09/2026] -> [7 | 16 | 06.0 | 4 | 42 | 24.9]
+      linha 310 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (24/02/2026) -> reconstruída como '24.2'
+      linha 310 ChiDraconis: [10 | 0 | 56.3 | -4 | 24 | 24/02/2026] -> [10 | 0 | 56.3 | -4 | 24 | 24.2]
+      linha 311 TauDraconis: [12 | 37 | 57.0 | -7 | 32 | 02.3"] -> [12 | 37 | 57.0 | -7 | 32 | 02.3]
+      linha 312 EpsilonDraconis: [16 | 39 | 48.1 | -7 | 32 | 38.5] -> [16 | 39 | 48.1 | -7 | 32 | 38.5]
+      linha 313 Altais: Az(sec): célula convertida pelo Excel em data (12/04/2026) -> reconstruída como '12.4'
+      linha 313 Altais: Alt(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 313 Altais: [16 | 36 | 12/04/2026 | -3 | 4 | 30/06/2026] -> [16 | 36 | 12.4 | -3 | 4 | 30.6]
+      linha 314 Grumium: Alt(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 314 Grumium: [15 | 41 | 43.4 | 10 | 40 | 26/01/2026] -> [15 | 41 | 43.4 | 10 | 40 | 26.1]
+      linha 315 NuDraconis: Alt(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 315 NuDraconis: [13 | 42 | 05.8" | 13 | 28 | 27/02/2026] -> [13 | 42 | 05.8 | 13 | 28 | 27.2]
+      linha 316 Rastaban: [14 | 38 | 10.0 | 16 | 12 | 47.5] -> [14 | 38 | 10.0 | 16 | 12 | 47.5]
+      linha 317 Eltanin: [18 | 45 | 55.3 | 15 | 8 | 56.1] -> [18 | 45 | 55.3 | 15 | 8 | 56.1]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 285 Giausar: Az(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 285 Giausar: Alt(sec): célula convertida pelo Excel em data (22/09/2026) -> reconstruída como '22.9'
+      linha 285 Giausar: [340 | 16 | 27/02/2026 | -10 | 22 | 22/09/2026] -> [340 | 16 | 27.2 | -10 | 22 | 22.9]
+      linha 286 KappaDraconis: [343 | 37 | 19.0 | -6 | 4 | 38.9] -> [343 | 37 | 19.0 | -6 | 4 | 38.9]
+      linha 287 Thuban: [347 | 0 | 38.7 | 3 | 49 | 40.8] -> [347 | 0 | 38.7 | 3 | 49 | 40.8]
+      linha 288 Edasich: Az(sec): célula convertida pelo Excel em data (24/05/2026) -> reconstruída como '24.5'
+      linha 288 Edasich: [354 | 13 | 24/05/2026 | 11 | 57 | 31.9] -> [354 | 13 | 24.5 | 11 | 57 | 31.9]
+      linha 289 ThetaDraconis: [359 | 3 | 11.0 | 12 | 50 | 42.2] -> [359 | 3 | 11.0 | 12 | 50 | 42.2]
+      linha 290 EtaDraconis: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 290 EtaDraconis: [1 | 48 | 18/09/2026 | 9 | 51 | 49.1] -> [1 | 48 | 18.9 | 9 | 51 | 49.1]
+      linha 291 ZetaDraconis: [6 | 4 | 54.8 | 5 | 0 | 47.1] -> [6 | 4 | 54.8 | 5 | 0 | 47.1]
+      linha 292 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (09/03/2026) -> reconstruída como '9.3'
+      linha 292 ChiDraconis: [9 | 16 | 00.4 | -3 | 51 | 09/03/2026] -> [9 | 16 | 00.4 | -3 | 51 | 9.3]
+      linha 293 TauDraconis: [12 | 1 | 37.4 | -6 | 56 | 38.1] -> [12 | 1 | 37.4 | -6 | 56 | 38.1]
+      linha 294 EpsilonDraconis: [16 | 2 | 51.5 | -6 | 45 | 42.0] -> [16 | 2 | 51.5 | -6 | 45 | 42.0]
+      linha 295 Altais: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 295 Altais: Alt(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 295 Altais: [15 | 47 | 29/06/2026 | -2 | 2 | 19/07/2026] -> [15 | 47 | 29.6 | -2 | 2 | 19.7]
+      linha 296 Grumium: Alt(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 296 Grumium: [14 | 12 | 40.2 | 11 | 23 | 03/07/2026] -> [14 | 12 | 40.2 | 11 | 23 | 3.7]
+      linha 297 NuDraconis: Az(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 297 NuDraconis: Alt(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 297 NuDraconis: [12 | 4 | 23/09/2026 | 14 | 5 | 16/05/2026] -> [12 | 4 | 23.9 | 14 | 5 | 16.5]
+      linha 298 Rastaban: Az(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 298 Rastaban: Alt(sec): célula convertida pelo Excel em data (08/09/2026) -> reconstruída como '8.9'
+      linha 298 Rastaban: [12 | 52 | 03/07/2026 | 16 | 52 | 08/09/2026] -> [12 | 52 | 3.7 | 16 | 52 | 8.9]
+      linha 299 Eltanin: Alt(sec): célula convertida pelo Excel em data (04/07/2026) -> reconstruída como '4.7'
+      linha 299 Eltanin: [17 | 3 | 45.0 | 16 | 0 | 04/07/2026] -> [17 | 3 | 45.0 | 16 | 0 | 4.7]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 168 Giausar: [339 | 49 | 47.4 | -11 | 19 | 43.6] -> [339 | 49 | 47.4 | -11 | 19 | 43.6]
+      linha 169 KappaDraconis: [342 | 58 | 39.3 | -06 | 52 | 57.2] -> [342 | 58 | 39.3 | -06 | 52 | 57.2]
+      linha 170 Thuban: [345 | 54 | 16.0 | 03 | 10 | 37.1] -> [345 | 54 | 16.0 | 03 | 10 | 37.1]
+      linha 171 Edasich: [352 | 41 | 48.4 | 11 | 38 | 03.8] -> [352 | 41 | 48.4 | 11 | 38 | 03.8]
+      linha 172 ThetaDraconis: [357 | 28 | 16.6 | 12 | 45 | 13.6] -> [357 | 28 | 16.6 | 12 | 45 | 13.6]
+      linha 173 EtaDraconis: [00 | 22 | 20.5 | 09 | 54 | 28.4] -> [00 | 22 | 20.5 | 09 | 54 | 28.4]
+      linha 174 ZetaDraconis: [04 | 53 | 22.1 | 05 | 15 | 35.6] -> [04 | 53 | 22.1 | 05 | 15 | 35.6]
+      linha 175 ChiDraconisA: [08 | 30 | 06.8 | -03 | 19 | 29.6] -> [08 | 30 | 06.8 | -03 | 19 | 29.6]
+      linha 176 TauDraconis: [11 | 23 | 53.4 | -06 | 22 | 31.8] -> [11 | 23 | 53.4 | -06 | 22 | 31.8]
+      linha 177 EpsilonDraconisB: [15 | 24 | 00.3 | -06 | 00 | 09.9] -> [15 | 24 | 00.3 | -06 | 00 | 09.9]
+      linha 178 Altais: [14 | 57 | 00.1 | -01 | 15 | 23.7] -> [14 | 57 | 00.1 | -01 | 15 | 23.7]
+      linha 179 Grumium: [12 | 42 | 04.5 | 12 | 01 | 30.1] -> [12 | 42 | 04.5 | 12 | 01 | 30.1]
+      linha 180 Eltanin: [15 | 19 | 29.8 | 16 | 46 | 28.8] -> [15 | 19 | 29.8 | 16 | 46 | 28.8]
+      linha 181 Rastaban: [11 | 04 | 30.8 | 17 | 26 | 36.1] -> [11 | 04 | 30.8 | 17 | 26 | 36.1]
+      linha 182 NuDraconis: [10 | 25 | 26.6 | 14 | 37 | 33.8] -> [10 | 25 | 26.6 | 14 | 37 | 33.8]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 302 Giausar: Alt(sec): célula convertida pelo Excel em data (13/04/2026) -> reconstruída como '13.4'
+      linha 302 Giausar: [339 | 26 | 01.4" | -12 | 17 | 13/04/2026] -> [339 | 26 | 01.4 | -12 | 17 | 13.4]
+      linha 303 2Draconis: [339 | 34 | 33.4 | -11 | 54 | 01.0] -> [339 | 34 | 33.4 | -11 | 54 | 01.0]
+      linha 304 KappaDraconis: [342 | 22 | 33.3 | -7 | 42 | 03.3"] -> [342 | 22 | 33.3 | -7 | 42 | 03.3]
+      linha 305 Thuban: Az(sec): célula convertida pelo Excel em data (21/03/2026) -> reconstruída como '21.3'
+      linha 305 Thuban: Alt(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 305 Thuban: [344 | 50 | 21/03/2026 | 2 | 32 | 28/03/2026] -> [344 | 50 | 21.3 | 2 | 32 | 28.3]
+      linha 306 Edasich: [351 | 12 | 04.6" | 11 | 15 | 52.8] -> [351 | 12 | 04.6 | 11 | 15 | 52.8]
+      linha 307 ThetaDraconis: Az(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 307 ThetaDraconis: [355 | 54 | 30/09/2026 | 12 | 36 | 38.4] -> [355 | 54 | 30.9 | 12 | 36 | 38.4]
+      linha 308 EtaDraconis: [358 | 56 | 58.2 | 9 | 54 | 35.8] -> [358 | 56 | 58.2 | 9 | 54 | 35.8]
+      linha 309 ZetaDraconis: Alt(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 309 ZetaDraconis: [3 | 41 | 39.4 | 5 | 29 | 16/04/2026] -> [3 | 41 | 39.4 | 5 | 29 | 16.4]
+      linha 310 ChiDraconis: Az(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 310 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 310 ChiDraconis: [7 | 43 | 23/09/2026 | -2 | 45 | 16/09/2026] -> [7 | 43 | 23.9 | -2 | 45 | 16.9]
+      linha 311 TauDraconis: [10 | 44 | 53.1 | -5 | 49 | 55.8] -> [10 | 44 | 53.1 | -5 | 49 | 55.8]
+      linha 312 EpsilonDraconis: Az(sec): célula convertida pelo Excel em data (23/05/2026) -> reconstruída como '23.5'
+      linha 312 EpsilonDraconis: Alt(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 312 EpsilonDraconis: [14 | 43 | 23/05/2026 | -5 | 16 | 16/02/2026] -> [14 | 43 | 23.5 | -5 | 16 | 16.2]
+      linha 313 Altais: Alt(sec): célula convertida pelo Excel em data (31/07/2026) -> reconstruída como '31.7'
+      linha 313 Altais: [14 | 4 | 53.5 | 0 | 32 | 31/07/2026] -> [14 | 4 | 53.5 | 0 | 32 | 31.7]
+      linha 314 Grumium: Az(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 314 Grumium: [11 | 10 | 10/09/2026 | 12 | 36 | 47.9] -> [11 | 10 | 10.9 | 12 | 36 | 47.9]
+      linha 315 NuDraconis: Az(sec): célula convertida pelo Excel em data (30/04/2026) -> reconstruída como '30.4'
+      linha 315 NuDraconis: Alt(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 315 NuDraconis: [8 | 45 | 30/04/2026 | 15 | 6 | 10/02/2026] -> [8 | 45 | 30.4 | 15 | 6 | 10.2]
+      linha 316 Rastaban: [9 | 15 | 50.0 | 17 | 56 | 50.0] -> [9 | 15 | 50.0 | 17 | 56 | 50.0]
+      linha 317 Eltanin: [13 | 33 | 26.0 | 17 | 28 | 48.9] -> [13 | 33 | 26.0 | 17 | 28 | 48.9]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 113 Giausar: [339 | 4 | 33.8 | -13 | 17 | 46.3] -> [339 | 4 | 33.8 | -13 | 17 | 46.3]
+      linha 114 KappaDraconis: Az(sec): célula convertida pelo Excel em data (12/04/2026) -> reconstruída como '12.4'
+      linha 114 KappaDraconis: [341 | 48 | 12/04/2026 | -8 | 34 | 42.3] -> [341 | 48 | 12.4 | -8 | 34 | 42.3]
+      linha 115 Thuban: [343 | 47 | 35.1 | 1 | 30 | 38.8] -> [343 | 47 | 35.1 | 1 | 30 | 38.8]
+      linha 116 Edasich: Alt(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 116 Edasich: [349 | 42 | 25.0 | 10 | 42 | 27/02/2026] -> [349 | 42 | 25.0 | 10 | 42 | 27.2]
+      linha 117 ThetaDraconis: Alt(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 117 ThetaDraconis: [354 | 20 | 00.1 | 12 | 17 | 22/06/2026] -> [354 | 20 | 00.1 | 12 | 17 | 22.6]
+      linha 118 EtaDraconis: Az(sec): célula convertida pelo Excel em data (26/05/2026) -> reconstruída como '26.5'
+      linha 118 EtaDraconis: Alt(sec): célula convertida pelo Excel em data (24/04/2026) -> reconstruída como '24.4'
+      linha 118 EtaDraconis: [357 | 30 | 26/05/2026 | 9 | 43 | 24/04/2026] -> [357 | 30 | 26.5 | 9 | 43 | 24.4]
+      linha 119 ZetaDraconis: Az(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 119 ZetaDraconis: [2 | 28 | 15/09/2026 | 5 | 28 | 49.1] -> [2 | 28 | 15.9 | 5 | 28 | 49.1]
+      linha 120 ChiDraconis: Alt(sec): célula convertida pelo Excel em data (27/01/2026) -> reconstruída como '27.1'
+      linha 120 ChiDraconis: [6 | 54 | 52.7 | -2 | 50 | 27/01/2026] -> [6 | 54 | 52.7 | -2 | 50 | 27.1]
+      linha 121 TauDraconis: [10 | 3 | 48.1 | -5 | 19 | 55.5] -> [10 | 3 | 48.1 | -5 | 19 | 55.5]
+      linha 122 EpsilonDraconis: Az(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 122 EpsilonDraconis: [14 | 0 | 10/02/2026 | -4 | 34 | 50.0] -> [14 | 0 | 10.2 | -4 | 34 | 50.0]
+      linha 123 Altais: [13 | 10 | 02.30 | 0 | 32 | 56.3] -> [13 | 10 | 02.30 | 0 | 32 | 56.3]
+      linha 124 Grumium: Alt(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 124 Grumium: [9 | 34 | 57.4 | 13 | 2 | 27/03/2026] -> [9 | 34 | 57.4 | 13 | 2 | 27.3]
+      linha 125 NuDraconis: Az(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 125 NuDraconis: Alt(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 125 NuDraconis: [7 | 2 | 25/07/2026 | 15 | 25 | 17/02/2026] -> [7 | 2 | 25.7 | 15 | 25 | 17.2]
+      linha 126 Rastaban: [7 | 23 | 39.9 | 18 | 17 | 46.9] -> [7 | 23 | 39.9 | 18 | 17 | 46.9]
+      linha 127 Eltanin: Az(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 127 Eltanin: Alt(sec): célula convertida pelo Excel em data (12/07/2026) -> reconstruída como '12.7'
+      linha 127 Eltanin: [11 | 43 | 10/02/2026 | 18 | 2 | 12/07/2026] -> [11 | 43 | 10.2 | 18 | 2 | 12.7]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 168 Giausar: [338 | 46 | 08.2 | -14 | 18 | 13.0] -> [338 | 46 | 08.2 | -14 | 18 | 13.0]
+      linha 169 KappaDraconis: [341 | 16 | 34.3 | -09 | 27 | 55.7] -> [341 | 16 | 34.3 | -09 | 27 | 55.7]
+      linha 170 Thuban: [342 | 47 | 31.6 | 01 | 03 | 02.5] -> [342 | 47 | 31.6 | 01 | 03 | 02.5]
+      linha 171 Edasich: [348 | 15 | 04.5 | 10 | 14 | 59.7] -> [348 | 15 | 04.5 | 10 | 14 | 59.7]
+      linha 172 ThetaDraconis: [352 | 47 | 09.3 | 12 | 02 | 32.0] -> [352 | 47 | 09.3 | 12 | 02 | 32.0]
+      linha 173 EtaDraconis: [356 | 04 | 58.7 | 09 | 38 | 57.0] -> [356 | 04 | 58.7 | 09 | 38 | 57.0]
+      linha 174 ZetaDraconis: [01 | 15 | 04.0 | 05 | 42 | 05.5] -> [01 | 15 | 04.0 | 05 | 42 | 05.5]
+      linha 175 ChiDraconisA: [06 | 05 | 45.2 | -01 | 56 | 14.1] -> [06 | 05 | 45.2 | -01 | 56 | 14.1]
+      linha 176 TauDraconis: [09 | 21 | 37.6 | -04 | 50 | 21.7] -> [09 | 21 | 37.6 | -04 | 50 | 21.7]
+      linha 177 EpsilonDraconisB: [13 | 15 | 21.7 | -03 | 44 | 25.9] -> [13 | 15 | 21.7 | -03 | 44 | 25.9]
+      linha 178 Altais: [12 | 13 | 46.9 | 00 | 28 | 57.1] -> [12 | 13 | 46.9 | 00 | 28 | 57.1]
+      linha 179 Grumium: [07 | 58 | 53.2 | 13 | 31 | 41.7] -> [07 | 58 | 53.2 | 13 | 31 | 41.7]
+      linha 180 Eltanin: [09 | 51 | 37.6 | 18 | 36 | 16.4] -> [09 | 51 | 37.6 | 18 | 36 | 16.4]
+      linha 181 Rastaban: [05 | 30 | 59.5 | 18 | 39 | 16.0] -> [05 | 30 | 59.5 | 18 | 39 | 16.0]
+      linha 182 NuDraconis: [05 | 18 | 55.0 | 15 | 46 | 26.8] -> [05 | 18 | 55.0 | 15 | 46 | 26.8]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 167 Giausar: [338 | 30 | 07.5 | -15 | 22 | 46.3] -> [338 | 30 | 07.5 | -15 | 22 | 46.3]
+      linha 168 KappaDraconis: [340 | 46 | 52.9 | -10 | 25 | 50.5] -> [340 | 46 | 52.9 | -10 | 25 | 50.5]
+      linha 169 Thuban: [341 | 49 | 01.2 | 00 | 17 | 48.8] -> [341 | 49 | 01.2 | 00 | 17 | 48.8]
+      linha 170 Edasich: [346 | 48 | 31.1 | 09 | 36 | 23.8] -> [346 | 48 | 31.1 | 09 | 36 | 23.8]
+      linha 171 ThetaDraconis: [351 | 14 | 19.6 | 11 | 36 | 46.6] -> [351 | 14 | 19.6 | 11 | 36 | 46.6]
+      linha 172 EtaDraconis: [354 | 39 | 01.0 | 09 | 23 | 10.2] -> [354 | 39 | 01.0 | 09 | 23 | 10.2]
+      linha 173 ZetaDraconis: [00 | 00 | 40.3 | 05 | 42 | 06.5] -> [00 | 00 | 40.3 | 05 | 42 | 06.5]
+      linha 174 ChiDraconisA: [05 | 15 | 05.4 | -01 | 35 | 40.6] -> [05 | 15 | 05.4 | -01 | 35 | 40.6]
+      linha 175 TauDraconis: [08 | 37 | 34.8 | -04 | 22 | 41.5] -> [08 | 37 | 34.8 | -04 | 22 | 41.5]
+      linha 176 EpsilonDraconisB: [12 | 28 | 07.8 | -02 | 56 | 56.6] -> [12 | 28 | 07.8 | -02 | 56 | 56.6]
+      linha 177 Altais: [11 | 15 | 00.6 | 00 | 59 | 34.2] -> [11 | 15 | 00.6 | 00 | 59 | 34.2]
+      linha 178 Grumium: [06 | 20 | 02.6 | 13 | 50 | 32.7] -> [06 | 20 | 02.6 | 13 | 50 | 32.7]
+      linha 179 Eltanin: [07 | 56 | 31.7 | 19 | 00 | 11.5] -> [07 | 56 | 31.7 | 19 | 00 | 11.5]
+      linha 180 Rastaban: [03 | 35 | 38.2 | 18 | 50 | 21.8] -> [03 | 35 | 38.2 | 18 | 50 | 21.8]
+      linha 181 NuDraconis: [03 | 32 | 58.0 | 15 | 57 | 13.2] -> [03 | 32 | 58.0 | 15 | 57 | 13.2]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 164 Giausar: [338 | 17 | 58.5 | -16 | 21 | 18.2] -> [338 | 17 | 58.5 | -16 | 21 | 18.2]
+      linha 165 KappaDraconis: [340 | 20 | 50.0 | -11 | 18 | 28.7] -> [340 | 20 | 50.0 | -11 | 18 | 28.7]
+      linha 166 Thuban: [340 | 54 | 30.2 | -00 | 24 | 25.9] -> [340 | 54 | 30.2 | -00 | 24 | 25.9]
+      linha 167 Edasich: [345 | 26 | 06.8 | 08 | 59 | 34.5] -> [345 | 26 | 06.8 | 08 | 59 | 34.5]
+      linha 168 ThetaDraconis: [349 | 45 | 15.6 | 11 | 12 | 12.1] -> [349 | 45 | 15.6 | 11 | 12 | 12.1]
+      linha 169 EtaDraconis: [353 | 16 | 08.5 | 09 | 08 | 31.1] -> [353 | 16 | 08.5 | 09 | 08 | 31.1]
+      linha 170 ZetaDraconis: [358 | 48 | 17.6 | 05 | 43 | 02.7] -> [358 | 48 | 17.6 | 05 | 43 | 02.7]
+      linha 171 ChiDraconisA: [04 | 25 | 03.0 | -01 | 17 | 27.5] -> [04 | 25 | 03.0 | -01 | 17 | 27.5]
+      linha 172 TauDraconis: [07 | 53 | 28.9 | -03 | 50 | 44.7] -> [07 | 53 | 28.9 | -03 | 50 | 44.7]
+      linha 173 EpsilonDraconis: [11 | 40 | 25.6 | -02 | 06 | 52.2] -> [11 | 40 | 25.6 | -02 | 06 | 52.2]
+      linha 174 Altais: [10 | 16 | 17.3 | 01 | 29 | 47.8] -> [10 | 16 | 17.3 | 01 | 29 | 47.8]
+      linha 175 Grumium: [04 | 42 | 57.4 | 14 | 09 | 04.2] -> [04 | 42 | 57.4 | 14 | 09 | 04.2]
+      linha 176 Eltanin: [06 | 03 | 18.1 | 19 | 22 | 58.2] -> [06 | 03 | 18.1 | 19 | 22 | 58.2]
+      linha 177 Rastaban: [01 | 42 | 50.4 | 19 | 00 | 40.2] -> [01 | 42 | 50.4 | 19 | 00 | 40.2]
+      linha 178 NuDraconis: [01 | 49 | 21.2 | 16 | 07 | 36.6] -> [01 | 49 | 21.2 | 16 | 07 | 36.6]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 165 Giausar: [338 | 08 | 22.0 | -17 | 23 | 40.2] -> [338 | 08 | 22.0 | -17 | 23 | 40.2]
+      linha 166 KappaDraconis: [339 | 56 | 51.7 | -12 | 15 | 33.6] -> [339 | 56 | 51.7 | -12 | 15 | 33.6]
+      linha 167 Thuban: [340 | 01 | 43.6 | -01 | 19 | 28.9] -> [340 | 01 | 43.6 | -01 | 19 | 28.9]
+      linha 168 Edasich: [344 | 04 | 51.1 | 08 | 15 | 15.1] -> [344 | 04 | 51.1 | 08 | 15 | 15.1]
+      linha 169 ThetaDraconis: [348 | 16 | 40.1 | 10 | 39 | 55.4] -> [348 | 16 | 40.1 | 10 | 39 | 55.4]
+      linha 170 EtaDraconis: [351 | 53 | 11.8 | 08 | 46 | 27.0] -> [351 | 53 | 11.8 | 08 | 46 | 27.0]
+      linha 171 ZetaDraconis: [357 | 35 | 04.9 | 05 | 37 | 01.5] -> [357 | 35 | 04.9 | 05 | 37 | 01.5]
+      linha 172 ChiDraconisA: [03 | 33 | 42.0 | -01 | 09 | 47.4] -> [03 | 33 | 42.0 | -01 | 09 | 47.4]
+      linha 173 TauDraconis: [07 | 07 | 42.2 | -03 | 24 | 12.3] -> [07 | 07 | 42.2 | -03 | 24 | 12.3]
+      linha 174 EpsilonDraconisB: [10 | 50 | 29.6 | -01 | 31 | 21.0] -> [10 | 50 | 29.6 | -01 | 31 | 21.0]
+      linha 175 Altais: [09 | 15 | 17.9 | 01 | 54 | 18.0] -> [09 | 15 | 17.9 | 01 | 54 | 18.0]
+      linha 176 Grumium: [03 | 03 | 37.8 | 14 | 20 | 03.3] -> [03 | 03 | 37.8 | 14 | 20 | 03.3]
+      linha 177 Eltanin: [04 | 07 | 11.9 | 19 | 37 | 34.3] -> [04 | 07 | 11.9 | 19 | 37 | 34.3]
+      linha 178 Rastaban: [359 | 48 | 04.9 | 19 | 02 | 36.8] -> [359 | 48 | 04.9 | 19 | 02 | 36.8]
+      linha 179 NuDraconis: [00 | 03 | 55.1 | 16 | 10 | 02.8] -> [00 | 03 | 55.1 | 16 | 10 | 02.8]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 165 Giausar: [308 | 01 | 56.7 | -18 | 25 | 21.7] -> [308 | 01 | 56.7 | -18 | 25 | 21.7]
+      linha 166 KappaDraconis: [339 | 35 | 46.8 | -13 | 12 | 39.9] -> [339 | 35 | 46.8 | -13 | 12 | 39.9]
+      linha 167 Thuban: [339 | 11 | 57.0 | -02 | 24 | 34.5] -> [339 | 11 | 57.0 | -02 | 24 | 34.5]
+      linha 168 Edasich: [342 | 46 | 31.8 | 07 | 29 | 27.3] -> [342 | 46 | 31.8 | 07 | 29 | 27.3]
+      linha 169 ThetaDraconis: [346 | 50 | 34.0 | 10 | 05 | 20.5] -> [346 | 50 | 34.0 | 10 | 05 | 20.5]
+      linha 170 EtaDraconis: [350 | 32 | 07.6 | 08 | 22 | 24.5] -> [350 | 32 | 07.6 | 08 | 22 | 24.5]
+      linha 171 ZetaDraconis: [356 | 22 | 47.5 | 05 | 29 | 52.8] -> [356 | 22 | 47.5 | 05 | 29 | 52.8]
+      linha 172 ChiDraconisA: [02 | 42 | 14.9 | -00 | 56 | 16.9] -> [02 | 42 | 14.9 | -00 | 56 | 16.9]
+      linha 173 TauDraconis: [06 | 21 | 17.5 | -02 | 55 | 35.5] -> [06 | 21 | 17.5 | -02 | 55 | 35.5]
+      linha 174 EpsilonDraconisB: [09 | 59 | 27.7 | -00 | 56 | 11.4] -> [09 | 59 | 27.7 | -00 | 56 | 11.4]
+      linha 175 Altais: [08 | 13 | 28.9 | 02 | 20 | 15.3] -> [08 | 13 | 28.9 | 02 | 20 | 15.3]
+      linha 176 Grumium: [01 | 24 | 33.0 | 14 | 27 | 29.4] -> [01 | 24 | 33.0 | 14 | 27 | 29.4]
+      linha 177 Eltanin: [02 | 11 | 12.2 | 19 | 47 | 35.0] -> [02 | 11 | 12.2 | 19 | 47 | 35.0]
+      linha 178 Rastaban: [357 | 54 | 14.4 | 19 | 00 | 09.0] -> [357 | 54 | 14.4 | 19 | 00 | 09.0]
+      linha 179 NuDraconis: [358 | 19 | 16.9 | 16 | 08 | 37.6] -> [358 | 19 | 16.9 | 16 | 08 | 37.6]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 65 Giausar: Az(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 65 Giausar: Alt(sec): célula convertida pelo Excel em data (21/03/2026) -> reconstruída como '21.3'
+      linha 65 Giausar: [337 | 58 | 26/01/2026 | -19 | 29 | 21/03/2026] -> [337 | 58 | 26.1 | -19 | 29 | 21.3]
+      linha 66 KappaDraconis: [339 | 17 | 03.0 | -14 | 12 | 42.5] -> [339 | 17 | 03.0 | -14 | 12 | 42.5]
+      linha 67 Thuban: [338 | 24 | 05.50 | -3 | 57 | 59.5] -> [338 | 24 | 05.50 | -3 | 57 | 59.5]
+      linha 68 Edasich: [341 | 29 | 34.0 | 6 | 30 | 01.0] -> [341 | 29 | 34.0 | 6 | 30 | 01.0]
+      linha 69 ThetaDraconis: Az(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 69 ThetaDraconis: [345 | 25 | 14/03/2026 | 9 | 18 | 53.1] -> [345 | 25 | 14.3 | 9 | 18 | 53.1]
+      linha 70 EtaDraconis: Az(sec): célula convertida pelo Excel em data (17/05/2026) -> reconstruída como '17.5'
+      linha 70 EtaDraconis: [349 | 11 | 17/05/2026 | 7 | 45 | 44.9] -> [349 | 11 | 17.5 | 7 | 45 | 44.9]
+      linha 71 ZetaDraconis: [355 | 9 | 56.2 | 5 | 7 | 49.9] -> [355 | 9 | 56.2 | 5 | 7 | 49.9]
+      linha 72 ChiDraconisA: [1 | 49 | 36.8 | -1 | 33 | 08.90] -> [1 | 49 | 36.8 | -1 | 33 | 08.90]
+      linha 73 TauDraconis: Az(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 73 TauDraconis: [5 | 33 | 16/03/2026 | -3 | 2 | 04.50] -> [5 | 33 | 16.3 | -3 | 2 | 04.50]
+      linha 74 EpsilonDraconisB: Az(sec): célula convertida pelo Excel em data (14/05/2026) -> reconstruída como '14.5'
+      linha 74 EpsilonDraconisB: [9 | 6 | 14/05/2026 | -1 | 11 | 38.8] -> [9 | 6 | 14.5 | -1 | 11 | 38.8]
+      linha 75 Altais: Az(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 75 Altais: [7 | 9 | 30/06/2026 | 2 | 26 | 04.30] -> [7 | 9 | 30.6 | 2 | 26 | 04.30]
+      linha 76 Grumium: [359 | 43 | 40.7 | 14 | 24 | 50.0] -> [359 | 43 | 40.7 | 14 | 24 | 50.0]
+      linha 77 Eltanin: [0 | 12 | 57.3 | 19 | 47 | 49.2] -> [0 | 12 | 57.3 | 19 | 47 | 49.2]
+      linha 78 Rastaban: [355 | 59 | 03.40 | 18 | 47 | 41.4] -> [355 | 59 | 03.40 | 18 | 47 | 41.4]
+      linha 79 NuDraconis: Az(sec): célula convertida pelo Excel em data (20/02/2026) -> reconstruída como '20.2'
+      linha 79 NuDraconis: [356 | 33 | 20/02/2026 | 15 | 57 | 06.60] -> [356 | 33 | 20.2 | 15 | 57 | 06.60]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 153 Eltanin: Az(sec): célula convertida pelo Excel em data (24/03/2026) -> reconstruída como '24.3'
+      linha 153 Eltanin: [358 | 16 | 24/03/2026 | 19 | 45 | 47.5] -> [358 | 16 | 24.3 | 19 | 45 | 47.5]
+      linha 154 Rastaban: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 154 Rastaban: Alt(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 154 Rastaban: [354 | 6 | 18/09/2026 | 18 | 33 | 26/07/2026] -> [354 | 6 | 18.9 | 18 | 33 | 26.7]
+      linha 155 NuDraconis: [354 | 49 | 33.1 | 15 | 44 | 44.4] -> [354 | 49 | 33.1 | 15 | 44 | 44.4]
+      linha 156 Grumium: [358 | 4 | 20.0 | 14 | 21 | 48.1] -> [358 | 4 | 20.0 | 14 | 21 | 48.1]
+      linha 157 Altais: Az(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 157 Altais: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 157 Altais: [6 | 5 | 27/03/2026 | 2 | 45 | 29/05/2026] -> [6 | 5 | 27.3 | 2 | 45 | 29.5]
+      linha 158 EpsilonDraconis: Alt(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 158 EpsilonDraconis: [8 | 12 | 32.0 | 0 | 46 | 21/07/2026] -> [8 | 12 | 32.0 | 0 | 46 | 21.7]
+      linha 159 TauDraconis: Az(sec): célula convertida pelo Excel em data (10/05/2026) -> reconstruída como '10.5'
+      linha 159 TauDraconis: [4 | 45 | 10/05/2026 | -2 | 46 | 54.9] -> [4 | 45 | 10.5 | -2 | 46 | 54.9]
+      linha 160 ChiDraconis: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 160 ChiDraconis: [0 | 57 | 29/06/2026 | -1 | 28 | 55.4] -> [0 | 57 | 29.6 | -1 | 28 | 55.4]
+      linha 161 ZetaDraconis: Alt(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 161 ZetaDraconis: [353 | 58 | 51.6 | 4 | 52 | 13/01/2026] -> [353 | 58 | 51.6 | 4 | 52 | 13.1]
+      linha 162 EtaDraconis: Az(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 162 EtaDraconis: [347 | 53 | 15/02/2026 | 7 | 12 | 45.2] -> [347 | 53 | 15.2 | 7 | 12 | 45.2]
+      linha 163 Edasich: Az(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 163 Edasich: Alt(sec): célula convertida pelo Excel em data (31/05/2026) -> reconstruída como '31.5'
+      linha 163 Edasich: [340 | 16 | 19/03/2026 | 5 | 35 | 31/05/2026] -> [340 | 16 | 19.3 | 5 | 35 | 31.5]
+      linha 164 Thuban: Alt(sec): célula convertida pelo Excel em data (15/06/2026) -> reconstruída como '15.6'
+      linha 164 Thuban: [337 | 39 | 41.9 | -5 | 0 | 15/06/2026] -> [337 | 39 | 41.9 | -5 | 0 | 15.6]
+      linha 165 KappaDraconis: Az(sec): célula convertida pelo Excel em data (27/04/2026) -> reconstruída como '27.4'
+      linha 165 KappaDraconis: [339 | 1 | 27/04/2026 | -15 | 11 | 55.8] -> [339 | 1 | 27.4 | -15 | 11 | 55.8]
+      linha 166 Glausar: Az(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 166 Glausar: [337 | 58 | 15/03/2026 | -20 | 31 | 47.0] -> [337 | 58 | 15.3 | -20 | 31 | 47.0]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 155 Giausar: [338 | 01 | 17.1 | -21 | 35 | 00.0] -> [338 | 01 | 17.1 | -21 | 35 | 00.0]
+      linha 156 KappaDraconis: [338 | 48 | 34.3 | -16 | 12 | 37.9] -> [338 | 48 | 34.3 | -16 | 12 | 37.9]
+      linha 157 Thuban: [336 | 57 | 44.8 | -06 | 05 | 20.1] -> [336 | 57 | 44.8 | -06 | 05 | 20.1]
+      linha 158 Edasich: [339 | 05 | 12.2 | 04 | 46 | 57.3] -> [339 | 05 | 12.2 | 04 | 46 | 57.3]
+      linha 159 ThetaDraconis: [ 342 | 43 | 07.5 | 07 | 53 | 27.0] -> [342 | 43 | 07.5 | 07 | 53 | 27.0]
+      linha 160 EtaDraconis: [346 | 36 | 21.6 | 06 | 43 | 02.4] -> [346 | 36 | 21.6 | 06 | 43 | 02.4]
+      linha 161 ZetaDraconis: [452 | 48 | 04.0 | 04 | 42 | 49.9] -> [452 | 48 | 04.0 | 04 | 42 | 49.9]
+      linha 162 ChiDraconisA: [00 | 04 | 47.2 | -00 | 45 | 37.2] -> [00 | 04 | 47.2 | -00 | 45 | 37.2]
+      linha 163 TauDraconis: [03 | 55 | 59.7 | -01 | 55 | 54.3] -> [03 | 55 | 59.7 | -01 | 55 | 54.3]
+      linha 164 EpsilonDraconisB: [07 | 17 | 12.6 | 00 | 08 | 06.4] -> [07 | 17 | 12.6 | 00 | 08 | 06.4]
+      linha 165 Altais: [04 | 59 | 57.8 | 03 | 14 | 52.6] -> [04 | 59 | 57.8 | 03 | 14 | 52.6]
+      linha 166 Grumium: [356 | 24 | 28.4 | 14 | 17 | 18.9] -> [356 | 24 | 28.4 | 14 | 17 | 18.9]
+      linha 167 Eltanin: [356 | 19 | 11.8 | 19 | 40 | 25.1] -> [356 | 19 | 11.8 | 19 | 40 | 25.1]
+      linha 168 Rastaban: [352 | 13 | 44.2 | 18 | 16 | 12.4] -> [352 | 13 | 44.2 | 18 | 16 | 12.4]
+      linha 169 NuDraconis: [353 | 05 | 48.4 | 25 | 30 | 21.4] -> [353 | 05 | 48.4 | 25 | 30 | 21.4]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 152 Giausar: [338 | 07 | 42.4 | -22 | 38 | 08.1] -> [338 | 07 | 42.4 | -22 | 38 | 08.1]
+      linha 153 KappaDraconis: [338 | 38 | 37.0 | -17 | 13 | 58.8] -> [338 | 38 | 37.0 | -17 | 13 | 58.8]
+      linha 154 Thuban: [336 | 18 | 33.6 | -07 | 12 | 23.1] -> [336 | 18 | 33.6 | -07 | 12 | 23.1]
+      linha 155 Edasich: [337 | 56 | 40.0 | 03 | 34 | 59.3] -> [337 | 56 | 40.0 | 03 | 34 | 59.3]
+      linha 156 ThetaDraconis: [341 | 25 | 07.6 | 06 | 54 | 46.5] -> [341 | 25 | 07.6 | 06 | 54 | 46.5]
+      linha 157 EtaDraconis: [345 | 21 | 08.3 | 05 | 54 | 27.3] -> [345 | 21 | 08.3 | 05 | 54 | 27.3]
+      linha 158 ZetaDraconis: [351 | 38 | 03.1 | 04 | 09 | 45.7] -> [351 | 38 | 03.1 | 04 | 09 | 45.7]
+      linha 159 ChiDraconisA: [359 | 11 | 51.2 | -01 | 28 | 40.0] -> [359 | 11 | 51.2 | -01 | 28 | 40.0]
+      linha 160 TauDraconis: [03 | 06 | 03.1 | -02 | 24 | 00.2] -> [03 | 06 | 03.1 | -02 | 24 | 00.2]
+      linha 161 EpsilonDraconisB: [06 | 20 | 37.0 | -00 | 03 | 49.0] -> [06 | 20 | 37.0 | -00 | 03 | 49.0]
+      linha 162 Altais: [03 | 53 | 28.0 | 03 | 14 | 39.2] -> [03 | 53 | 28.0 | 03 | 14 | 39.2]
+      linha 163 Grumium: [354 | 44 | 49.7 | 14 | 00 | 27.7] -> [354 | 44 | 49.7 | 14 | 00 | 27.7]
+      linha 164 Eltanin: [354 | 22 | 14.0 | 19 | 23 | 56.1] -> [354 | 22 | 14.0 | 19 | 23 | 56.1]
+      linha 165 Rastaban: [350 | 22 | 09.8 | 17 | 47 | 39.1] -> [350 | 22 | 09.8 | 17 | 47 | 39.1]
+      linha 166 NuDraconis: Az(sec): valor malformado '51.' corrigido para '51'
+      linha 166 NuDraconis: [351 | 22 | 51. | 15 | 04 | 00.6] -> [351 | 22 | 51 | 15 | 04 | 00.6]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 175 Giausar: [338 | 17 | 30.1 | -23 | 40 | 31.7] -> [338 | 17 | 30.1 | -23 | 40 | 31.7]
+      linha 176 KappaDraconis: [338 | 31 | 44.1 | -18 | 15 | 20.8] -> [338 | 31 | 44.1 | -18 | 15 | 20.8]
+      linha 177 Thuban: [335 | 42 | 34.9 | -08 | 20 | 43.4] -> [335 | 42 | 34.9 | -08 | 20 | 43.4]
+      linha 178 Edasich: [336 | 51 | 28.0 | 02 | 43 | 41.0] -> [336 | 51 | 28.0 | 02 | 43 | 41.0]
+      linha 179 ThetaDraconis: [340 | 10 | 13.8 | 06 | 06 | 51.9] -> [340 | 10 | 13.8 | 06 | 06 | 51.9]
+      linha 180 EtaDraconis: [344 | 08 | 28.0 | 05 | 18 | 31.0] -> [344 | 08 | 28.0 | 05 | 18 | 31.0]
+      linha 181 ZetaDraconis: [350 | 29 | 39.2 | 03 | 54 | 06.9] -> [350 | 29 | 39.2 | 03 | 54 | 06.9]
+      linha 182 ChiDraconisA: [358 | 19 | 19.7 | -00 | 54 | 09.8] -> [358 | 19 | 19.7 | -00 | 54 | 09.8]
+      linha 183 TauDraconis: [02 | 15 | 56.9 | -01 | 38 | 18.4] -> [02 | 15 | 56.9 | -01 | 38 | 18.4]
+      linha 184 EpsilonDraconisB: [05 | 23 | 26.3 | 00 | 37 | 10.5] -> [05 | 23 | 26.3 | 00 | 37 | 10.5]
+      linha 185 Altais: [02 | 46 | 46.1 | 03 | 35 | 31.2] -> [02 | 46 | 46.1 | 03 | 35 | 31.2]
+      linha 186 Grumium: [353 | 06 | 38.9 | 13 | 46 | 12.3] -> [353 | 06 | 38.9 | 13 | 46 | 12.3]
+      linha 187 Eltanin: [352 | 27 | 01.2 | 19 | 07 | 10.2] -> [352 | 27 | 01.2 | 19 | 07 | 10.2]
+      linha 188 Rastaban: [348 | 32 | 59.9 | 17 | 19 | 42.0] -> [348 | 32 | 59.9 | 17 | 19 | 42.0]
+      linha 189 NuDraconis: [349 | 42 | 00.1 | 14 | 39 | 41.6] -> [349 | 42 | 00.1 | 14 | 39 | 41.6]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 174 Giausar: [338 | 30 | 45.5 | -24 | 42 | 23.7] -> [338 | 30 | 45.5 | -24 | 42 | 23.7]
+      linha 175 KappaDraconis: [338 | 27 | 55.8 | -19 | 16 | 57.2] -> [338 | 27 | 55.8 | -19 | 16 | 57.2]
+      linha 176 Thuban: [335 | 09 | 38.7 | -09 | 30 | 35.7] -> [335 | 09 | 38.7 | -09 | 30 | 35.7]
+      linha 177 Edasich: [335 | 49 | 17.3 | 01 | 42 | 11.5] -> [335 | 49 | 17.3 | 01 | 42 | 11.5]
+      linha 178 ThetaDraconis: [338 | 58 | 06.3 | 05 | 10 | 15.5] -> [338 | 58 | 06.3 | 05 | 10 | 15.5]
+      linha 179 EtaDraconis: [342 | 58 | 03.1 | 04 | 33 | 05.1] -> [342 | 58 | 03.1 | 04 | 33 | 05.1]
+      linha 180 ZetaDraconis: [349 | 22 | 37.8 | 03 | 27 | 02.3] -> [349 | 22 | 37.8 | 03 | 27 | 02.3]
+      linha 181 ChiDraconisA: [357 | 27 | 02.4 | -00 | 55 | 27.7] -> [357 | 27 | 02.4 | -00 | 55 | 27.7]
+      linha 182 TauDraconis: [01 | 25 | 31.2 | -01 | 27 | 54.6] -> [01 | 25 | 31.2 | -01 | 27 | 54.6]
+      linha 183 EpsilonDraconisB: [04 | 25 | 29.1 | 00 | 52 | 28.1] -> [04 | 25 | 29.1 | 00 | 52 | 28.1]
+      linha 184 Altais: [01 | 39 | 39.5 | 03 | 43 | 03.0] -> [01 | 39 | 39.5 | 03 | 43 | 03.0]
+      linha 185 Grumium: [351 | 29 | 38.0 | 13 | 24 | 12.1] -> [351 | 29 | 38.0 | 13 | 24 | 12.1]
+      linha 186 Eltanin: [350 | 33 | 14.8 | 18 | 42 | 41.3] -> [350 | 33 | 14.8 | 18 | 42 | 41.3]
+      linha 187 Rastaban: [346 | 45 | 54.0 | 16 | 44 | 12.3] -> [346 | 45 | 54.0 | 16 | 44 | 12.3]
+      linha 188 NuDraconis: [348 | 02 | 53.9 | 14 | 07 | 46.7] -> [348 | 02 | 53.9 | 14 | 07 | 46.7]

@@ -1,0 +1,16 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Giausar	04/07/2026	343	7	33.5	-5	57	23.7
+KappaDraconis	04/07/2026	347	21	44.8	-1	54	48.2
+Thuban	04/07/2026	352	57	21.8	6	12	49.8
+Edasich	04/07/2026	2	0	38.7	12	25	9.6
+ThetaDraconis	04/07/2026	6	54	48.0	12	7	2.5
+EtaDraconis	04/07/2026	8	49	24.1	8	34	24.0
+ZetaDraconis	04/07/2026	11	45	51.6	2	54	28.7
+ChiDraconis	04/07/2026	12	44	16.2	-6	42	31.8
+TauDraconis	04/07/2026	14	43	57.0	-10	11	54.4
+EpsilonDraconis	04/07/2026	18	43	21.1	-10	57	48.1
+Altais	04/07/2026	19	26	19.3	-6	54	27.0
+Grumium	04/07/2026	21	8	37.8	7	9	18.9
+NuDraconis	04/07/2026	19	44	30.6	10	15	19.5
+Rastaban	04/07/2026	21	10	48.3	12	46	3.4
+Eltanin	04/07/2026	24	57	56.9	10	58	59.3

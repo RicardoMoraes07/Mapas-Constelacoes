@@ -1,0 +1,16 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Eltanin	18/08/2026	358	16	24.3	19	45	47.5
+Rastaban	18/08/2026	354	6	18.9	18	33	26.7
+NuDraconis	18/08/2026	354	49	33.1	15	44	44.4
+Grumium	18/08/2026	358	4	20.0	14	21	48.1
+Altais	18/08/2026	6	5	27.3	2	45	29.5
+EpsilonDraconis	18/08/2026	8	12	08.9	-0	10	25.0
+TauDraconis	18/08/2026	4	45	10.5	-2	46	54.9
+ChiDraconis	18/08/2026	0	57	29.6	-1	28	55.4
+ZetaDraconis	18/08/2026	353	58	51.6	4	52	13.1
+EtaDraconis	18/08/2026	347	53	15.2	7	12	45.2
+Edasich	18/08/2026	340	16	19.3	5	35	31.5
+ThetaDraconis	18/08/2026	344	02	46.3	8	40	44.4
+Thuban	18/08/2026	337	39	41.9	-5	0	15.6
+KappaDraconis	18/08/2026	339	1	27.4	-15	11	55.8
+Glausar	18/08/2026	337	58	15.3	-20	31	47.0
