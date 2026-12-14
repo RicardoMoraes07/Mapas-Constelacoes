@@ -1,0 +1,267 @@
+LOG DA CONSTELAÇÃO: Corvus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Corvus   |   Arquivos gerados: 31  (30 com dados da planilha, 1 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Corvus ' (45 linhas), 'Corvus' (116 linhas)  -> padronizado como 'Corvus' / pasta 'Corvus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Corvus. Lista de estrelas copiada do dia 15/08/2026: Gienah, Kraz, Algorab, EpsilonCorvi, Alchiba
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'EtaCorvi' aparece só em 11 de 30 dias: 04/06/2026, 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 09/08/2026, 27/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   07/06/2026 e 22/06/2026: 6 de 6 estrela(s) com Az/Alt EXATAMENTE iguais — as posições deveriam mudar de um dia para outro. Estrelas: Gienah, Kraz, Algorab, EpsilonCorvi, Alchiba, EtaCorvi
+
+2.4 Problemas por dia
+   [01/06/2026] aba '01062026-Concluido'
+      - linha 222 Algorab: Az(min): valor com casas decimais ('23.4'') — esperado inteiro
+   [22/06/2026] aba '22062026- Concluído'
+      - linha 134 Kraz: Azimute (244.60°) destoa da trajetória da estrela nos dias vizinhos em ~10° — possível erro de digitação
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 476 Alchiba: Alt(sec): segundos com 2 casas decimais ('07.80') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 220 Gienah: [274° | 00' | 11.7" | 79 | 43' | 32.2"] -> [274 | 00 | 11.7 | 79 | 43 | 32.2]
+      linha 221 Kraz: [228° | 39' | 06.5" | 82 | 31' | 46.1"] -> [228 | 39 | 06.5 | 82 | 31 | 46.1]
+      linha 222 Algorab: [285° | 23.4' | 35.2" | 82 | 47' | 55.0"] -> [285 | 23.4 | 35.2 | 82 | 47 | 55.0]
+      linha 223 EpsilonCorvi: [248° | 18' | 50.4" | 77 | 54' | 41.8"] -> [248 | 18 | 50.4 | 77 | 54 | 41.8]
+      linha 224 Alchiba: [239° | 59' | 15.7" | 76 | 46' | 41.2"] -> [239 | 59 | 15.7 | 76 | 46 | 41.2]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 365 Gienah: [272° | 18' | 29.2" | 76° | 55' | 48.2"] -> [272 | 18 | 29.2 | 76 | 55 | 48.2]
+      linha 366 Kraz: [238° | 41' | 07.5" | 80° | 15' | 47.8"] -> [238 | 41 | 07.5 | 80 | 15 | 47.8]
+      linha 367 Algorab: [280° | 18' | 30.4" | 80° | 04' | 00.9"] -> [280 | 18 | 30.4 | 80 | 04 | 00.9]
+      linha 368 EpsilonCorvi: [251° | 24' | 41.8" | 75° | 16' | 52.0"] -> [251 | 24 | 41.8 | 75 | 16 | 52.0]
+      linha 369 Alchiba: [244° | 07' | 44.2" | 74° | 18' | 07.1"] -> [244 | 07 | 44.2 | 74 | 18 | 07.1]
+      linha 370 EtaCorvi: [282° | 55' | 59.6" | 80° | 29' | 47.7"] -> [282 | 55 | 59.6 | 80 | 29 | 47.7]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 134 Gienah: [271° | 02' | 31.1'' | 74° | 07' | 35.4''] -> [271 | 02 | 31.1 | 74 | 07 | 35.4]
+      linha 135 Kraz: [244° | 36' | 06.8'' | 77° | 47' | 28.5''] -> [244 | 36 | 06.8 | 77 | 47 | 28.5]
+      linha 136 Algorab: [277° | 13' | 36.2'' | 77° | 17' | 44.4''] -> [277 | 13 | 36.2 | 77 | 17 | 44.4]
+      linha 137 EpsilonCorvi: [253° | 24' | 15.7'' | 72° | 36' | 22.1''] -> [253 | 24 | 15.7 | 72 | 36 | 22.1]
+      linha 138 Alchiba: [246° | 58' | 40.3'' | 71° | 44' | 46.5''] -> [246 | 58 | 40.3 | 71 | 44 | 46.5]
+      linha 139 EtaCorvi: [279° | 11' | 17.9'' | 77° | 44' | 39.5''] -> [279 | 11 | 17.9 | 77 | 44 | 39.5]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 220 Gienah: [270° | 00' | 38.0" | 71° | 19' | 54.0"] -> [270 | 00 | 38.0 | 71 | 19 | 54.0]
+      linha 221 Kraz: [248° | 19' | 01.0" | 75° | 13' | 32.7"] -> [248 | 19 | 01.0 | 75 | 13 | 32.7]
+      linha 222 Algorab: [275° | 04' | 55.0" | 74° | 30' | 55.4"] -> [275 | 04 | 55.0 | 74 | 30 | 55.4]
+      linha 223 EpsilonCorvi: [254° | 43' | 22.1" | 69° | 55' | 06.6"] -> [254 | 43 | 22.1 | 69 | 55 | 06.6]
+      linha 224 Alchiba: [248° | 59' | 11.1" | 69° | 09' | 18.4"] -> [248 | 59 | 11.1 | 69 | 09 | 18.4]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 116 Gienah: [269° | 07' | 11.4'' | 68° | 31' | 54.8''] -> [269 | 07 | 11.4 | 68 | 31 | 54.8]
+      linha 117 Kraz: [250° | 45' | 46.7'' | 72° | 36' | 04.7''] -> [250 | 45 | 46.7 | 72 | 36 | 04.7]
+      linha 118 Algorab: [273° | 26' | 48.7'' | 71° | 43' | 23.5''] -> [273 | 26 | 48.7 | 71 | 43 | 23.5]
+      linha 119 EpsilonCorvi: [255° | 36' | 02.3'' | 67° | 12' | 41.9''] -> [255 | 36 | 02.3 | 67 | 12 | 41.9]
+      linha 120 Alchiba: [250° | 25' | 22.2'' | 66° | 31' | 42.5''] -> [250 | 25 | 22.2 | 66 | 31 | 42.5]
+      linha 121 EtaCorvi: [274° | 45' | 22.5'' | 72° | 11' | 17.9''] -> [274 | 45 | 22.5 | 72 | 11 | 17.9]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 130 Gienah: [268° | 19' | 09.2'' | 65° | 43' | 31.3''] -> [268 | 19 | 09.2 | 65 | 43 | 31.3]
+      linha 131 Kraz: [252° | 25' | 21.1'' | 69° | 56' | 16.6''] -> [252 | 25 | 21.1 | 69 | 56 | 16.6]
+      linha 132 Algorab: [272° | 07' | 03.6'' | 68° | 55' | 13.2''] -> [272 | 07 | 03.6 | 68 | 55 | 13.2]
+      linha 133 EpsilonCorvi: [256° | 10' | 29.2'' | 64° | 29' | 17.7''] -> [256 | 10 | 29.2 | 64 | 29 | 17.7]
+      linha 134 Alchiba: [251° | 27' | 13.1'' | 63° | 52' | 25.2''] -> [251 | 27 | 13.1 | 63 | 52 | 25.2]
+      linha 135 EtaCorvi: [273° | 14' | 46.9'' | 69° | 23' | 20.7''] -> [273 | 14 | 46.9 | 69 | 23 | 20.7]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 189 Gienah: [267° | 34' | 44.0" | 62° | 56' | 05.5"] -> [267 | 34 | 44.0 | 62 | 56 | 05.5]
+      linha 190 Kraz: [253° | 33' | 51.3" | 67° | 15' | 57.9"] -> [253 | 33 | 51.3 | 67 | 15 | 57.9]
+      linha 191 Algorab: [270° | 59' | 07.7" | 66° | 07' | 40.5"] -> [270 | 59 | 07.7 | 66 | 07 | 40.5]
+      linha 192 EpsilonCorvi: [256°  | 31' | 49.0" | 61° | 46' | 30.8"] -> [256 | 31 | 49.0 | 61 | 46 | 30.8]
+      linha 193 Alchiba: [252° | 11' | 12.6" | 61° | 13' | 17.2"] -> [252 | 11 | 12.6 | 61 | 13 | 17.2]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 133 Gienah: [271° | 02' | 31.1'' | 74° | 07' | 35.4''] -> [271 | 02 | 31.1 | 74 | 07 | 35.4]
+      linha 134 Kraz: [244° | 36' | 06.8'' | 77° | 47' | 28.5''] -> [244 | 36 | 06.8 | 77 | 47 | 28.5]
+      linha 135 Algorab: [277° | 13' | 36.2'' | 77° | 17' | 44.4''] -> [277 | 13 | 36.2 | 77 | 17 | 44.4]
+      linha 136 EpsilonCorvi: [253° | 24' | 15.7'' | 72° | 36' | 22.1''] -> [253 | 24 | 15.7 | 72 | 36 | 22.1]
+      linha 137 Alchiba: [246° | 58' | 40.3'' | 71° | 44' | 46.5''] -> [246 | 58 | 40.3 | 71 | 44 | 46.5]
+      linha 138 EtaCorvi: [279° | 11' | 17.9'' | 77° | 44' | 39.5''] -> [279 | 11 | 17.9 | 77 | 44 | 39.5]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 124 Gienah: [266 | 12 | 32.4 | 57 | 19 | 59.7] -> [266 | 12 | 32.4 | 57 | 19 | 59.7]
+      linha 125 Kraz: [254 | 52 | 17.3 | 61 | 51 | 59.7] -> [254 | 52 | 17.3 | 61 | 51 | 59.7]
+      linha 126 Algorab: [269 | 04 | 49.2 | 60 | 31 | 09.4] -> [269 | 04 | 49.2 | 60 | 31 | 09.4]
+      linha 127 EpsilonCorvi: [256 | 47 | 16.3 | 56 | 18 | 54.0] -> [256 | 47 | 16.3 | 56 | 18 | 54.0]
+      linha 128 Alchiba: [253 | 01 | 37.2 | 55 | 51 | 55.0] -> [253 | 01 | 37.2 | 55 | 51 | 55.0]
+      linha 129 EtaCorvi: [269 | 53 | 46.0 | 60 | 59 | 26.3] -> [269 | 53 | 46.0 | 60 | 59 | 26.3]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 182 Gienah: Az(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 182 Gienah: Alt(sec): célula convertida pelo Excel em data (05/03/2026) -> reconstruída como '5.3'
+      linha 182 Gienah: [265 | 33 | 27/02/2026 | 54 | 33 | 05/03/2026] -> [265 | 33 | 27.2 | 54 | 33 | 5.3]
+      linha 183 Kraz: Az(sec): célula convertida pelo Excel em data (06/03/2026) -> reconstruída como '6.3'
+      linha 183 Kraz: Alt(sec): célula convertida pelo Excel em data (13/07/2026) -> reconstruída como '13.7'
+      linha 183 Kraz: [255 | 12 | 06/03/2026 | 59 | 10 | 13/07/2026] -> [255 | 12 | 6.3 | 59 | 10 | 13.7]
+      linha 184 Algorab: Az(sec): célula convertida pelo Excel em data (27/04/2026) -> reconstruída como '27.4'
+      linha 184 Algorab: [268 | 14 | 27/04/2026 | 57 | 43 | 47.0] -> [268 | 14 | 27.4 | 57 | 43 | 47.0]
+      linha 185 EpsilonCorvi: Az(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 185 EpsilonCorvi: Alt(sec): célula convertida pelo Excel em data (02/03/2026) -> reconstruída como '2.3'
+      linha 185 EpsilonCorvi: [256 | 45 | 10/04/2026 | 53 | 36 | 02/03/2026] -> [256 | 45 | 10.4 | 53 | 36 | 2.3]
+      linha 186 Alchiba: Az(sec): célula convertida pelo Excel em data (09/06/2026) -> reconstruída como '9.6'
+      linha 186 Alchiba: [253 | 13 | 09/06/2026 | 53 | 11 | 50.4] -> [253 | 13 | 9.6 | 53 | 11 | 50.4]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 422 Gienah: Az(sec): célula convertida pelo Excel em data (07/09/2026) -> reconstruída como '7.9'
+      linha 422 Gienah: [264 | 55 | 07/09/2026 | 51 | 44 | 55.0] -> [264 | 55 | 7.9 | 51 | 44 | 55.0]
+      linha 423 Kraz: Alt(sec): célula convertida pelo Excel em data (05/02/2026) -> reconstruída como '5.2'
+      linha 423 Kraz: [255 | 22 | 57.1 | 56 | 27 | 05/02/2026] -> [255 | 22 | 57.1 | 56 | 27 | 5.2]
+      linha 424 Algorab: Alt(sec): célula convertida pelo Excel em data (13/09/2026) -> reconstruída como '13.9'
+      linha 424 Algorab: [267 | 27 | 00.2 | 54 | 55 | 13/09/2026] -> [267 | 27 | 00.2 | 54 | 55 | 13.9]
+      linha 425 EpsilonCorvi: Az(sec): célula convertida pelo Excel em data (09/03/2026) -> reconstruída como '9.3'
+      linha 425 EpsilonCorvi: [256 | 38 | 09/03/2026 | 50 | 51 | 46.0] -> [256 | 38 | 9.3 | 50 | 51 | 46.0]
+      linha 426 Alchiba: Alt(sec): célula convertida pelo Excel em data (09/09/2026) -> reconstruída como '9.9'
+      linha 426 Alchiba: [253 | 17 | 51.0 | 50 | 30 | 09/09/2026] -> [253 | 17 | 51.0 | 50 | 30 | 9.9]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 181 Gienah: Az(sec): célula convertida pelo Excel em data (16/07/2026) -> reconstruída como '16.7'
+      linha 181 Gienah: Alt(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 181 Gienah: [264 | 17 | 16/07/2026 | 48 | 58 | 28/03/2026] -> [264 | 17 | 16.7 | 48 | 58 | 28.3]
+      linha 182 Kraz: Alt(sec): célula convertida pelo Excel em data (10/03/2026) -> reconstruída como '10.3'
+      linha 182 Kraz: [255 | 26 | 41.3 | 53 | 45 | 10/03/2026] -> [255 | 26 | 41.3 | 53 | 45 | 10.3]
+      linha 183 Algorab: Alt(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 183 Algorab: [266 | 41 | 41.0 | 52 | 8 | 10/02/2026] -> [266 | 41 | 41.0 | 52 | 8 | 10.2]
+      linha 184 EpsilonCorvi: Az(sec): célula convertida pelo Excel em data (01/04/2026) -> reconstruída como '1.4'
+      linha 184 EpsilonCorvi: Alt(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 184 EpsilonCorvi: [256 | 27 | 01/04/2026 | 48 | 9 | 12/06/2026] -> [256 | 27 | 1.4 | 48 | 9 | 12.6]
+      linha 185 Alchiba: [253 | 16 | 50.1 | 47 | 50 | 06.0] -> [253 | 16 | 50.1 | 47 | 50 | 06.0]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 176 Gienah: Alt(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 176 Gienah: [263 | 39 | 39.0 | 46 | 11 | 26/07/2026] -> [263 | 39 | 39.0 | 46 | 11 | 26.7]
+      linha 177 Kraz: [255 | 24 | 38.7 | 51 | 2 | 36.2] -> [255 | 24 | 38.7 | 51 | 2 | 36.2]
+      linha 178 Algorab: [265 | 57 | 54.7 | 49 | 20 | 33.2] -> [265 | 57 | 54.7 | 49 | 20 | 33.2]
+      linha 179 EpsilonCorvi: [256 | 12 | 22.0 | 45 | 26 | 00.9] -> [256 | 12 | 22.0 | 45 | 26 | 00.9]
+      linha 180 Alchiba: Alt(sec): célula convertida pelo Excel em data (17/01/2026) -> reconstruída como '17.1'
+      linha 180 Alchiba: [253 | 10 | 58.1 | 45 | 9 | 17/01/2026] -> [253 | 10 | 58.1 | 45 | 9 | 17.1]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 312 Gienah: [263 | 2 | 2.6 | 43 | 23 | 34.9] -> [263 | 2 | 2.6 | 43 | 23 | 34.9]
+      linha 313 Kraz: Alt(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 313 Kraz: [255 | 17 | 46.9 | 48 | 19 | 12/06/2026] -> [255 | 17 | 46.9 | 48 | 19 | 12.6]
+      linha 314 Algorab: Az(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 314 Algorab: [265 | 15 | 14/01/2026 | 46 | 32 | 9] -> [265 | 15 | 14.1 | 46 | 32 | 9]
+      linha 315 EpsilonCorvi: [255 | 54 | 37.3 | 42 | 41 | 56.4] -> [255 | 54 | 37.3 | 42 | 41 | 56.4]
+      linha 316 Alchiba: Alt(sec): célula convertida pelo Excel em data (30/04/2026) -> reconstruída como '30.4'
+      linha 316 Alchiba: [253 | 0 | 53.6 | 42 | 27 | 30/04/2026] -> [253 | 0 | 53.6 | 42 | 27 | 30.4]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 130 Gienah: [262 | 24 | 17.5 | 40 | 37 | 55.7] -> [262 | 24 | 17.5 | 40 | 37 | 55.7]
+      linha 131 Kraz: [255 | 06 | 49.2 | 45 | 37 | 36.2] -> [255 | 06 | 49.2 | 45 | 37 | 36.2]
+      linha 132 Algorab: [264 | 33 | 18.2 | 43 | 45 | 42.0] -> [264 | 33 | 18.2 | 43 | 45 | 42.0]
+      linha 133 EpsilonCorvi: [255 | 34 | 06.9 | 40 | 00 | 07.8] -> [255 | 34 | 06.9 | 40 | 00 | 07.8]
+      linha 134 Alchiba: [252 | 47 | 06.2 | 39 | 47 | 57.3] -> [252 | 47 | 06.2 | 39 | 47 | 57.3]
+      linha 135 EtaCorvi: [265 | 07 | 27.2 | 44 | 13 | 23.6] -> [265 | 07 | 27.2 | 44 | 13 | 23.6]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 172 Gienah: Az(sec): célula convertida pelo Excel em data (14/08/2026) -> reconstruída como '14.8'
+      linha 172 Gienah: [261 | 46 | 14/08/2026 | 37 | 51 | 42.8] -> [261 | 46 | 14.8 | 37 | 51 | 42.8]
+      linha 173 Kraz: Alt(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 173 Kraz: [254 | 52 | 18.0 | 42 | 55 | 28/05/2026] -> [254 | 52 | 18.0 | 42 | 55 | 28.5]
+      linha 174 Algorab: [263 | 51 | 49.7 | 40 | 58 | 43.1] -> [263 | 51 | 49.7 | 40 | 58 | 43.1]
+      linha 175 EpsilonCorvi: Az(sec): célula convertida pelo Excel em data (05/03/2026) -> reconstruída como '5.3'
+      linha 175 EpsilonCorvi: [255 | 11 | 05/03/2026 | 37 | 17 | 45.6] -> [255 | 11 | 5.3 | 37 | 17 | 45.6]
+      linha 176 Alchiba: [252 | 29 | 58.7 | 37 | 7 | 47.5] -> [252 | 29 | 58.7 | 37 | 7 | 47.5]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 173 Gienah: [261 | 7 | 46.7 | 35 | 5 | 39.6] -> [261 | 7 | 46.7 | 35 | 5 | 39.6]
+      linha 174 Kraz: Alt(sec): célula convertida pelo Excel em data (27/06/2026) -> reconstruída como '27.6'
+      linha 174 Kraz: [254 | 34 | 37.6 | 40 | 13 | 27/06/2026] -> [254 | 34 | 37.6 | 40 | 13 | 27.6]
+      linha 175 Algorab: [263 | 10 | 34.4 | 38 | 11 | 51.3] -> [263 | 10 | 34.4 | 38 | 11 | 51.3]
+      linha 176 EpsilonCorvi: [254 | 45 | 44.0 | 34 | 35 | 34.9] -> [254 | 45 | 44.0 | 34 | 35 | 34.9]
+      linha 177 Alchiba: [252 | 9 | 48.5 | 34 | 27 | 47.5] -> [252 | 9 | 48.5 | 34 | 27 | 47.5]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 130 Gienah: [260 | 28 | 45.3 | 32 | 19 | 46.8] -> [260 | 28 | 45.3 | 32 | 19 | 46.8]
+      linha 131 Kraz: [254 | 14 | 05.9 | 37 | 31 | 35.5] -> [254 | 14 | 05.9 | 37 | 31 | 35.5]
+      linha 132 Algorab: [262 | 29 | 19.5 | 35 | 25 | 07.4] -> [262 | 29 | 19.5 | 35 | 25 | 07.4]
+      linha 133 EpsilonCorvi: [254 | 18 | 09.6 | 31 | 53 | 37.4] -> [254 | 18 | 09.6 | 31 | 53 | 37.4]
+      linha 134 Alchiba: [251 | 46 | 47.9 | 31 | 47 | 59.7] -> [251 | 46 | 47.9 | 31 | 47 | 59.7]
+      linha 135 EtaCorvi: [263 | 00 | 15.3 | 35 | 52 | 18.0] -> [263 | 00 | 15.3 | 35 | 52 | 18.0]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 172 Gienah: Az(sec): célula convertida pelo Excel em data (03/01/2026) -> reconstruída como '3.1'
+      linha 172 Gienah: [259 | 49 | 03/01/2026 | 29 | 34 | 31.6] -> [259 | 49 | 3.1 | 29 | 34 | 31.6]
+      linha 173 Kraz: Alt(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 173 Kraz: [253 | 50 | 56.3 | 34 | 50 | 15/09/2026] -> [253 | 50 | 56.3 | 34 | 50 | 15.9]
+      linha 174 Algorab: [261 | 47 | 53.8 | 32 | 38 | 55.8] -> [261 | 47 | 53.8 | 32 | 38 | 55.8]
+      linha 175 EpsilonCorvi: Az(sec): célula convertida pelo Excel em data (27/01/2026) -> reconstruída como '27.1'
+      linha 175 EpsilonCorvi: Alt(sec): célula convertida pelo Excel em data (21/04/2026) -> reconstruída como '21.4'
+      linha 175 EpsilonCorvi: [253 | 48 | 27/01/2026 | 29 | 12 | 21/04/2026] -> [253 | 48 | 27.1 | 29 | 12 | 21.4]
+      linha 176 Alchiba: Az(sec): célula convertida pelo Excel em data (06/06/2026) -> reconstruída como '6.6'
+      linha 176 Alchiba: [251 | 21 | 06/06/2026 | 29 | 8 | 53.0] -> [251 | 21 | 6.6 | 29 | 8 | 53.0]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 472 Gienah: [259 | 8 | 33.1 | 26 | 47 | 35.2] -> [259 | 8 | 33.1 | 26 | 47 | 35.2]
+      linha 473 Kraz: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 473 Kraz: [253 | 25 | 18/09/2026 | 32 | 7 | 37.1] -> [253 | 25 | 18.9 | 32 | 7 | 37.1]
+      linha 474 Algorab: Az(sec): célula convertida pelo Excel em data (07/10/2026) -> reconstruída como '7.1'
+      linha 474 Algorab: Alt(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 474 Algorab: [261 | 6 | 07/10/2026 | 29 | 51 | 13/06/2026] -> [261 | 6 | 7.1 | 29 | 51 | 13.6]
+      linha 475 EpsilonCorvi: [253 | 16 | 39.6 | 26 | 29 | 27.0] -> [253 | 16 | 39.6 | 26 | 29 | 27.0]
+      linha 476 Alchiba: [250 | 52 | 51.0 | 26 | 28 | 07.80] -> [250 | 52 | 51.0 | 26 | 28 | 07.80]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 130 Gienah: [258 | 27 | 08.4 | 24 | 04 | 43.2] -> [258 | 27 | 08.4 | 24 | 04 | 43.2]
+      linha 131 Kraz: [252 | 57 | 20.8 | 29 | 28 | 19.2] -> [252 | 57 | 20.8 | 29 | 28 | 19.2]
+      linha 132 Algorab: [260 | 23 | 50.4 | 27 | 07 | 05.7] -> [260 | 23 | 50.4 | 27 | 07 | 05.7]
+      linha 133 EpsilonCorvi: [252 | 42 | 48.7 | 23 | 50 | 44.7] -> [252 | 42 | 48.7 | 23 | 50 | 44.7]
+      linha 134 Alchiba: [250 | 22 | 05.9 | 23 | 51 | 35.7] -> [250 | 22 | 05.9 | 23 | 51 | 35.7]
+      linha 135 EtaCorvi: [260 | 52 | 53.1 | 27 | 33 | 37.6] -> [260 | 52 | 53.1 | 27 | 33 | 37.6]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 130 Gienah: [257 | 44 | 41.6 | 21 | 20 | 47.1] -> [257 | 44 | 41.6 | 21 | 20 | 47.1]
+      linha 131 Kraz: [252 | 27 | 06.7 | 26 | 48 | 13.6] -> [252 | 27 | 06.7 | 26 | 48 | 13.6]
+      linha 132 Algorab: [259 | 40 | 54.6 | 24 | 21 | 59.8] -> [259 | 40 | 54.6 | 24 | 21 | 59.8]
+      linha 133 EpsilonCorvi: [252 | 06 | 53.7 | 21 | 11 | 03.0] -> [252 | 06 | 53.7 | 21 | 11 | 03.0]
+      linha 134 Alchiba: [249 | 48 | 53.4 | 21 | 14 | 04.9] -> [249 | 48 | 53.4 | 21 | 14 | 04.9]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 127 Gienah: [257 | 01 | 05.0 | 18 | 37 | 11.8] -> [257 | 01 | 05.0 | 18 | 37 | 11.8]
+      linha 128 Kraz: [251 | 54 | 38.8 | 24 | 08 | 29.4] -> [251 | 54 | 38.8 | 24 | 08 | 29.4]
+      linha 129 Algorab: [258 | 57 | 10.5 | 21 | 37 | 10.5] -> [258 | 57 | 10.5 | 21 | 37 | 10.5]
+      linha 130 EpsilonCorvi: [251 | 28 | 52.8 | 18 | 31 | 48.1] -> [251 | 28 | 52.8 | 18 | 31 | 48.1]
+      linha 131 Alchiba: [249 | 13 | 13.7 | 18 | 37 | 02.5] -> [249 | 13 | 13.7 | 18 | 37 | 02.5]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 127 Gienah: [256 | 16 | 10.6 | 15 | 53 | 52.9] -> [256 | 16 | 10.6 | 15 | 53 | 52.9]
+      linha 128 Kraz: [251 | 19 | 57.8 | 21 | 29 | 04.5] -> [251 | 19 | 57.8 | 21 | 29 | 04.5]
+      linha 129 Algorab: [258 | 12 | 29.4 | 18 | 52 | 34.1] -> [258 | 12 | 29.4 | 18 | 52 | 34.1]
+      linha 130 EpsilonCorvi: [250 | 48 | 42.9 | 15 | 52 | 56.7] -> [250 | 48 | 42.9 | 15 | 52 | 56.7]
+      linha 131 Alchiba: [248 | 35 | 05.9 | 16 | 00 | 25.3] -> [248 | 35 | 05.9 | 16 | 00 | 25.3]
+      linha 132 EtaCorvi: [258 | 40 | 35.6 | 19 | 18 | 18.9] -> [258 | 40 | 35.6 | 19 | 18 | 18.9]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 127 Gienah: [255 | 29 | 50.3 | 13 | 11 | 53.7] -> [255 | 29 | 50.3 | 13 | 11 | 53.7]
+      linha 128 Kraz: [250 | 43 | 03.3 | 18 | 50 | 44.6] -> [250 | 43 | 03.3 | 18 | 50 | 44.6]
+      linha 129 Algorab: [257 | 26 | 42.4 | 16 | 09 | 02.7] -> [257 | 26 | 42.4 | 16 | 09 | 02.7]
+      linha 130 EpsilonCorvi: [250 | 06 | 20.1 | 13 | 15 | 32.4] -> [250 | 06 | 20.1 | 13 | 15 | 32.4]
+      linha 131 Alchiba: [247 | 54 | 27.5 | 13 | 25 | 16.7] -> [247 | 54 | 27.5 | 13 | 25 | 16.7]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 444 Gienah: Alt(sec): célula convertida pelo Excel em data (27/06/2026) -> reconstruída como '27.6'
+      linha 444 Gienah: [254 | 41 | 55.3 | 10 | 25 | 27/06/2026] -> [254 | 41 | 55.3 | 10 | 25 | 27.6]
+      linha 445 Kraz: [250 | 3 | 53.4 | 16 | 9 | 37.0] -> [250 | 3 | 53.4 | 16 | 9 | 37.0]
+      linha 446 Algorab: [256 | 39 | 40.7 | 13 | 21 | 57.8] -> [256 | 39 | 40.7 | 13 | 21 | 57.8]
+      linha 447 EpsilonCorvi: [249 | 21 | 39.2 | 10 | 33 | 52.3] -> [249 | 21 | 39.2 | 10 | 33 | 52.3]
+      linha 448 Alchiba: Az(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 448 Alchiba: [247 | 11 | 14/07/2026 | 10 | 45 | 59.5] -> [247 | 11 | 14.7 | 10 | 45 | 59.5]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 127 Gienah: [253 | 00 | 41.8 | 05 | 11 | 54.1] -> [253 | 00 | 41.8 | 05 | 11 | 54.1]
+      linha 128 Kraz: [248 | 38 | 31.3 | 10 | 59 | 54.6] -> [248 | 38 | 31.3 | 10 | 59 | 54.6]
+      linha 129 Algorab: [255 | 01 | 13.4 | 08 | 02 | 30.2] -> [255 | 01 | 13.4 | 08 | 02 | 30.2]
+      linha 130 EpsilonCorvi: [247 | 44 | 55.1 | 05 | 29 | 54.2] -> [247 | 44 | 55.1 | 05 | 29 | 54.2]
+      linha 131 Alchiba: [245 | 36 | 43.5 | 05 | 46 | 30.7] -> [245 | 36 | 43.5 | 05 | 46 | 30.7]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 124 Gienah: [252 | 07 | 01.7 | 02 | 37 | 24.0] -> [252 | 07 | 01.7 | 02 | 37 | 24.0]
+      linha 125 Kraz: [247 | 52 | 08.6 | 08 | 25 | 11.6] -> [247 | 52 | 08.6 | 08 | 25 | 11.6]
+      linha 126 Algorab: [254 | 09 | 26.8 | 05 | 23 | 08.8] -> [254 | 09 | 26.8 | 05 | 23 | 08.8]
+      linha 127 EpsilonCorvi: [246 | 52 | 35.3 | 02 | 59 | 52.7] -> [246 | 52 | 35.3 | 02 | 59 | 52.7]
+      linha 128 Alchiba: [244 | 45 | 10.6 | 03 | 18 | 28.5] -> [244 | 45 | 10.6 | 03 | 18 | 28.5]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 146 Gienah: [251 | 11 | 03.7 | 00 | 10 | 33.6] -> [251 | 11 | 03.7 | 00 | 10 | 33.6]
+      linha 147 Kraz: [247 | 03 | 09.0 | 05 | 51 | 26.7] -> [247 | 03 | 09.0 | 05 | 51 | 26.7]
+      linha 148 Algorab: [253 | 15 | 43.4 | 02 | 45 | 57.6] -> [253 | 15 | 43.4 | 02 | 45 | 57.6]
+      linha 149 EpsilonCorvi: [245 | 57 | 24.0 | 00 | 35 | 57.8] -> [245 | 57 | 24.0 | 00 | 35 | 57.8]
+      linha 150 Alchiba: [243 | 50 | 34.6 | 00 | 55 | 35.1] -> [243 | 50 | 34.6 | 00 | 55 | 35.1]
+      linha 151 EtaCorvi: [253 | 44 | 06.6 | 03 | 08 | 44.9] -> [253 | 44 | 06.6 | 03 | 08 | 44.9]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 146 Gienah: [250 | 12 | 34.4 | -02 | 24 | 22.3] -> [250 | 12 | 34.4 | -02 | 24 | 22.3]
+      linha 147 Kraz: [246 | 11 | 24.4 | 03 | 22 | 19.6] -> [246 | 11 | 24.4 | 03 | 22 | 19.6]
+      linha 148 Algorab: [252 | 19 | 50.6 | 00 | 21 | 20.9] -> [252 | 19 | 50.6 | 00 | 21 | 20.9]
+      linha 149 EpsilonCorvi: [244 | 59 | 09.9 | -01 | 40 | 04.1] -> [244 | 59 | 09.9 | -01 | 40 | 04.1]
+      linha 150 Alchiba: [242 | 52 | 45.0 | -01 | 13 | 05.0] -> [242 | 52 | 45.0 | -01 | 13 | 05.0]

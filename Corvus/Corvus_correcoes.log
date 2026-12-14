@@ -1,0 +1,27 @@
+CORREÇÕES DE COORDENADAS — Corvus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-22-26.txt | Gienah | 271 02 31.1 / 74 07 35.4 -> 266 52 47.2 / 60 08 18.6 | desvio de 14.1° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Kraz | 244 36 06.8 / 77 47 28.5 -> 254 20 50.6 / 64 34 30.4 | desvio de 13.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Algorab | 277 13 36.2 / 77 17 44.4 -> 269 59 11.0 / 63 19 42.0 | desvio de 14.2° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EpsilonCorvi | 253 24 15.7 / 72 36 22.1 -> 256 43 20.2 / 59 03 05.0 | desvio de 13.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Alchiba | 246 58 40.3 / 71 44 46.5 -> 252 41 40.8 / 58 33 07.5 | desvio de 13.4° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EtaCorvi | 279 11 17.9 / 77 44 39.5 -> 270 52 52.6 / 63 47 58.4 | desvio de 14.2° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+
+Total: 6 linha(s) corrigida(s) em 1 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-01-26.txt | EtaCorvi | (estrela ausente no arquivo) -> 289 18 33.5 / 83 11 22.2 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+06-10-26.txt | EtaCorvi | (estrela ausente no arquivo) -> 276 38 58.2 / 74 58 28.2 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+06-19-26.txt | EtaCorvi | (estrela ausente no arquivo) -> 271 58 53.0 / 66 35 54.6 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | Gienah | -90 -90 -90 / -90 -90 -90 -> 253 52 16.0 / 7 50 24.0 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Kraz | -90 -90 -90 / -90 -90 -90 -> 249 22 24.2 / 13 35 59.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Algorab | -90 -90 -90 / -90 -90 -90 -> 255 51 14.4 / 10 43 45.8 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EpsilonCorvi | -90 -90 -90 / -90 -90 -90 -> 248 34 33.6 / 8 03 33.8 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Alchiba | -90 -90 -90 / -90 -90 -90 -> 246 25 22.4 / 8 17 54.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+
+Total: 8 linha(s) preenchida(s) em 4 arquivo(s).

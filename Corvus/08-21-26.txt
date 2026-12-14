@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Gienah	21/08/2026	253	00	41.8	05	11	54.1
+Kraz	21/08/2026	248	38	31.3	10	59	54.6
+Algorab	21/08/2026	255	01	13.4	08	02	30.2
+EpsilonCorvi	21/08/2026	247	44	55.1	05	29	54.2
+Alchiba	21/08/2026	245	36	43.5	05	46	30.7
