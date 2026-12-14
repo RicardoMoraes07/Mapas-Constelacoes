@@ -1,0 +1,345 @@
+LOG DA CONSTELAÇÃO: Crater
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Crater   |   Arquivos gerados: 31  (26 com dados da planilha, 5 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Crater ' (72 linhas), 'Crater' (136 linhas)  -> padronizado como 'Crater' / pasta 'Crater'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Crater. Lista de estrelas copiada do dia 15/08/2026: Alkes, BetaCrateris, GammaCrateris, DeltaCrateris, ZetaCrateris, EpsilonCrateris, EtaCrateris, ThetaCrateris
+   21/08/2026  (08-21-26.txt) — aba '21082026 - concluído' não contém Crater. Lista de estrelas copiada do dia 15/08/2026: Alkes, BetaCrateris, GammaCrateris, DeltaCrateris, ZetaCrateris, EpsilonCrateris, EtaCrateris, ThetaCrateris
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Crater. Lista de estrelas copiada do dia 15/08/2026: Alkes, BetaCrateris, GammaCrateris, DeltaCrateris, ZetaCrateris, EpsilonCrateris, EtaCrateris, ThetaCrateris
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Crater. Lista de estrelas copiada do dia 15/08/2026: Alkes, BetaCrateris, GammaCrateris, DeltaCrateris, ZetaCrateris, EpsilonCrateris, EtaCrateris, ThetaCrateris
+   30/08/2026  (08-30-26.txt) — aba '30082026 - concluído' não contém Crater. Lista de estrelas copiada do dia 15/08/2026: Alkes, BetaCrateris, GammaCrateris, DeltaCrateris, ZetaCrateris, EpsilonCrateris, EtaCrateris, ThetaCrateris
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   Nada encontrado — o mesmo conjunto de estrelas em todos os dias.
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   07/06/2026 e 22/06/2026: 8 de 8 estrela(s) com Az/Alt EXATAMENTE iguais — as posições deveriam mudar de um dia para outro. Estrelas: Alkes, BetaCrateris, GammaCrateris, DeltaCrateris, ZetaCrateris, EpsilonCrateris, EtaCrateris, ThetaCrateris
+
+2.4 Problemas por dia
+   [10/07/2026] aba '10072026- concluído'
+      - linha 310 ThetaCrateris: Azimute (296.94°) destoa da trajetória da estrela nos dias vizinhos em ~27° — possível erro de digitação
+   [09/08/2026] aba '09082026 - concluído'
+      - linha 134 Alkes: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [12/08/2026] aba '12082026 - concluído'
+      - linha 137 DeltaCrateris: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 139 EpsilonCrateris: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 456 EtaCrateris: Az(sec): segundos com 2 casas decimais ('08.60') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 226 Alkes: [265° | 41' | 33.9" | 61 | 47' | 53.6"] -> [265 | 41 | 33.9 | 61 | 47 | 53.6]
+      linha 227 BetaCrateris: [255° | 40' | 39.8" | 64 | 37' | 13.6"] -> [255 | 40 | 39.8 | 64 | 37 | 13.6]
+      linha 228 GammaCrateris: [268° | 29' | 47" | 67 | 40' | 54.3"] -> [268 | 29 | 47 | 67 | 40 | 54.3]
+      linha 229 DeltaCrateris: [275° | 14' | 13.8" | 65 | 53' | 59.4"] -> [275 | 14 | 13.8 | 65 | 53 | 59.4]
+      linha 230 ZetaCrateris: [267° | 42' | 30.5" | 72 | 26' | 49.4"] -> [267 | 42 | 30.5 | 72 | 26 | 49.4]
+      linha 231 EpsilonCrateris: [285° | 21' | 30.0" | 65 | 59' | 03.1"] -> [285 | 21 | 30.0 | 65 | 59 | 03.1]
+      linha 232 EtaCrateris: [272° | 55' | 17.4" | 74 | 59' | 41.2"] -> [272 | 55 | 17.4 | 74 | 59 | 41.2]
+      linha 233 ThetaCrateris: [290° | 55' | 33.3" | 68 | 16' | 38.0"] -> [290 | 55 | 33.3 | 68 | 16 | 38.0]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 320 Alkes: [265° | 08' | 16.6" | 59° | 00' | 26.9"] -> [265 | 08 | 16.6 | 59 | 00 | 26.9]
+      linha 321 BetaCrateris: [256° | 05' | 05.3" | 61° | 54' | 17.9"] -> [256 | 05 | 05.3 | 61 | 54 | 17.9]
+      linha 322 GammaCrateris: [267° | 45' | 21.4" | 64° | 53' | 00.3"] -> [267 | 45 | 21.4 | 64 | 53 | 00.3]
+      linha 323 DeltaCrateris: [273° | 49' | 27.5" | 63° | 06' | 31.0"] -> [273 | 49 | 27.5 | 63 | 06 | 31.0]
+      linha 324 ZetaCrateris: [267° | 07' | 37.2" | 69° | 39' | 00.5"] -> [267 | 07 | 37.2 | 69 | 39 | 00.5]
+      linha 325 EpsilonCrateris: [282° | 57' | 52.9" | 63° | 16' | 08.6"] -> [282 | 57 | 52.9 | 63 | 16 | 08.6]
+      linha 326 EtaCrateris: [271° | 35' | 50.8" | 72° | 11' | 49.0"] -> [271 | 35 | 50.8 | 72 | 11 | 49.0]
+      linha 327 ThetaCrateris: [287° | 47' | 40.1" | 65° | 38' | 06.3"] -> [287 | 47 | 40.1 | 65 | 38 | 06.3]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 141 Alkes: [264° | 35' | 04.1'' | 56° | 12' | 28.8''] -> [264 | 35 | 04.1 | 56 | 12 | 28.8]
+      linha 142 BetaCrateris: [256° | 19' | 07.1'' | 59° | 10' | 34.0''] -> [256 | 19 | 07.1 | 59 | 10 | 34.0]
+      linha 143 GammaCrateris: [267° | 03' | 39.1'' | 62° | 04' | 40.0''] -> [267 | 03 | 39.1 | 62 | 04 | 40.0]
+      linha 144 DeltaCrateris: [272° | 35' | 05.0'' | 60° | 18' | 14.4''] -> [272 | 35 | 05.0 | 60 | 18 | 14.4]
+      linha 145 ZetaCrateris: [266° | 33' | 51.8'' | 66° | 50' | 50.5''] -> [266 | 33 | 51.8 | 66 | 50 | 50.5]
+      linha 146 EpsilonCrateris: [280° | 55' | 49.1'' | 60° | 31' | 14.5''] -> [280 | 55 | 49.1 | 60 | 31 | 14.5]
+      linha 147 EtaCrateris: [270° | 30' | 05.0'' | 69° | 23' | 29.3''] -> [270 | 30 | 05.0 | 69 | 23 | 29.3]
+      linha 148 ThetaCrateris: [285° | 11' | 38.9'' | 62° | 56' | 30.8''] -> [285 | 11 | 38.9 | 62 | 56 | 30.8]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 226 Alkes: [264° | 04' | 54.5" | 53° | 23' | 58.4"] -> [264 | 04 | 54.5 | 53 | 23 | 58.4]
+      linha 227 BetaCrateris: [256° | 29' | 04.6" | 56° | 26' | 16.5"] -> [256 | 29 | 04.6 | 56 | 26 | 16.5]
+      linha 228 GammaCrateris: [266° | 27' | 44.7" | 59° | 15' | 20.4"] -> [266 | 27 | 44.7 | 59 | 15 | 20.4]
+      linha 229 DeltaCrateris: [271° | 31' | 36.0" | 57° | 28' | 32.3"] -> [271 | 31 | 36.0 | 57 | 28 | 32.3]
+      linha 230 ZetaCrateris: [266° | 05' | 46.5" | 64° | 01' | 30.7"] -> [266 | 05 | 46.5 | 64 | 01 | 30.7]
+      linha 231 EpsilonCrateris: [279° | 12' | 32.7" | 57° | 43' | 40.2"] -> [279 | 12 | 32.7 | 57 | 43 | 40.2]
+      linha 232 EtaCrateris: [269° | 38' | 23.4" | 66° | 33' | 34.2"] -> [269 | 38 | 23.4 | 66 | 33 | 34.2]
+      linha 233 ThetaCrateris: [283° | 01' | 56.9" | 60° | 11' | 13.0"] -> [283 | 01 | 56.9 | 60 | 11 | 13.0]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 123 Alkes: [263° | 28' | 18.0'' | 50° | 39' | 01.6''] -> [263 | 28 | 18.0 | 50 | 39 | 01.6]
+      linha 124 BetaCrateris: [256° | 24' | 46.2'' | 53° | 44' | 37.0''] -> [256 | 24 | 46.2 | 53 | 44 | 37.0]
+      linha 125 GammaCrateris: [265° | 45' | 11.9'' | 56° | 29' | 53.9''] -> [265 | 45 | 11.9 | 56 | 29 | 53.9]
+      linha 126 DeltaCrateris: [270° | 27' | 09.3'' | 54° | 42' | 58.2''] -> [270 | 27 | 09.3 | 54 | 42 | 58.2]
+      linha 127 ZetaCrateris: [265° | 27' | 58.3'' | 61° | 16' | 07.0''] -> [265 | 27 | 58.3 | 61 | 16 | 07.0]
+      linha 128 EpsilonCrateris: [277° | 36' | 01.8'' | 55° | 00' | 11.8''] -> [277 | 36 | 01.8 | 55 | 00 | 11.8]
+      linha 129 EtaCrateris: [268° | 41' | 36.7'' | 63° | 47' | 53.9''] -> [268 | 41 | 36.7 | 63 | 47 | 53.9]
+      linha 130 ThetaCrateris: [281° | 04' | 12.3'' | 57° | 29' | 46.4''] -> [281 | 04 | 12.3 | 57 | 29 | 46.4]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 137 Alkes: [262° | 54' | 29.5'' | 47° | 51' | 21.5''] -> [262 | 54 | 29.5 | 47 | 51 | 21.5]
+      linha 138 BetaCrateris: [256° | 19' | 13.4'' | 51° | 00' | 34.6''] -> [256 | 19 | 13.4 | 51 | 00 | 34.6]
+      linha 139 GammaCrateris: [265° | 07' | 25.0'' | 53° | 41' | 43.9''] -> [265 | 07 | 25.0 | 53 | 41 | 43.9]
+      linha 140 DeltaCrateris: [269° | 30' | 18.1'' | 51° | 54' | 13.6''] -> [269 | 30 | 18.1 | 51 | 54 | 13.6]
+      linha 141 ZetaCrateris: [264° | 55' | 17.6'' | 58° | 28' | 07.2''] -> [264 | 55 | 17.6 | 58 | 28 | 07.2]
+      linha 142 EpsilonCrateris: [276° | 11' | 42.7'' | 52° | 12' | 40.5''] -> [276 | 11 | 42.7 | 52 | 12 | 40.5]
+      linha 143 EtaCrateris: [267° | 54' | 12.9'' | 60° | 59' | 26.6''] -> [267 | 54 | 12.9 | 60 | 59 | 26.6]
+      linha 144 ThetaCrateris: [279° | 22' | 51.1'' | 54° | 43' | 45.9''] -> [279 | 22 | 51.1 | 54 | 43 | 45.9]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 195 Alkes: [262° | 20' | 16.5" | 45° | 05' | 41.3"] -> [262 | 20 | 16.5 | 45 | 05 | 41.3]
+      linha 196 BetaCrateris: [256° | 09' | 21.3" | 48° | 18' | 13.8"] -> [256 | 09 | 21.3 | 48 | 18 | 13.8]
+      linha 197 GammaCrateris: [264° | 30' | 08.8" | 50° | 55' | 10.6"] -> [264 | 30 | 08.8 | 50 | 55 | 10.6]
+      linha 198 DeltaCrateris: [268° | 36' | 43.2" | 49° | 07' | 03.7"] -> [268 | 36 | 43.2 | 49 | 07 | 03.7]
+      linha 199 ZetaCrateris: [264° | 22' | 34.0" | 55° | 41' | 28.9"] -> [264 | 22 | 34.0 | 55 | 41 | 28.9]
+      linha 200 EpsilonCrateris: [274° | 54' | 49.3" | 49° | 26' | 16.0"] -> [274 | 54 | 49.3 | 49 | 26 | 16.0]
+      linha 201 EtaCrateris: [267° | 09' | 36.9" | 58° | 12' | 10.0"] -> [267 | 09 | 36.9 | 58 | 12 | 10.0]
+      linha 202 ThetaCrateris: [277° | 52' | 03.0" | 51° | 58' | 23.5"] -> [277 | 52 | 03.0 | 51 | 58 | 23.5]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 140 Alkes: [264° | 35' | 04.1'' | 56° | 12' | 28.8''] -> [264 | 35 | 04.1 | 56 | 12 | 28.8]
+      linha 141 BetaCrateris: [256° | 19' | 07.1'' | 59° | 10' | 34.0''] -> [256 | 19 | 07.1 | 59 | 10 | 34.0]
+      linha 142 GammaCrateris: [267° | 03' | 39.1'' | 62° | 04' | 40.0''] -> [267 | 03 | 39.1 | 62 | 04 | 40.0]
+      linha 143 DeltaCrateris: [272° | 35' | 05.0'' | 60° | 18' | 14.4''] -> [272 | 35 | 05.0 | 60 | 18 | 14.4]
+      linha 144 ZetaCrateris: [266° | 33' | 51.8'' | 66° | 50' | 50.5''] -> [266 | 33 | 51.8 | 66 | 50 | 50.5]
+      linha 145 EpsilonCrateris: [280° | 55' | 49.1'' | 60° | 31' | 14.5''] -> [280 | 55 | 49.1 | 60 | 31 | 14.5]
+      linha 146 EtaCrateris: [270° | 30' | 05.0'' | 69° | 23' | 29.3''] -> [270 | 30 | 05.0 | 69 | 23 | 29.3]
+      linha 147 ThetaCrateris: [285° | 11' | 38.9'' | 62° | 56' | 30.8''] -> [285 | 11 | 38.9 | 62 | 56 | 30.8]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 131 Alkes: [261 | 10 | 15.1 | 39 | 32 | 05.0] -> [261 | 10 | 15.1 | 39 | 32 | 05.0]
+      linha 132 BetaCrateris: [255 | 39 | 00.4 | 42 | 51 | 21.0] -> [255 | 39 | 00.4 | 42 | 51 | 21.0]
+      linha 133 GammaCrateris: [263 | 16 | 10.6 | 45 | 20 | 11.8] -> [263 | 16 | 10.6 | 45 | 20 | 11.8]
+      linha 134 DeltaCrateris: [266 | 56 | 27.1 | 43 | 30 | 22.6] -> [266 | 56 | 27.1 | 43 | 30 | 22.6]
+      linha 135 ZetaCrateris: [263 | 16 | 28.1 | 50 | 06 | 39.9] -> [263 | 16 | 28.1 | 50 | 06 | 39.9]
+      linha 136 EpsilonCrateris: [272 | 37 | 29.3 | 43 | 50 | 03.7] -> [272 | 37 | 29.3 | 43 | 50 | 03.7]
+      linha 137 EtaCrateris: [265 | 45 | 46.6 | 52 | 36 | 06.6] -> [265 | 45 | 46.6 | 52 | 36 | 06.6]
+      linha 138 ThetaCrateris: [275 | 13 | 43.3 | 46 | 23 | 43.1] -> [275 | 13 | 43.3 | 46 | 23 | 43.1]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 188 Alkes: Az(sec): célula convertida pelo Excel em data (16/01/2026) -> reconstruída como '16.1'
+      linha 188 Alkes: Alt(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 188 Alkes: [260 | 34 | 16/01/2026 | 36 | 47 | 29/03/2026] -> [260 | 34 | 16.1 | 36 | 47 | 29.3]
+      linha 189 BetaCrateris: Az(sec): célula convertida pelo Excel em data (20/05/2026) -> reconstruída como '20.5'
+      linha 189 BetaCrateris: [255 | 19 | 20/05/2026 | 40 | 9 | 50.1] -> [255 | 19 | 20.5 | 40 | 9 | 50.1]
+      linha 190 GammaCrateris: Az(sec): célula convertida pelo Excel em data (05/08/2026) -> reconstruída como '5.8'
+      linha 190 GammaCrateris: Alt(sec): célula convertida pelo Excel em data (29/07/2026) -> reconstruída como '29.7'
+      linha 190 GammaCrateris: [262 | 39 | 05/08/2026 | 42 | 34 | 29/07/2026] -> [262 | 39 | 5.8 | 42 | 34 | 29.7]
+      linha 191 DeltaCrateris: [266 | 8 | 40.8 | 40 | 43 | 47.2] -> [266 | 8 | 40.8 | 40 | 43 | 47.2]
+      linha 192 ZetaCrateris: [262 | 42 | 53.2 | 47 | 20 | 47.1] -> [262 | 42 | 53.2 | 47 | 20 | 47.1]
+      linha 193 EpsilonCrateris: [271 | 34 | 54.9 | 41 | 3 | 16.0] -> [271 | 34 | 54.9 | 41 | 3 | 16.0]
+      linha 194 EtaCrateris: Az(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 194 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 194 EtaCrateris: [265 | 5 | 30/08/2026 | 49 | 49 | 26/01/2026] -> [265 | 5 | 30.8 | 49 | 49 | 26.1]
+      linha 195 ThetaCrateris: Az(sec): célula convertida pelo Excel em data (11/04/2026) -> reconstruída como '11.4'
+      linha 195 ThetaCrateris: Alt(sec): célula convertida pelo Excel em data (15/07/2026) -> reconstruída como '15.7'
+      linha 195 ThetaCrateris: [274 | 3 | 11/04/2026 | 43 | 37 | 15/07/2026] -> [274 | 3 | 11.4 | 43 | 37 | 15.7]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 428 Alkes: [259 | 57 | 31.6 | 34 | 0 | 32.3] -> [259 | 57 | 31.6 | 34 | 0 | 32.3]
+      linha 429 BetaCrateris: Az(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 429 BetaCrateris: Alt(sec): célula convertida pelo Excel em data (14/02/2026) -> reconstruída como '14.2'
+      linha 429 BetaCrateris: [254 | 57 | 03/07/2026 | 37 | 26 | 14/02/2026] -> [254 | 57 | 3.7 | 37 | 26 | 14.2]
+      linha 430 GammaCrateris: [262 | 1 | 45.3 | 39 | 46 | 52.2] -> [262 | 1 | 45.3 | 39 | 46 | 52.2]
+      linha 431 DeltaCrateris: Alt(sec): célula convertida pelo Excel em data (03/02/2026) -> reconstruída como '3.2'
+      linha 431 DeltaCrateris: [265 | 21 | 56.1 | 37 | 55 | 03/02/2026] -> [265 | 21 | 56.1 | 37 | 55 | 3.2]
+      linha 432 ZetaCrateris: Alt(sec): célula convertida pelo Excel em data (17/04/2026) -> reconstruída como '17.4'
+      linha 432 ZetaCrateris: [262 | 8 | 50.0 | 44 | 33 | 17/04/2026] -> [262 | 8 | 50.0 | 44 | 33 | 17.4]
+      linha 433 EpsilonCrateris: Az(sec): célula convertida pelo Excel em data (20/07/2026) -> reconstruída como '20.7'
+      linha 433 EpsilonCrateris: Alt(sec): célula convertida pelo Excel em data (06/09/2026) -> reconstruída como '6.9'
+      linha 433 EpsilonCrateris: [270 | 35 | 20/07/2026 | 38 | 14 | 06/09/2026] -> [270 | 35 | 20.7 | 38 | 14 | 6.9]
+      linha 434 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 434 EtaCrateris: [264 | 25 | 52.4 | 47 | 1 | 15/03/2026] -> [264 | 25 | 52.4 | 47 | 1 | 15.3]
+      linha 435 ThetaCrateris: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 435 ThetaCrateris: [272 | 56 | 56.8 | 40 | 48 | 29/05/2026] -> [272 | 56 | 56.8 | 40 | 48 | 29.5]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 187 Alkes: [259 | 19 | 56.4 | 31 | 16 | 50.5] -> [259 | 19 | 56.4 | 31 | 16 | 50.5]
+      linha 188 BetaCrateris: Az(sec): célula convertida pelo Excel em data (21/09/2026) -> reconstruída como '21.9'
+      linha 188 BetaCrateris: Alt(sec): célula convertida pelo Excel em data (31/03/2026) -> reconstruída como '31.3'
+      linha 188 BetaCrateris: [254 | 32 | 21/09/2026 | 34 | 45 | 31/03/2026] -> [254 | 32 | 21.9 | 34 | 45 | 31.3]
+      linha 189 GammaCrateris: Az(sec): célula convertida pelo Excel em data (01/01/2026) -> reconstruída como '1.1'
+      linha 189 GammaCrateris: [261 | 24 | 01/01/2026 | 37 | 1 | 52.7] -> [261 | 24 | 1.1 | 37 | 1 | 52.7]
+      linha 190 DeltaCrateris: Alt(sec): célula convertida pelo Excel em data (02/07/2026) -> reconstruída como '2.7'
+      linha 190 DeltaCrateris: [264 | 35 | 53.6 | 35 | 9 | 02/07/2026] -> [264 | 35 | 53.6 | 35 | 9 | 2.7]
+      linha 191 ZetaCrateris: Az(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 191 ZetaCrateris: Alt(sec): célula convertida pelo Excel em data (02/02/2026) -> reconstruída como '2.2'
+      linha 191 ZetaCrateris: [261 | 34 | 13/08/2026 | 41 | 48 | 02/02/2026] -> [261 | 34 | 13.8 | 41 | 48 | 2.2]
+      linha 192 EpsilonCrateris: [269 | 38 | 10.0 | 35 | 27 | 27.0] -> [269 | 38 | 10.0 | 35 | 27 | 27.0]
+      linha 193 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (06/04/2026) -> reconstruída como '6.4'
+      linha 193 EtaCrateris: [263 | 46 | 35.5 | 44 | 15 | 06/04/2026] -> [263 | 46 | 35.5 | 44 | 15 | 6.4]
+      linha 194 ThetaCrateris: Az(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 194 ThetaCrateris: [271 | 54 | 10/02/2026 | 38 | 1 | 51.2] -> [271 | 54 | 10.2 | 38 | 1 | 51.2]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 182 Alkes: Az(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 182 Alkes: Alt(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 182 Alkes: [258 | 41 | 25/02/2026 | 28 | 32 | 04/04/2026] -> [258 | 41 | 25.2 | 28 | 32 | 4.4]
+      linha 183 BetaCrateris: Az(sec): célula convertida pelo Excel em data (23/01/2026) -> reconstruída como '23.1'
+      linha 183 BetaCrateris: [254 | 5 | 23/01/2026 | 32 | 3 | 53.4] -> [254 | 5 | 23.1 | 32 | 3 | 53.4]
+      linha 184 GammaCrateris: [260 | 45 | 45.8 | 34 | 16 | 00.6] -> [260 | 45 | 45.8 | 34 | 16 | 00.6]
+      linha 185 DeltaCrateris: Az(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 185 DeltaCrateris: [263 | 50 | 16/03/2026 | 32 | 22 | 1.0] -> [263 | 50 | 16.3 | 32 | 22 | 1.0]
+      linha 186 ZetaCrateris: Alt(sec): célula convertida pelo Excel em data (03/01/2026) -> reconstruída como '3.1'
+      linha 186 ZetaCrateris: [260 | 58 | 59.7 | 39 | 2 | 03/01/2026] -> [260 | 58 | 59.7 | 39 | 2 | 3.1]
+      linha 187 EpsilonCrateris: [268 | 42 | 52.3 | 32 | 39 | 34.9] -> [268 | 42 | 52.3 | 32 | 39 | 34.9]
+      linha 188 EtaCrateris: Az(sec): célula convertida pelo Excel em data (26/06/2026) -> reconstruída como '26.6'
+      linha 188 EtaCrateris: [263 | 7 | 26/06/2026 | 41 | 28 | 16.0] -> [263 | 7 | 26.6 | 41 | 28 | 16.0]
+      linha 189 ThetaCrateris: Az(sec): célula convertida pelo Excel em data (11/01/2026) -> reconstruída como '11.1'
+      linha 189 ThetaCrateris: [270 | 54 | 11/01/2026 | 35 | 14 | 00.0] -> [270 | 54 | 11.1 | 35 | 14 | 00.0]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 303 Alkes: [258 | 1 | 51.9 | 25 | 45 | 40.3] -> [258 | 1 | 51.9 | 25 | 45 | 40.3]
+      linha 304 BetaCrateris: Az(sec): célula convertida pelo Excel em data (12/07/2026) -> reconstruída como '12.7'
+      linha 304 BetaCrateris: [253 | 36 | 12/07/2026 | 29 | 20 | 54.1] -> [253 | 36 | 12.7 | 29 | 20 | 54.1]
+      linha 305 GammaCrateris: [260 | 6 | 52.0 | 31 | 28 | 51.0] -> [260 | 6 | 52.0 | 31 | 28 | 51.0]
+      linha 306 DeltaCrateris: Alt(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 306 DeltaCrateris: [263 | 4 | 49.3 | 29 | 33 | 30/05/2026] -> [263 | 4 | 49.3 | 29 | 33 | 30.5]
+      linha 307 ZetaCrateris: [260 | 23 | 2.3 | 36 | 15 | 0.1] -> [260 | 23 | 2.3 | 36 | 15 | 0.1]
+      linha 308 EpsilonCrateris: [267 | 49 | 1.5 | 29 | 50 | 4.5] -> [267 | 49 | 1.5 | 29 | 50 | 4.5]
+      linha 309 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (25/06/2026) -> reconstruída como '25.6'
+      linha 309 EtaCrateris: [262 | 28 | 14.0 | 38 | 40 | 25/06/2026] -> [262 | 28 | 14.0 | 38 | 40 | 25.6]
+      linha 310 ThetaCrateris: Az(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 310 ThetaCrateris: [296 | 56 | 25/04/2026 | 32 | 24 | 33.7] -> [296 | 56 | 25.4 | 32 | 24 | 33.7]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 137 Alkes: [257 | 21 | 10.8 | 23 | 03 | 33.7] -> [257 | 21 | 10.8 | 23 | 03 | 33.7]
+      linha 138 BetaCrateris: [253 | 04 | 54.2 | 26 | 41 | 40.0] -> [253 | 04 | 54.2 | 26 | 41 | 40.0]
+      linha 139 GammaCrateris: [259 | 27 | 13.0 | 28 | 45 | 05.1] -> [259 | 27 | 13.0 | 28 | 45 | 05.1]
+      linha 140 DeltaCrateris: [262 | 19 | 19.4 | 26 | 48 | 34.7] -> [262 | 19 | 19.4 | 26 | 48 | 34.7]
+      linha 141 ZetaCrateris: [259 | 46 | 17.4 | 33 | 30 | 48.7] -> [259 | 46 | 17.4 | 33 | 30 | 48.7]
+      linha 142 EpsilonCrateris: [266 | 56 | 15.3 | 27 | 03 | 56.5] -> [266 | 56 | 15.3 | 27 | 03 | 56.5]
+      linha 143 EtaCrateris: [261 | 48 | 47.8 | 35 | 55 | 11.2] -> [261 | 48 | 47.8 | 35 | 55 | 11.2]
+      linha 144 ThetaCrateris: [269 | 00 | 25.0 | 29 | 38 | 05.1] -> [269 | 00 | 25.0 | 29 | 38 | 05.1]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 178 Alkes: Az(sec): célula convertida pelo Excel em data (15/07/2026) -> reconstruída como '15.7'
+      linha 178 Alkes: Alt(sec): célula convertida pelo Excel em data (22/09/2026) -> reconstruída como '22.9'
+      linha 178 Alkes: [256 | 39 | 15/07/2026 | 20 | 20 | 22/09/2026] -> [256 | 39 | 15.7 | 20 | 20 | 22.9]
+      linha 179 BetaCrateris: Az(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 179 BetaCrateris: [252 | 31 | 29/05/2026 | 24 | 1 | 34.2] -> [252 | 31 | 29.5 | 24 | 1 | 34.2]
+      linha 180 GammaCrateris: Alt(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 180 GammaCrateris: [258 | 46 | 42.0 | 26 | 0 | 27/05/2026] -> [258 | 46 | 42.0 | 26 | 0 | 27.5]
+      linha 181 DeltaCrateris: [261 | 33 | 34.7 | 24 | 2 | 38.4] -> [261 | 33 | 34.7 | 24 | 2 | 38.4]
+      linha 182 ZetaCrateris: [259 | 8 | 39.5 | 30 | 45 | 54.9] -> [259 | 8 | 39.5 | 30 | 45 | 54.9]
+      linha 183 EpsilonCrateris: Az(sec): célula convertida pelo Excel em data (14/05/2026) -> reconstruída como '14.5'
+      linha 183 EpsilonCrateris: [266 | 4 | 14/05/2026 | 24 | 16 | 39.1] -> [266 | 4 | 14.5 | 24 | 16 | 39.1]
+      linha 184 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (16/06/2026) -> reconstruída como '16.6'
+      linha 184 EtaCrateris: [261 | 8 | 59.1 | 33 | 9 | 16/06/2026] -> [261 | 8 | 59.1 | 33 | 9 | 16.6]
+      linha 185 ThetaCrateris: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 185 ThetaCrateris: [268 | 5 | 45.8 | 26 | 50 | 28/07/2026] -> [268 | 5 | 45.8 | 26 | 50 | 28.7]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 179 Alkes: [255 | 55 | 59.8 | 17 | 37 | 31.6] -> [255 | 55 | 59.8 | 17 | 37 | 31.6]
+      linha 180 BetaCrateris: [251 | 55 | 58.7 | 21 | 21 | 49.5] -> [251 | 55 | 58.7 | 21 | 21 | 49.5]
+      linha 181 GammaCrateris: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 181 GammaCrateris: Alt(sec): célula convertida pelo Excel em data (04/07/2026) -> reconstruída como '4.7'
+      linha 181 GammaCrateris: [258 | 5 | 12/02/2026 | 23 | 16 | 04/07/2026] -> [258 | 5 | 12.2 | 23 | 16 | 4.7]
+      linha 182 DeltaCrateris: Az(sec): célula convertida pelo Excel em data (23/07/2026) -> reconstruída como '23.7'
+      linha 182 DeltaCrateris: [260 | 47 | 23/07/2026 | 21 | 16 | 52.8] -> [260 | 47 | 23.7 | 21 | 16 | 52.8]
+      linha 183 ZetaCrateris: Az(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 183 ZetaCrateris: Alt(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 183 ZetaCrateris: [258 | 30 | 03/07/2026 | 28 | 1 | 14/03/2026] -> [258 | 30 | 3.7 | 28 | 1 | 14.3]
+      linha 184 EpsilonCrateris: Alt(sec): célula convertida pelo Excel em data (23/03/2026) -> reconstruída como '23.3'
+      linha 184 EpsilonCrateris: [265 | 12 | 41.7 | 21 | 29 | 23/03/2026] -> [265 | 12 | 41.7 | 21 | 29 | 23.3]
+      linha 185 EtaCrateris: [260 | 28 | 39.6 | 30 | 23 | 32.7] -> [260 | 28 | 39.6 | 30 | 23 | 32.7]
+      linha 186 ThetaCrateris: Az(sec): célula convertida pelo Excel em data (06/06/2026) -> reconstruída como '6.6'
+      linha 186 ThetaCrateris: [267 | 12 | 06/06/2026 | 24 | 2 | 49.0] -> [267 | 12 | 6.6 | 24 | 2 | 49.0]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 137 Alkes: [255 | 11 | 15.5 | 14 | 55 | 00.5] -> [255 | 11 | 15.5 | 14 | 55 | 00.5]
+      linha 138 BetaCrateris: [251 | 18 | 20.0 | 18 | 42 | 27.3] -> [251 | 18 | 20.0 | 18 | 42 | 27.3]
+      linha 139 GammaCrateris: [257 | 22 | 36.3 | 20 | 31 | 57.1] -> [257 | 22 | 36.3 | 20 | 31 | 57.1]
+      linha 140 DeltaCrateris: [260 | 00 | 35.4 | 18 | 31 | 18.6] -> [260 | 00 | 35.4 | 18 | 31 | 18.6]
+      linha 141 ZetaCrateris: [257 | 50 | 24.1 | 25 | 16 | 47.7] -> [257 | 50 | 24.1 | 25 | 16 | 47.7]
+      linha 142 EpsilonCrateris: [264 | 21 | 20.6 | 18 | 42 | 09.6] -> [264 | 21 | 20.6 | 18 | 42 | 09.6]
+      linha 143 EtaCrateris: [259 | 47 | 40.8 | 27 | 38 | 00.3] -> [259 | 47 | 40.8 | 27 | 38 | 00.3]
+      linha 144 ThetaCrateris: [266 | 19 | 08.2 | 21 | 15 | 07.2] -> [266 | 19 | 08.2 | 21 | 15 | 07.2]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 178 Alkes: [254 | 24 | 55.0 | 12 | 13 | 56.0] -> [254 | 24 | 55.0 | 12 | 13 | 56.0]
+      linha 179 BetaCrateris: Az(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 179 BetaCrateris: Alt(sec): célula convertida pelo Excel em data (19/04/2026) -> reconstruída como '19.4'
+      linha 179 BetaCrateris: [250 | 38 | 30/07/2026 | 16 | 4 | 19/04/2026] -> [250 | 38 | 30.7 | 16 | 4 | 19.4]
+      linha 180 GammaCrateris: [256 | 38 | 46.6 | 17 | 48 | 51.1] -> [256 | 38 | 46.6 | 17 | 48 | 51.1]
+      linha 181 DeltaCrateris: [259 | 12 | 58.9 | 15 | 46 | 47.5] -> [259 | 12 | 58.9 | 15 | 46 | 47.5]
+      linha 182 ZetaCrateris: Alt(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 182 ZetaCrateris: [257 | 9 | 34.6 | 22 | 33 | 11/07/2026] -> [257 | 9 | 34.6 | 22 | 33 | 11.7]
+      linha 183 EpsilonCrateris: [263 | 29 | 56.3 | 15 | 55 | 49.5] -> [263 | 29 | 56.3 | 15 | 55 | 49.5]
+      linha 184 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (12/05/2026) -> reconstruída como '12.5'
+      linha 184 EtaCrateris: [259 | 5 | 54.9 | 24 | 53 | 12/05/2026] -> [259 | 5 | 54.9 | 24 | 53 | 12.5]
+      linha 185 ThetaCrateris: Alt(sec): célula convertida pelo Excel em data (07/09/2026) -> reconstruída como '7.9'
+      linha 185 ThetaCrateris: [265 | 26 | 33.3 | 18 | 28 | 07/09/2026] -> [265 | 26 | 33.3 | 18 | 28 | 7.9]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 463 Alkes: Alt(sec): célula convertida pelo Excel em data (02/10/2026) -> reconstruída como '2.1'
+      linha 463 Alkes: [253 | 36 | 49.6 | 9 | 28 | 02/10/2026] -> [253 | 36 | 49.6 | 9 | 28 | 2.1]
+      linha 464 BetaCrateris: [249 | 56 | 27.0 | 13 | 22 | 47.7] -> [249 | 56 | 27.0 | 13 | 22 | 47.7]
+      linha 465 GammaCrateris: [255 | 53 | 35.3 | 15 | 2 | 36.9] -> [255 | 53 | 35.3 | 15 | 2 | 36.9]
+      linha 466 DeltaCrateris: Az(sec): célula convertida pelo Excel em data (23/06/2026) -> reconstruída como '23.6'
+      linha 466 DeltaCrateris: [258 | 24 | 23/06/2026 | 12 | 58 | 33.2] -> [258 | 24 | 23.6 | 12 | 58 | 33.2]
+      linha 467 ZetaCrateris: Az(sec): célula convertida pelo Excel em data (29/01/2026) -> reconstruída como '29.1'
+      linha 467 ZetaCrateris: Alt(sec): célula convertida pelo Excel em data (14/09/2026) -> reconstruída como '14.9'
+      linha 467 ZetaCrateris: [256 | 27 | 29/01/2026 | 19 | 47 | 14/09/2026] -> [256 | 27 | 29.1 | 19 | 47 | 14.9]
+      linha 468 EpsilonCrateris: Az(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 468 EpsilonCrateris: [262 | 38 | 14/07/2026 | 13 | 5 | 39.4] -> [262 | 38 | 14.7 | 13 | 5 | 39.4]
+      linha 469 EtaCrateris: Alt(sec): célula convertida pelo Excel em data (17/09/2026) -> reconstruída como '17.9'
+      linha 469 EtaCrateris: [258 | 23 | 14.0 | 22 | 6 | 17/09/2026] -> [258 | 23 | 14.0 | 22 | 6 | 17.9]
+      linha 470 ThetaCrateris: Az(sec): célula convertida pelo Excel em data (06/10/2026) -> reconstruída como '6.1'
+      linha 470 ThetaCrateris: [264 | 34 | 06/10/2026 | 15 | 37 | 50.6] -> [264 | 34 | 6.1 | 15 | 37 | 50.6]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 137 Alkes: [252 | 46 | 50.2 | 06 | 53 | 50.1] -> [252 | 46 | 50.2 | 06 | 53 | 50.1]
+      linha 138 BetaCrateris: [249 | 12 | 03.9 | 10 | 49 | 45.6] -> [249 | 12 | 03.9 | 10 | 49 | 45.6]
+      linha 139 GammaCrateris: [255 | 06 | 54.4 | 12 | 23 | 49.6] -> [255 | 06 | 54.4 | 12 | 23 | 49.6]
+      linha 140 DeltaCrateris: [257 | 34 | 38.8 | 10 | 18 | 50.3] -> [257 | 34 | 38.8 | 10 | 18 | 50.3]
+      linha 141 ZetaCrateris: [255 | 44 | 00.8 | 17 | 06 | 57.9] -> [255 | 44 | 00.8 | 17 | 06 | 57.9]
+      linha 142 EpsilonCrateris: [261 | 46 | 02.5 | 10 | 23 | 47.0] -> [261 | 46 | 02.5 | 10 | 23 | 47.0]
+      linha 143 EtaCrateris: [257 | 39 | 30.5 | 19 | 24 | 24.2] -> [257 | 39 | 30.5 | 19 | 24 | 24.2]
+      linha 144 ThetaCrateris: [263 | 41 | 32.0 | 12 | 54 | 26.3] -> [263 | 41 | 32.0 | 12 | 54 | 26.3]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 136 Alkes: [251 | 54 | 46.5 | 04 | 17 | 47.1] -> [251 | 54 | 46.5 | 04 | 17 | 47.1]
+      linha 137 BetaCrateris: [248 | 25 | 15.0 | 08 | 14 | 54.3] -> [248 | 25 | 15.0 | 08 | 14 | 54.3]
+      linha 138 GammaCrateris: [254 | 18 | 34.7 | 09 | 43 | 13.5] -> [254 | 18 | 34.7 | 09 | 43 | 13.5]
+      linha 139 DeltaCrateris: [256 | 43 | 33.2 | 07 | 37 | 05.0] -> [256 | 43 | 33.2 | 07 | 37 | 05.0]
+      linha 140 ZetaCrateris: [254 | 59 | 02.3 | 14 | 25 | 14.6] -> [254 | 59 | 02.3 | 14 | 25 | 14.6]
+      linha 141 EpsilonCrateris: [260 | 53 | 05.9 | 07 | 39 | 44.7] -> [260 | 53 | 05.9 | 07 | 39 | 44.7]
+      linha 142 EtaCrateris: [256 | 54 | 36.0 | 16 | 41 | 11.2] -> [256 | 54 | 36.0 | 16 | 41 | 11.2]
+      linha 143 ThetaCrateris: [262 | 48 | 36.4 | 10 | 08 | 59.7] -> [262 | 48 | 36.4 | 10 | 08 | 59.7]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 133 Alkes: [251 | 00 | 27.1 | 01 | 46 | 24.3] -> [251 | 00 | 27.1 | 01 | 46 | 24.3]
+      linha 134 BetaCrateris: [247 | 35 | 52.7 | 05 | 41 | 28.6] -> [247 | 35 | 52.7 | 05 | 41 | 28.6]
+      linha 135 GammaCrateris: [253 | 28 | 26.4 | 07 | 03 | 36.2] -> [253 | 28 | 26.4 | 07 | 03 | 36.2]
+      linha 136 DeltaCrateris: [255 | 50 | 54.8 | 04 | 56 | 47.6] -> [255 | 50 | 54.8 | 04 | 56 | 47.6]
+      linha 137 ZetaCrateris: [254 | 12 | 25.4 | 11 | 44 | 04.8] -> [254 | 12 | 25.4 | 11 | 44 | 04.8]
+      linha 138 EpsilonCrateris: [259 | 59 | 11.2 | 04 | 57 | 01.9] -> [259 | 59 | 11.2 | 04 | 57 | 01.9]
+      linha 139 EtaCrateris: [256 | 08 | 21.9 | 13 | 58 | 24.5] -> [256 | 08 | 21.9 | 13 | 58 | 24.5]
+      linha 140 ThetaCrateris: [261 | 55 | 05.0 | 07 | 24 | 11.2] -> [261 | 55 | 05.0 | 07 | 24 | 11.2]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 134 Alkes: [250 | 03 | 39.5 | -00 | 35 | 06.8] -> [250 | 03 | 39.5 | -00 | 35 | 06.8]
+      linha 135 BetaCrateris: [246 | 43 | 48.1 | 03 | 10 | 01.3] -> [246 | 43 | 48.1 | 03 | 10 | 01.3]
+      linha 136 GammaCrateris: [252 | 36 | 18.9 | 04 | 25 | 11.5] -> [252 | 36 | 18.9 | 04 | 25 | 11.5]
+      linha 137 DeltaCrateris: [254 | 56 | 31.3 | 02 | 19 | 06.1] -> [254 | 56 | 31.3 | 02 | 19 | 06.1]
+      linha 138 ZetaCrateris: [253 | 24 | 01.4 | 09 | 03 | 23.9] -> [253 | 24 | 01.4 | 09 | 03 | 23.9]
+      linha 139 EpsilonCrateris: [259 | 04 | 04.5 | 02 | 16 | 51.0] -> [259 | 04 | 04.5 | 02 | 16 | 51.0]
+      linha 140 EtaCrateris: [255 | 20 | 38.9 | 11 | 15 | 58.9] -> [255 | 20 | 38.9 | 11 | 15 | 58.9]
+      linha 141 ThetaCrateris: [261 | 00 | 43.8 | 04 | 40 | 13.9] -> [261 | 00 | 43.8 | 04 | 40 | 13.9]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 134 Alkes: [249 | 04 | 10.6 | -03 | 34 | 23.3] -> [249 | 04 | 10.6 | -03 | 34 | 23.3]
+      linha 135 BetaCrateris: [245 | 48 | 51.7 | 00 | 48 | 55.9] -> [245 | 48 | 51.7 | 00 | 48 | 55.9]
+      linha 136 GammaCrateris: [251 | 42 | 01.2 | 01 | 53 | 41.0] -> [251 | 42 | 01.2 | 01 | 53 | 41.0]
+      linha 137 DeltaCrateris: [254 | 00 | 09.7 | -00 | 03 | 41.7] -> [254 | 00 | 09.7 | -00 | 03 | 41.7]
+      linha 138 ZetaCrateris: [252 | 33 | 40.9 | 06 | 25 | 16.3] -> [252 | 33 | 40.9 | 06 | 25 | 16.3]
+      linha 139 EpsilonCrateris: [258 | 07 | 31.7 | -00 | 08 | 02.3] -> [258 | 07 | 31.7 | -00 | 08 | 02.3]
+      linha 140 EtaCrateris: [254 | 31 | 17.9 | 08 | 35 | 28.9] -> [254 | 31 | 17.9 | 08 | 35 | 28.9]
+      linha 141 ThetaCrateris: [260 | 05 | 18.6 | 02 | 02 | 37.3] -> [260 | 05 | 18.6 | 02 | 02 | 37.3]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 450 Alkes: [248 | 1 | 45.5 | -6 | 24 | 36.1] -> [248 | 1 | 45.5 | -6 | 24 | 36.1]
+      linha 451 BetaCrateris: [244 | 50 | 52.2 | -2 | 8 | 36.9] -> [244 | 50 | 52.2 | -2 | 8 | 36.9]
+      linha 452 GammaCrateris: Az(sec): célula convertida pelo Excel em data (20/08/2026) -> reconstruída como '20.8'
+      linha 452 GammaCrateris: Alt(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 452 GammaCrateris: [250 | 45 | 20/08/2026 | -1 | 3 | 25/04/2026] -> [250 | 45 | 20.8 | -1 | 3 | 25.4]
+      linha 453 DeltaCrateris: [253 | 1 | 35.8 | -3 | 18 | 33.5] -> [253 | 1 | 35.8 | -3 | 18 | 33.5]
+      linha 454 ZetaCrateris: Az(sec): célula convertida pelo Excel em data (13/09/2026) -> reconstruída como '13.9'
+      linha 454 ZetaCrateris: [251 | 41 | 13/09/2026 | 3 | 37 | 32.2] -> [251 | 41 | 13.9 | 3 | 37 | 32.2]
+      linha 455 EpsilonCrateris: Az(sec): célula convertida pelo Excel em data (17/07/2026) -> reconstruída como '17.7'
+      linha 455 EpsilonCrateris: [257 | 9 | 17/07/2026 | -3 | 26 | 46.2] -> [257 | 9 | 17.7 | -3 | 26 | 46.2]
+      linha 456 EtaCrateris: [253 | 40 | 08.60 | 5 | 47 | 49.3] -> [253 | 40 | 08.60 | 5 | 47 | 49.3]
+      linha 457 ThetaCrateris: [259 | 8 | 34.8 | 0 | 59 | 58.7] -> [259 | 8 | 34.8 | 0 | 59 | 58.7]

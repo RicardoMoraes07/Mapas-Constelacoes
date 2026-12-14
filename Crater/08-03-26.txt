@@ -1,0 +1,9 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Alkes	03/08/2026	251	54	46.5	04	17	47.1
+BetaCrateris	03/08/2026	248	25	15.0	08	14	54.3
+GammaCrateris	03/08/2026	254	18	34.7	09	43	13.5
+DeltaCrateris	03/08/2026	256	43	33.2	07	37	05.0
+ZetaCrateris	03/08/2026	254	59	02.3	14	25	14.6
+EpsilonCrateris	03/08/2026	260	53	05.9	07	39	44.7
+EtaCrateris	03/08/2026	256	54	36.0	16	41	11.2
+ThetaCrateris	03/08/2026	262	48	36.4	10	08	59.7

@@ -1,0 +1,16 @@
+CORREÇÕES DE COORDENADAS — Crater
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-22-26.txt | Alkes | 264 35 04.1 / 56 12 28.8 -> 261 45 33.6 / 42 19 22.0 | desvio de 14.0° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | BetaCrateris | 256 19 07.1 / 59 10 34.0 -> 255 55 47.7 / 45 35 14.3 | desvio de 13.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | GammaCrateris | 267 03 39.1 / 62 04 40.0 -> 263 53 08.1 / 48 08 05.1 | desvio de 14.1° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | DeltaCrateris | 272 35 05.0 / 60 18 14.4 -> 267 45 38.3 / 46 19 11.9 | desvio de 14.3° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ZetaCrateris | 266 33 51.8 / 66 50 50.5 -> 263 49 39.8 / 52 54 24.3 | desvio de 14.0° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EpsilonCrateris | 280 55 49.1 / 60 31 14.5 -> 273 43 48.7 / 46 38 47.7 | desvio de 14.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EtaCrateris | 270 30 05.0 / 69 23 29.3 -> 266 26 59.9 / 55 24 27.5 | desvio de 14.1° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ThetaCrateris | 285 11 38.9 / 62 56 30.8 -> 276 29 34.4 / 49 11 45.0 | desvio de 14.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+07-10-26.txt | ThetaCrateris | 296 56 25.4 / 32 24 33.7 -> 269 56 25.4 / 32 26 07.9 | desvio de 22.7° em relação ao Stellarium
+08-15-26.txt | ThetaCrateris | 259 8 34.8 / 0 59 58.7 -> 259 08 34.8 / -0 21 44.1 | desvio de 1.4° em relação ao Stellarium
+
+Total: 10 linha(s) corrigida(s) em 3 arquivo(s).
