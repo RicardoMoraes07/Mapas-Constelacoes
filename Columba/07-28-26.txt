@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+EpsilonColumbae	28/07/2026	-90	-90	-90	-90	-90	-90
+Phact	28/07/2026	-90	-90	-90	-90	-90	-90
+Wazn	28/07/2026	-90	-90	-90	-90	-90	-90
+GammaColumbae	28/07/2026	-90	-90	-90	-90	-90	-90
+KappaColumbae	28/07/2026	-90	-90	-90	-90	-90	-90
+DeltaColumbae	28/07/2026	-90	-90	-90	-90	-90	-90
+EtaColumbae	28/07/2026	-90	-90	-90	-90	-90	-90
