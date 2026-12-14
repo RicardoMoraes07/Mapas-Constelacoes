@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Alderamin	15/08/2026	-90	-90	-90	-90	-90	-90
+ZetaCephei	15/08/2026	-90	-90	-90	-90	-90	-90
+Alfirk	15/08/2026	-90	-90	-90	-90	-90	-90
+IotaCephei	15/08/2026	-90	-90	-90	-90	-90	-90
+Errai	15/08/2026	-90	-90	-90	-90	-90	-90

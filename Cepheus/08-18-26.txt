@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Alderamin	18/08/2026	19	53	36.8	0	21	26.5
+ZetaCephei	18/08/2026	27	21	27.0	-1	50	45.8
+Alfirk	18/08/2026	14	50	13.7	-5	53	40.5
+IotaCephei	18/08/2026	22	36	13.3	-9	42	00.9
+Errai	18/08/2026	12	41	11.4	-16	50	48.0
