@@ -1,0 +1,630 @@
+LOG DA CONSTELAÇÃO: Carina
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Carina   |   Arquivos gerados: 31  (31 com dados da planilha, 0 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Carina' (401 linhas)  -> padronizado como 'Carina' / pasta 'Carina'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   Nenhum — a constelação aparece em todos os dias.
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'UCarinae' (5 dia(s)) e 'uCarinae' (30 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'UCarinae': 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 01/07/2026
+        'uCarinae': 01/06/2026, 04/06/2026, 07/06/2026, 10/06/2026, 13/06/2026, 16/06/2026, 19/06/2026, 22/06/2026, 25/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 18/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+   [18/08/2026] linha 80: 'Naos' é estrela de Puppis (registrada lá em 13 dias) mas aparece no bloco de Carina — REMOVIDA do arquivo de Carina; Puppis já tem essa estrela neste dia.
+   'GammaVelor.' tem nome de estrela de Vela (…velorum) mas está registrada em Carina (18/08/2026) — verificar.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'GammaVelor.' aparece só em 1 de 31 dias: 18/08/2026
+   'IC260237' aparece só em 10 de 31 dias: 01/06/2026, 04/06/2026, 07/06/2026, 10/06/2026, 19/06/2026, 22/06/2026, 28/06/2026, 07/07/2026, 16/07/2026, 25/07/2026
+   'OmegaCarinae' ausente em 1 de 31 dias: 18/08/2026
+   'ThetaCarinae' ausente em 11 de 31 dias: 01/06/2026, 04/06/2026, 07/06/2026, 10/06/2026, 19/06/2026, 22/06/2026, 28/06/2026, 07/07/2026, 16/07/2026, 25/07/2026, 18/08/2026
+   'UCarinae' aparece só em 5 de 31 dias: 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 01/07/2026
+   'aCarinae' ausente em 1 de 31 dias: 18/08/2026
+   'dCarinae' ausente em 1 de 31 dias: 18/08/2026
+   'qCarinae' ausente em 1 de 31 dias: 18/08/2026
+   'sCarinae' ausente em 1 de 31 dias: 18/08/2026
+   'uCarinae' ausente em 1 de 31 dias: 01/07/2026
+   'wCarinae' ausente em 1 de 31 dias: 18/08/2026
+   'xCarinae' ausente em 1 de 31 dias: 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   07/06/2026 e 22/06/2026: 13 de 13 estrela(s) com Az/Alt EXATAMENTE iguais — as posições deveriam mudar de um dia para outro. Estrelas: Miaplacidus, OmegaCarinae, IC260237, wCarinae, xCarinae, uCarinae, sCarinae, qCarinae, Aspidiske, aCarinae, dCarinae, Avior, Canopus
+
+2.4 Problemas por dia
+   [04/06/2026] aba '04062026-Concluído'
+      - linha 283 IC260237: Az(deg) vazio — preenchido com -90 (verificar)
+      - linha 283 IC260237: Az(min) vazio — preenchido com -90 (verificar)
+      - linha 283 IC260237: Az(sec) vazio — preenchido com -90 (verificar)
+      - linha 283 IC260237: Alt(deg) vazio — preenchido com -90 (verificar)
+      - linha 283 IC260237: Alt(min) vazio — preenchido com -90 (verificar)
+      - linha 283 IC260237: Alt(sec) vazio — preenchido com -90 (verificar)
+   [10/06/2026] aba '10062026 - concluído'
+      - linha 243 Aspidiske: Alt(deg): símbolo de minutos/segundos na coluna de graus ('28'')
+   [13/07/2026] aba '13072026 - concluído'
+      - linha 79 Canopus: Azimute (8.45°) destoa da trajetória da estrela nos dias vizinhos em ~165° — possível erro de digitação
+      - linha 79 Canopus: Altitude (-55.99°) destoa da trajetória da estrela nos dias vizinhos em ~45° — possível erro de digitação
+   [16/07/2026] aba '16072026 - concluído'
+      - linha 195 aCarinae: Alt(deg) fora do intervalo -90–90 (210)
+      - linha 195 aCarinae: Altitude (210.34°) destoa da trajetória da estrela nos dias vizinhos em ~200° — possível erro de digitação
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 414 ThetaCarinae: Alt(sec): segundos com 2 casas decimais ('09.70') — esperado 1
+      - linha 423 Avior: Az(sec): segundos com 2 casas decimais ('08.30') — esperado 1
+   [31/07/2026] aba '31072026 - concluído'
+      - linha 78 Avior: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [06/08/2026] aba '06082026 - concluído'
+      - linha 74 dCarinae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [12/08/2026] aba '12082026 - concluído'
+      - linha 72 Aspidiske: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 73 aCarinae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 401 OmegaCarinae: Alt(sec): segundos com 2 casas decimais ('06.60') — esperado 1
+      - linha 402 ThetaCarinae: Az(sec): segundos com 2 casas decimais ('03.90') — esperado 1
+      - linha 405 uCarinae: Alt(sec): segundos com 2 casas decimais ('09.50') — esperado 1
+      - linha 406 sCarinae: Alt(sec): segundos com 2 casas decimais ('06.50') — esperado 1
+      - linha 412 Canopus: Az(sec): segundos com 2 casas decimais ('08.60') — esperado 1
+   [30/08/2026] aba '30082026 - concluído'
+      - linha 67 sCarinae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 235 Miaplacidus: [199° | 11' | 03.0" | 28 | 44' | 39.7"] -> [199 | 11 | 03.0 | 28 | 44 | 39.7]
+      linha 236 OmegaCarinae: [195° | 30' | 35.0" | 32 | 52' | 42.5"] -> [195 | 30 | 35.0 | 32 | 52 | 42.5]
+      linha 237 IC260237: [198° | 00° | 53.8" | 38 | 50' | 28.3"] -> [198 | 00 | 53.8 | 38 | 50 | 28.3]
+      linha 238 wCarinae: [201° | 25' | 32.8" | 41 | 38' | 47.3"] -> [201 | 25 | 32.8 | 41 | 38 | 47.3]
+      linha 239 xCarinae: [199° | 38' | 12.7" | 44 | 55' | 33.5"] -> [199 | 38 | 12.7 | 44 | 55 | 33.5]
+      linha 240 UCarinae: [200° | 26' | 13.7" | 43 | 27' | 58.7"] -> [200 | 26 | 13.7 | 43 | 27 | 58.7]
+      linha 241 sCarinae: [205° | 00' | 24.5" | 41 | 24' | 32.3"] -> [205 | 00 | 24.5 | 41 | 24 | 32.3]
+      linha 242 qCarinae: [203° | 27' | 47.7" | 38 | 44' | 17.8"] -> [203 | 27 | 47.7 | 38 | 44 | 17.8]
+      linha 243 Aspidiske: [210° | 10' | 10.1" | 33 | 17' | 11.9"] -> [210 | 10 | 10.1 | 33 | 17 | 11.9]
+      linha 244 aCarinae: [210° | 50' | 13.3" | 32 | 39' | 22.3"] -> [210 | 50 | 13.3 | 32 | 39 | 22.3]
+      linha 245 dCarinae: [211° | 11' | 12.3" | 28 | 43' | 36.6"] -> [211 | 11 | 12.3 | 28 | 43 | 36.6]
+      linha 246 Avior: [211° | 56' | 07.3" | 26 | 31' | 33.9"] -> [211 | 56 | 07.3 | 26 | 31 | 33.9]
+      linha 247 Canopus: [217° | 22' | 00.2" | 9 | 39' | 16.6"] -> [217 | 22 | 00.2 | 9 | 39 | 16.6]
+      linha 248 uCarinae: [201° | 48' | 50.1" | 43 | 45' | 01.8"] -> [201 | 48 | 50.1 | 43 | 45 | 01.8]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 281 Miaplacidus: [199° | 39' | 18.0" | 27° | 48' | 49.5"] -> [199 | 39 | 18.0 | 27 | 48 | 49.5]
+      linha 282 OmegaCarinae: [196° | 16' | 31.3" | 32° | 06' | 42.2"] -> [196 | 16 | 31.3 | 32 | 06 | 42.2]
+      linha 283 IC260237: [ |  |  |  |  | ] -> [-90 | -90 | -90 | -90 | -90 | -90]
+      linha 284 wCarinae: [202° | 44' | 29.8" | 40° | 35' | 36.8"] -> [202 | 44 | 29.8 | 40 | 35 | 36.8]
+      linha 285 xCarinae: [201° | 15' | 37.7" | 43° | 56' | 50.5"] -> [201 | 15 | 37.7 | 43 | 56 | 50.5]
+      linha 286 uCarinae: [203° | 17' | 39.1" | 42° | 40' | 34.3"] -> [203 | 17 | 39.1 | 42 | 40 | 34.3]
+      linha 287 sCarinae: [206° | 14' | 14.5" | 40° | 11' | 52.6"] -> [206 | 14 | 14.5 | 40 | 11 | 52.6]
+      linha 288 qCarinae: [204° | 31' | 28.7" | 37° | 35' | 58.9"] -> [204 | 31 | 28.7 | 37 | 35 | 58.9]
+      linha 289 Aspidiske: [210° | 45' | 43.1" | 31° | 52' | 02.5"] -> [210 | 45 | 43.1 | 31 | 52 | 02.5]
+      linha 290 aCarinae: [211° | 22' | 53.6" | 31° | 12' | 35.5"] -> [211 | 22 | 53.6 | 31 | 12 | 35.5]
+      linha 291 dCarinae: [211° | 30' | 30.0" | 27° | 16' | 15.6"] -> [211 | 30 | 30.0 | 27 | 16 | 15.6]
+      linha 292 Avior: [212° | 07' | 55.7" | 25° | 02' | 31.2"] -> [212 | 07 | 55.7 | 25 | 02 | 31.2]
+      linha 293 Canopus: [216° | 45' | 38.9" | 07° | 58' | 57.4"] -> [216 | 45 | 38.9 | 07 | 58 | 57.4]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 68 Miaplacidus: [200° | 03' | 59.4'' | 26° | 49' | 51.5''] -> [200 | 03 | 59.4 | 26 | 49 | 51.5]
+      linha 69 OmegaCarinae: [196° | 59' | 00.5'' | 31° | 17' | 01.8''] -> [196 | 59 | 00.5 | 31 | 17 | 01.8]
+      linha 70 IC260237: [200° | 14' | 25.5'' | 36° | 58' | 57.2''] -> [200 | 14 | 25.5 | 36 | 58 | 57.2]
+      linha 71 wCarinae: [203° | 57' | 09.3'' | 39° | 27' | 50.4''] -> [203 | 57 | 09.3 | 39 | 27 | 50.4]
+      linha 72 xCarinae: [202° | 46' | 05.5'' | 42° | 52' | 48.1''] -> [202 | 46 | 05.5 | 42 | 52 | 48.1]
+      linha 73 uCarinae: [204° | 39' | 27.3'' | 41° | 31' | 11.5''] -> [204 | 39 | 27.3 | 41 | 31 | 11.5]
+      linha 74 sCarinae: [207° | 21' | 11.6'' | 38° | 54' | 55.8''] -> [207 | 21 | 11.6 | 38 | 54 | 55.8]
+      linha 75 qCarinae: [205° | 29' | 17.3'' | 36° | 23' | 38.2''] -> [205 | 29 | 17.3 | 36 | 23 | 38.2]
+      linha 76 Aspidiske: [211° | 15' | 45.8'' | 30° | 23' | 51.5''] -> [211 | 15 | 45.8 | 30 | 23 | 51.5]
+      linha 77 aCarinae: [211° | 50' | 07.1'' | 29° | 42' | 52.9''] -> [211 | 50 | 07.1 | 29 | 42 | 52.9]
+      linha 78 dCarinae: [211° | 44' | 56.8'' | 25° | 46' | 13.0''] -> [211 | 44 | 56.8 | 25 | 46 | 13.0]
+      linha 79 Avior: [212° | 15' | 06.6'' | 23° | 30' | 53.2''] -> [212 | 15 | 06.6 | 23 | 30 | 53.2]
+      linha 80 Canopus: [216° | 05' | 26.2'' | 06° | 12' | 40.8''] -> [216 | 05 | 26.2 | 06 | 12 | 40.8]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 235 Miaplacidus: [200° | 25' | 10.0" | 25° | 53' | 43.2"] -> [200 | 25 | 10.0 | 25 | 53 | 43.2]
+      linha 236 OmegaCarinae: [197° | 37' | 59.8" | 30° | 28' | 41.4"] -> [197 | 37 | 59.8 | 30 | 28 | 41.4]
+      linha 237 IC260237: [201° | 13' | 45.8" | 36° | 00' | 47.9"] -> [201 | 13 | 45.8 | 36 | 00 | 47.9]
+      linha 238 wCarinae: [205° | 03' | 33.7" | 38° | 19' | 21.8"] -> [205 | 03 | 33.7 | 38 | 19 | 21.8]
+      linha 239 xCarinae: [204° | 09' | 34.6" | 41° | 46' | 48.1"] -> [204 | 09 | 34.6 | 41 | 46 | 48.1]
+      linha 240 UCarinae: [205° | 33' | 07.4" | 40° | 14' | 34.1"] -> [205 | 33 | 07.4 | 40 | 14 | 34.1]
+      linha 241 sCarinae: [208° | 21' | 28.6" | 37° | 37' | 39.9"] -> [208 | 21 | 28.6 | 37 | 37 | 39.9]
+      linha 242 qCarinae: [206° | 21' | 18.8" | 35° | 11' | 33.3"] -> [206 | 21 | 18.8 | 35 | 11 | 33.3]
+      linha 243 Aspidiske: [211° | 40' | 29.7" | 28' | 57' | 53.5"] -> [211 | 40 | 29.7 | 28 | 57 | 53.5]
+      linha 244 aCarinae: [212° | 12' | 05.7" | 28° | 15' | 35.4"] -> [212 | 12 | 05.7 | 28 | 15 | 35.4]
+      linha 245 dCarinae: [211° | 54' | 42.4" | 24° | 19' | 44.4"] -> [211 | 54 | 42.4 | 24 | 19 | 44.4]
+      linha 246 Avior: [212° | 17' | 49.8" | 22° | 03' | 32.8"] -> [212 | 17 | 49.8 | 22 | 03 | 32.8]
+      linha 247 Canopus: [215° | 21' | 23.9" | 04° | 44' | 37.3"] -> [215 | 21 | 23.9 | 04 | 44 | 37.3]
+      linha 248 uCarinae: [205° | 54' | 16.7" | 40° | 20' | 33.6"] -> [205 | 54 | 16.7 | 40 | 20 | 33.6]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 64 Miaplacidus: [200° | 42' | 51.5'' | 24° | 54' | 44.6''] -> [200 | 42 | 51.5 | 24 | 54 | 44.6]
+      linha 65 OmegaCarinae: [198° | 13' | 28.0'' | 29° | 36' | 59.2''] -> [198 | 13 | 28.0 | 29 | 36 | 59.2]
+      linha 66 ThetaCarinae: [202° | 08' | 08.0'' | 34° | 58' | 43.9''] -> [202 | 08 | 08.0 | 34 | 58 | 43.9]
+      linha 67 wCarinae: [206° | 03' | 48.9'' | 37° | 06' | 52.5''] -> [206 | 03 | 48.9 | 37 | 06 | 52.5]
+      linha 68 xCarinae: [205° | 26' | 07.1'' | 40° | 36' | 29.9''] -> [205 | 26 | 07.1 | 40 | 36 | 29.9]
+      linha 69 uCarinae: [207° | 02' | 15.5'' | 39° | 05' | 40.3''] -> [207 | 02 | 15.5 | 39 | 05 | 40.3]
+      linha 70 sCarinae: [209° | 15' | 15.4'' | 36° | 16' | 43.3''] -> [209 | 15 | 15.4 | 36 | 16 | 43.3]
+      linha 71 qCarinae: [207° | 07' | 41.9'' | 33° | 55' | 58.3''] -> [207 | 07 | 41.9 | 33 | 55 | 58.3]
+      linha 72 Aspidiske: [212° | 00' | 07.0'' | 27° | 29' | 19.3''] -> [212 | 00 | 07.0 | 27 | 29 | 19.3]
+      linha 73 aCarinae: [212° | 29' | 01.6'' | 26° | 45' | 46.4''] -> [212 | 29 | 01.6 | 26 | 45 | 46.4]
+      linha 74 dCarinae: [211° | 59' | 56.4'' | 22° | 50' | 55.2''] -> [211 | 59 | 56.4 | 22 | 50 | 55.2]
+      linha 75 Avior: [212° | 16' | 13.2'' | 20° | 33' | 56.7''] -> [212 | 16 | 13.2 | 20 | 33 | 56.7]
+      linha 76 Canopus: [214° | 33' | 33.5'' | 03° | 11' | 34.1''] -> [214 | 33 | 33.5 | 03 | 11 | 34.1]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 64 Miaplacidus: [200° | 57' | 07.3'' | 23° | 52' | 51.1''] -> [200 | 57 | 07.3 | 23 | 52 | 51.1]
+      linha 65 OmegaCarinae: [198° | 45' | 25.2'' | 28° | 41' | 56.6''] -> [198 | 45 | 25.2 | 28 | 41 | 56.6]
+      linha 66 ThetaCarinae: [202° | 57' | 34.1'' | 33° | 52' | 51.9''] -> [202 | 57 | 34.1 | 33 | 52 | 51.9]
+      linha 67 wCarinae: [206° | 58' | 02.7'' | 35° | 50' | 31.5''] -> [206 | 58 | 02.7 | 35 | 50 | 31.5]
+      linha 68 xCarinae: [206° | 35' | 49.3'' | 39° | 21' | 36.6''] -> [206 | 35 | 49.3 | 39 | 21 | 36.6]
+      linha 69 uCarinae: [208° | 03' | 33.4'' | 37° | 46' | 42.5''] -> [208 | 03 | 33.4 | 37 | 46 | 42.5]
+      linha 70 sCarinae: [210° | 02' | 45.9'' | 34° | 52' | 13.3''] -> [210 | 02 | 45.9 | 34 | 52 | 13.3]
+      linha 71 qCarinae: [207° | 48' | 35.4'' | 32° | 36' | 58.3''] -> [207 | 48 | 35.4 | 32 | 36 | 58.3]
+      linha 72 Aspidiske: [212° | 14' | 49.2'' | 25° | 58' | 03.4''] -> [212 | 14 | 49.2 | 25 | 58 | 03.4]
+      linha 73 aCarinae: [212° | 41' | 06.0'' | 25° | 13' | 18.6''] -> [212 | 41 | 06.0 | 25 | 13 | 18.6]
+      linha 74 dCarinae: [212° | 00' | 47.6'' | 21° | 19' | 31.2''] -> [212 | 00 | 47.6 | 21 | 19 | 31.2]
+      linha 75 Avior: [212° | 10' | 25.0'' | 19° | 01' | 43.9''] -> [212 | 10 | 25.0 | 19 | 01 | 43.9]
+      linha 76 Canopus: [213° | 41' | 56.6'' | 01° | 23' | 56.3''] -> [213 | 41 | 56.6 | 01 | 23 | 56.3]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 204 Miaplacidus: [201° | 08' | 00.7" | 22° | 54' | 48.5"] -> [201 | 08 | 00.7 | 22 | 54 | 48.5]
+      linha 205 OmegaCarinae: [199° | 13' | 52.7" | 27° | 49' | 05.5"] -> [199 | 13 | 52.7 | 27 | 49 | 05.5]
+      linha 206 IC260237: [203° | 42' | 07.6" | 32° | 47' | 49.0"] -> [203 | 42 | 07.6 | 32 | 47 | 49.0]
+      linha 207 wCarinae: [207° | 46' | 24.5" | 34° | 34' | 40.3"] -> [207 | 46 | 24.5 | 34 | 34 | 40.3]
+      linha 208 xCarinae: [207° | 38' | 50.5" | 38° | 06' | 13.7"] -> [207 | 38 | 50.5 | 38 | 06 | 13.7]
+      linha 209 UCarinae: [207° | 41' | 11.8" | 36° | 32' | 10.0"] -> [207 | 41 | 11.8 | 36 | 32 | 10.0]
+      linha 210 sCarinae: [210° | 44' | 13.8" | 33° | 28' | 40.2"] -> [210 | 44 | 13.8 | 33 | 28 | 40.2]
+      linha 211 qCarinae: [208° | 24' | 09.1" | 31° | 19' | 23.8"] -> [208 | 24 | 09.1 | 31 | 19 | 23.8]
+      linha 212 Aspidiske: [212° | 24' | 27.0" | 24° | 30' | 19.0"] -> [212 | 24 | 27.0 | 24 | 30 | 19.0]
+      linha 213 aCarinae: [212° | 48' | 29.6" | 23° | 44' | 37.0"] -> [212 | 48 | 29.6 | 23 | 44 | 37.0]
+      linha 214 dCarinae: [211° | 57' | 24.5" | 19° | 53' | 10.9"] -> [211 | 57 | 24.5 | 19 | 53 | 10.9]
+      linha 215 Avior: [212° | 00' | 32.7" | 17° | 35' | 29.8"] -> [212 | 00 | 32.7 | 17 | 35 | 29.8]
+      linha 216 Canopus: [212° | 46' | 34.4" | 00° | 21' | 16.3"] -> [212 | 46 | 34.4 | 00 | 21 | 16.3]
+      linha 217 uCarinae: [208° | 58' | 22.2" | 36° | 27' | 47.4"] -> [208 | 58 | 22.2 | 36 | 27 | 47.4]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 68 Miaplacidus: [200° | 03' | 59.4'' | 26° | 49' | 51.5''] -> [200 | 03 | 59.4 | 26 | 49 | 51.5]
+      linha 69 OmegaCarinae: [196° | 59' | 00.5'' | 31° | 17' | 01.8''] -> [196 | 59 | 00.5 | 31 | 17 | 01.8]
+      linha 70 IC260237: [200° | 14' | 25.5'' | 36° | 58' | 57.2''] -> [200 | 14 | 25.5 | 36 | 58 | 57.2]
+      linha 71 wCarinae: [203° | 57' | 09.3'' | 39° | 27' | 50.4''] -> [203 | 57 | 09.3 | 39 | 27 | 50.4]
+      linha 72 xCarinae: [202° | 46' | 05.5'' | 42° | 52' | 48.1''] -> [202 | 46 | 05.5 | 42 | 52 | 48.1]
+      linha 73 uCarinae: [204° | 39' | 27.3'' | 41° | 31' | 11.5''] -> [204 | 39 | 27.3 | 41 | 31 | 11.5]
+      linha 74 sCarinae: [207° | 21' | 11.6'' | 38° | 54' | 55.8''] -> [207 | 21 | 11.6 | 38 | 54 | 55.8]
+      linha 75 qCarinae: [205° | 29' | 17.3'' | 36° | 23' | 38.2''] -> [205 | 29 | 17.3 | 36 | 23 | 38.2]
+      linha 76 Aspidiske: [211° | 15' | 45.8'' | 30° | 23' | 51.5''] -> [211 | 15 | 45.8 | 30 | 23 | 51.5]
+      linha 77 aCarinae: [211° | 50' | 07.1'' | 29° | 42' | 52.9''] -> [211 | 50 | 07.1 | 29 | 42 | 52.9]
+      linha 78 dCarinae: [211° | 44' | 56.8'' | 25° | 46' | 13.0''] -> [211 | 44 | 56.8 | 25 | 46 | 13.0]
+      linha 79 Avior: [212° | 15' | 06.6'' | 23° | 30' | 53.2''] -> [212 | 15 | 06.6 | 23 | 30 | 53.2]
+      linha 80 Canopus: [216° | 05' | 26.2'' | 06° | 12' | 40.8''] -> [216 | 05 | 26.2 | 06 | 12 | 40.8]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 58 Miaplacidus: [201 | 19 | 52.5 | 20 | 50 | 39.8] -> [201 | 19 | 52.5 | 20 | 50 | 39.8]
+      linha 59 OmegaCarinae: [200 | 00 | 19.1 | 25 | 54 | 16.0] -> [200 | 00 | 19.1 | 25 | 54 | 16.0]
+      linha 60 ThetaCarinae: [204 | 56 | 54.1 | 30 | 27 | 41.8] -> [204 | 56 | 54.1 | 30 | 27 | 41.8]
+      linha 61 wCarinae: [209 | 06 | 11.4 | 31 | 53 | 01.4] -> [209 | 06 | 11.4 | 31 | 53 | 01.4]
+      linha 62 xCarinae: [209 | 25 | 33.0 | 35 | 24 | 13.7] -> [209 | 25 | 33.0 | 35 | 24 | 13.7]
+      linha 63 uCarinae: [210 | 29 | 22.2 | 33 | 39 | 36.0] -> [210 | 29 | 22.2 | 33 | 39 | 36.0]
+      linha 64 sCarinae: [211 | 49 | 55.3 | 30 | 32 | 29.3] -> [211 | 49 | 55.3 | 30 | 32 | 29.3]
+      linha 65 qCarinae: [209 | 19 | 55.0 | 28 | 35 | 22.1] -> [209 | 19 | 55.0 | 28 | 35 | 22.1]
+      linha 66 Aspidiske: [212 | 31 | 07.4 | 21 | 27 | 37.2] -> [212 | 31 | 07.4 | 21 | 27 | 37.2]
+      linha 67 aCarinae: [212 | 49 | 51.6 | 20 | 40 | 05.9] -> [212 | 49 | 51.6 | 20 | 40 | 05.9]
+      linha 68 dCarinae: [211 | 38 | 23.6 | 16 | 53 | 16.0] -> [211 | 38 | 23.6 | 16 | 53 | 16.0]
+      linha 69 Avior: [211 | 29 | 00.2 | 14 | 35 | 28.8] -> [211 | 29 | 00.2 | 14 | 35 | 28.8]
+      linha 70 Canopus: [210 | 44 | 37.2 | -03 | 05 | 11.7] -> [210 | 44 | 37.2 | -03 | 05 | 11.7]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 197 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 197 Miaplacidus: [201 | 20 | 58.1 | 19 | 52 | 11/05/2026] -> [201 | 20 | 58.1 | 19 | 52 | 11.5]
+      linha 198 OmegaCarinae: Az(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 198 OmegaCarinae: [200 | 18 | 23/02/2026 | 24 | 58 | 27.0] -> [200 | 18 | 23.2 | 24 | 58 | 27.0]
+      linha 199 IC260237: [205 | 27 | 18.0 | 29 | 17 | 52.4] -> [205 | 27 | 18.0 | 29 | 17 | 52.4]
+      linha 200 wCarinae: Alt(sec): célula convertida pelo Excel em data (15/05/2026) -> reconstruída como '15.5'
+      linha 200 wCarinae: [209 | 37 | 57.7 | 30 | 32 | 15/05/2026] -> [209 | 37 | 57.7 | 30 | 32 | 15.5]
+      linha 201 xCarinae: [210 | 9 | 39.2 | 34 | 2 | 10.0] -> [210 | 9 | 39.2 | 34 | 2 | 10.0]
+      linha 202 UCarinae: Az(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 202 UCarinae: [209 | 54 | 13/08/2026 | 32 | 28 | 59.3] -> [209 | 54 | 13.8 | 32 | 28 | 59.3]
+      linha 203 sCarinae: Alt(sec): célula convertida pelo Excel em data (05/05/2026) -> reconstruída como '5.5'
+      linha 203 sCarinae: [212 | 14 | 35.3 | 29 | 5 | 05/05/2026] -> [212 | 14 | 35.3 | 29 | 5 | 5.5]
+      linha 204 qCarinae: Az(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 204 qCarinae: Alt(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 204 qCarinae: [209 | 40 | 26/04/2026 | 27 | 14 | 29/09/2026] -> [209 | 40 | 26.4 | 27 | 14 | 29.9]
+      linha 205 Aspidiske: [212 | 27 | 47.3 | 20 | 0 | 0.8] -> [212 | 27 | 47.3 | 20 | 0 | 0.8]
+      linha 206 aCarinae: Az(sec): célula convertida pelo Excel em data (06/08/2026) -> reconstruída como '6.8'
+      linha 206 aCarinae: [212 | 44 | 06/08/2026 | 19 | 11 | 53.3] -> [212 | 44 | 6.8 | 19 | 11 | 53.3]
+      linha 207 dCarinae: [211 | 22 | 58.6 | 15 | 28 | 54.3] -> [211 | 22 | 58.6 | 15 | 28 | 54.3]
+      linha 208 Avior: Az(sec): célula convertida pelo Excel em data (31/03/2026) -> reconstruída como '31.3'
+      linha 208 Avior: Alt(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 208 Avior: [211 | 7 | 31/03/2026 | 13 | 12 | 13/08/2026] -> [211 | 7 | 31.3 | 13 | 12 | 13.8]
+      linha 209 Canopus: Az(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 209 Canopus: [209 | 38 | 04/04/2026 | -4 | 25 | 8.0] -> [209 | 38 | 4.4 | -4 | 25 | 8.0]
+      linha 210 uCarinae: Alt(sec): célula convertida pelo Excel em data (06/03/2026) -> reconstruída como '6.3'
+      linha 210 uCarinae: [211 | 6 | 0.0 | 32 | 15 | 06/03/2026] -> [211 | 6 | 0.0 | 32 | 15 | 6.3]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 356 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 356 Miaplacidus: [201 | 18 | 55.0 | 18 | 4 | 20/03/2026] -> [201 | 18 | 55.0 | 18 | 4 | 20.3]
+      linha 357 OmegaCarinae: Az(sec): célula convertida pelo Excel em data (04/05/2026) -> reconstruída como '4.5'
+      linha 357 OmegaCarinae: [200 | 33 | 04/05/2026 | 23 | 57 | 39.9] -> [200 | 33 | 4.5 | 23 | 57 | 39.9]
+      linha 358 ThetaCarinae: Az(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 358 ThetaCarinae: Alt(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 358 ThetaCarinae: [205 | 53 | 10/09/2026 | 28 | 3 | 17/08/2026] -> [205 | 53 | 10.9 | 28 | 3 | 17.8]
+      linha 359 wCarinae: [210 | 4 | 33.8 | 29 | 6 | 54.6] -> [210 | 4 | 33.8 | 29 | 6 | 54.6]
+      linha 360 xCarinae: Alt(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 360 xCarinae: [210 | 47 | 52.9 | 32 | 35 | 26/04/2026] -> [210 | 47 | 52.9 | 32 | 35 | 26.4]
+      linha 361 UCarinae: [211 | 37 | 01.0 | 30 | 46 | 4.0] -> [211 | 37 | 01.0 | 30 | 46 | 4.0]
+      linha 362 sCarinae: Alt(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 362 sCarinae: [212 | 34 | 5.0 | 27 | 33 | 14/03/2026] -> [212 | 34 | 5.0 | 27 | 33 | 14.3]
+      linha 363 qCarinae: Az(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 363 qCarinae: Alt(sec): célula convertida pelo Excel em data (02/01/2026) -> reconstruída como '2.1'
+      linha 363 qCarinae: [209 | 56 | 16/04/2026 | 25 | 49 | 02/01/2026] -> [209 | 56 | 16.4 | 25 | 49 | 2.1]
+      linha 364 Aspidiske: Az(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 364 Aspidiske: Alt(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 364 Aspidiske: [212 | 20 | 17/08/2026 | 18 | 27 | 15/09/2026] -> [212 | 20 | 17.8 | 18 | 27 | 15.9]
+      linha 365 aCarinae: Az(sec): célula convertida pelo Excel em data (15/01/2026) -> reconstruída como '15.1'
+      linha 365 aCarinae: Alt(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 365 aCarinae: [212 | 34 | 15/01/2026 | 17 | 38 | 23/09/2026] -> [212 | 34 | 15.1 | 17 | 38 | 23.9]
+      linha 366 dCarinae: Alt(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 366 dCarinae: [211 | 3 | 45.2 | 13 | 58 | 17/02/2026] -> [211 | 3 | 45.2 | 13 | 58 | 17.2]
+      linha 367 Avior: Az(sec): célula convertida pelo Excel em data (20/06/2026) -> reconstruída como '20.6'
+      linha 367 Avior: [210 | 42 | 20/06/2026 | 11 | 41 | 47.4] -> [210 | 42 | 20.6 | 11 | 41 | 47.4]
+      linha 368 Canopus: Alt(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 368 Canopus: [208 | 27 | 50.7 | -5 | 51 | 19/07/2026] -> [208 | 27 | 50.7 | -5 | 51 | 19.7]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 196 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (21/02/2026) -> reconstruída como '21.2'
+      linha 196 Miaplacidus: [201 | 13 | 47.2 | 17 | 50 | 21/02/2026] -> [201 | 13 | 47.2 | 17 | 50 | 21.2]
+      linha 197 OmegaCarinae: [200 | 44 | 26.0 | 23 | 0 | 41.1] -> [200 | 44 | 26.0 | 23 | 0 | 41.1]
+      linha 198 ThetaCarinae: [206 | 14 | 39.1 | 26 | 51 | 22.0] -> [206 | 14 | 39.1 | 26 | 51 | 22.0]
+      linha 199 wCarinae: Az(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 199 wCarinae: Alt(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 199 wCarinae: [210 | 26 | 10/02/2026 | 27 | 44 | 04/04/2026] -> [210 | 26 | 10.2 | 27 | 44 | 4.4]
+      linha 200 xCarinae: Az(sec): célula convertida pelo Excel em data (27/04/2026) -> reconstruída como '27.4'
+      linha 200 xCarinae: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 200 xCarinae: [211 | 20 | 27/04/2026 | 31 | 10 | 18/06/2026] -> [211 | 20 | 27.4 | 31 | 10 | 18.6]
+      linha 201 uCarinae: Alt(sec): célula convertida pelo Excel em data (09/04/2026) -> reconstruída como '9.4'
+      linha 201 uCarinae: [212 | 2 | 38.1 | 29 | 19 | 09/04/2026] -> [212 | 2 | 38.1 | 29 | 19 | 9.4]
+      linha 202 sCarinae: Alt(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 202 sCarinae: [212 | 48 | 36.4 | 26 | 4 | 27/02/2026] -> [212 | 48 | 36.4 | 26 | 4 | 27.2]
+      linha 203 qCarinae: Alt(sec): célula convertida pelo Excel em data (03/02/2026) -> reconstruída como '3.2'
+      linha 203 qCarinae: [210 | 7 | 33.8 | 24 | 27 | 03/02/2026] -> [210 | 7 | 33.8 | 24 | 27 | 3.2]
+      linha 204 Aspidiske: [212 | 8 | 45.7 | 17 | 0 | 44.7] -> [212 | 8 | 45.7 | 17 | 0 | 44.7]
+      linha 205 aCarinae: Az(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 205 aCarinae: Alt(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 205 aCarinae: [212 | 20 | 23/02/2026 | 16 | 11 | 30/08/2026] -> [212 | 20 | 23.2 | 16 | 11 | 30.8]
+      linha 206 dCarinae: Alt(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 206 dCarinae: [210 | 40 | 48.5 | 12 | 36 | 17/02/2026] -> [210 | 40 | 48.5 | 12 | 36 | 17.2]
+      linha 207 Avior: [210 | 13 | 32.8 | 10 | 21 | 41.0] -> [210 | 13 | 32.8 | 10 | 21 | 41.0]
+      linha 208 Canopus: [207 | 13 | 58.2 | -7 | 9 | 50.8] -> [207 | 13 | 58.2 | -7 | 9 | 50.8]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 191 Miaplacidus: [201 | 5 | 38.1 | 16 | 49 | 52.4] -> [201 | 5 | 38.1 | 16 | 49 | 52.4]
+      linha 192 OmegaCarinae: Az(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 192 OmegaCarinae: Alt(sec): célula convertida pelo Excel em data (05/09/2026) -> reconstruída como '5.9'
+      linha 192 OmegaCarinae: [200 | 52 | 30/07/2026 | 22 | 1 | 05/09/2026] -> [200 | 52 | 30.7 | 22 | 1 | 5.9]
+      linha 193 IC260237: [206 | 31 | 49.3 | 25 | 36 | 46.7] -> [206 | 31 | 49.3 | 25 | 36 | 46.7]
+      linha 194 wCarinae: [210 | 42 | 57.0 | 26 | 18 | 41.9] -> [210 | 42 | 57.0 | 26 | 18 | 41.9]
+      linha 195 xCarinae: Alt(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 195 xCarinae: [211 | 47 | 35.4 | 29 | 42 | 25/04/2026] -> [211 | 47 | 35.4 | 29 | 42 | 25.4]
+      linha 196 sCarinae: Az(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 196 sCarinae: Alt(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 196 sCarinae: [212 | 58 | 20/03/2026 | 24 | 33 | 19/07/2026] -> [212 | 58 | 20.3 | 24 | 33 | 19.7]
+      linha 197 qCarinae: [210 | 14 | 27.0 | 23 | 2 | 42.2] -> [210 | 14 | 27.0 | 23 | 2 | 42.2]
+      linha 198 Aspidiske: Az(sec): célula convertida pelo Excel em data (17/04/2026) -> reconstruída como '17.4'
+      linha 198 Aspidiske: [211 | 53 | 17/04/2026 | 15 | 31 | 57.5] -> [211 | 53 | 17.4 | 15 | 31 | 57.5]
+      linha 199 aCarinae: Alt(sec): célula convertida pelo Excel em data (19/06/2026) -> reconstruída como '19.6'
+      linha 199 aCarinae: [212 | 2 | 37.1 | 14 | 42 | 19/06/2026] -> [212 | 2 | 37.1 | 14 | 42 | 19.6]
+      linha 200 dCarinae: Az(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 200 dCarinae: [210 | 14 | 13/01/2026 | 11 | 11 | 37.5] -> [210 | 14 | 13.1 | 11 | 11 | 37.5]
+      linha 201 Avior: Az(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 201 Avior: Alt(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 201 Avior: [209 | 41 | 11/07/2026 | 8 | 58 | 30/09/2026] -> [209 | 41 | 11.7 | 8 | 58 | 30.9]
+      linha 202 Canopus: Az(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 202 Canopus: Alt(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 202 Canopus: [205 | 56 | 29/03/2026 | -8 | 25 | 04/04/2026] -> [205 | 56 | 29.3 | -8 | 25 | 4.4]
+      linha 203 uCarinae: Az(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 203 uCarinae: [212 | 23 | 03/07/2026 | 27 | 49 | 40.4] -> [212 | 23 | 3.7 | 27 | 49 | 40.4]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 356 Miaplacidus: Az(sec): célula convertida pelo Excel em data (31/03/2026) -> reconstruída como '31.3'
+      linha 356 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 356 Miaplacidus: [200 | 54 | 31/03/2026 | 15 | 46 | 25/04/2026] -> [200 | 54 | 31.3 | 15 | 46 | 25.4]
+      linha 357 OmegaCarinae: Az(sec): célula convertida pelo Excel em data (21/06/2026) -> reconstruída como '21.6'
+      linha 357 OmegaCarinae: [200 | 57 | 21/06/2026 | 20 | 58 | 40.0] -> [200 | 57 | 21.6 | 20 | 58 | 40.0]
+      linha 358 ThetaCarinae: Alt(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 358 ThetaCarinae: [206 | 44 | 47.7 | 24 | 19 | 21/08/2026] -> [206 | 44 | 47.7 | 24 | 19 | 21.8]
+      linha 359 wCarinae: [210 | 55 | 3.7 | 24 | 50 | 36.0] -> [210 | 55 | 3.7 | 24 | 50 | 36.0]
+      linha 360 xCarinae: Az(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 360 xCarinae: [212 | 9 | 29/03/2026 | 28 | 11 | 41.0] -> [212 | 9 | 29.3 | 28 | 11 | 41.0]
+      linha 361 uCarinae: Az(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 361 uCarinae: Alt(sec): célula convertida pelo Excel em data (27/09/2026) -> reconstruída como '27.9'
+      linha 361 uCarinae: [212 | 38 | 29/04/2026 | 26 | 17 | 27/09/2026] -> [212 | 38 | 29.4 | 26 | 17 | 27.9]
+      linha 362 sCarinae: Az(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 362 sCarinae: [213 | 3 | 26/07/2026 | 22 | 59 | 36.0] -> [213 | 3 | 26.7 | 22 | 59 | 36.0]
+      linha 363 qCarinae: [210 | 17 | 3.9 | 21 | 35 | 41.4] -> [210 | 17 | 3.9 | 21 | 35 | 41.4]
+      linha 364 Aspidiske: [211 | 33 | 58.3 | 14 | 0 | 5.6] -> [211 | 33 | 58.3 | 14 | 0 | 5.6]
+      linha 365 aCarinae: [211 | 41 | 1.9 | 13 | 9 | 55.5] -> [211 | 41 | 1.9 | 13 | 9 | 55.5]
+      linha 366 dCarinae: [209 | 44 | 2.9 | 9 | 42 | 50.1] -> [209 | 44 | 2.9 | 9 | 42 | 50.1]
+      linha 367 Avior: Az(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 367 Avior: [209 | 5 | 20/09/2026 | 7 | 30 | 9.6] -> [209 | 5 | 20.9 | 7 | 30 | 9.6]
+      linha 368 Canopus: Az(sec): célula convertida pelo Excel em data (27/01/2026) -> reconstruída como '27.1'
+      linha 368 Canopus: [204 | 35 | 27/01/2026 | -9 | 36 | 48.9] -> [204 | 35 | 27.1 | -9 | 36 | 48.9]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 67 Miaplacidus: [200 | 40 | 30.7 | 14 | 50 | 01.9] -> [200 | 40 | 30.7 | 14 | 50 | 01.9]
+      linha 68 OmegaCarinae: [200 | 59 | 02.3 | 20 | 00 | 55.3] -> [200 | 59 | 02.3 | 20 | 00 | 55.3]
+      linha 69 ThetaCarinae: [206 | 53 | 40.9 | 23 | 05 | 35.5] -> [206 | 53 | 40.9 | 23 | 05 | 35.5]
+      linha 70 wCarinae: [211 | 02 | 39.6 | 23 | 26 | 06.9] -> [211 | 02 | 39.6 | 23 | 26 | 06.9]
+      linha 71 xCarinae: [212 | 26 | 20.9 | 26 | 43 | 37.7] -> [212 | 26 | 20.9 | 26 | 43 | 37.7]
+      linha 72 uCarinae: [212 | 49 | 06.2 | 24 | 48 | 29.8] -> [212 | 49 | 06.2 | 24 | 48 | 29.8]
+      linha 73 sCarinae: [213 | 04 | 05.1 | 21 | 30 | 08.2] -> [213 | 04 | 05.1 | 21 | 30 | 08.2]
+      linha 74 qCarinae: [210 | 15 | 32.2 | 20 | 13 | 20.7] -> [210 | 15 | 32.2 | 20 | 13 | 20.7]
+      linha 75 Aspidiske: [211 | 10 | 53.6 | 12 | 36 | 25.9] -> [211 | 10 | 53.6 | 12 | 36 | 25.9]
+      linha 76 aCarinae: [211 | 15 | 42.8 | 11 | 46 | 16.6] -> [211 | 15 | 42.8 | 11 | 46 | 16.6]
+      linha 77 dCarinae: [209 | 10 | 22.2 | 08 | 25 | 46.9] -> [209 | 10 | 22.2 | 08 | 25 | 46.9]
+      linha 78 Avior: [208 | 26 | 04.0 | 06 | 16 | 30.6] -> [208 | 26 | 04.0 | 06 | 16 | 30.6]
+      linha 79 Canopus: [08 | 26 | 52.0 | -55 | 59 | 12.0] -> [08 | 26 | 52.0 | -55 | 59 | 12.0]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 187 Miaplacidus: [200 | 23 | 40.4 | 13 | 51 | 40.8] -> [200 | 23 | 40.4 | 13 | 51 | 40.8]
+      linha 188 OmegaCarinae: Alt(sec): célula convertida pelo Excel em data (10/01/2026) -> reconstruída como '10.1'
+      linha 188 OmegaCarinae: [200 | 57 | 36.6 | 19 | 1 | 10/01/2026] -> [200 | 57 | 36.6 | 19 | 1 | 10.1]
+      linha 189 IC260237: [206 | 58 | 35.5 | 21 | 49 | 49.1] -> [206 | 58 | 35.5 | 21 | 49 | 49.1]
+      linha 190 wCarinae: [211 | 5 | 53.5 | 21 | 59 | 45.0] -> [211 | 5 | 53.5 | 21 | 59 | 45.0]
+      linha 191 xCarinae: Az(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 191 xCarinae: [212 | 38 | 21/07/2026 | 25 | 13 | 32.6] -> [212 | 38 | 21.7 | 25 | 13 | 32.6]
+      linha 192 sCarinae: Az(sec): célula convertida pelo Excel em data (24/04/2026) -> reconstruída como '24.4'
+      linha 192 sCarinae: [213 | 0 | 24/04/2026 | 19 | 58 | 56.8] -> [213 | 0 | 24.4 | 19 | 58 | 56.8]
+      linha 193 qCarinae: [210 | 9 | 59.0 | 18 | 49 | 14.0] -> [210 | 9 | 59.0 | 18 | 49 | 14.0]
+      linha 194 Aspidiske: Az(sec): célula convertida pelo Excel em data (08/04/2026) -> reconstruída como '8.4'
+      linha 194 Aspidiske: [210 | 44 | 08/04/2026 | 11 | 10 | 54.7] -> [210 | 44 | 8.4 | 11 | 10 | 54.7]
+      linha 195 aCarinae: [210 | 46 | 44.4 | 210 | 20 | 42.3] -> [210 | 46 | 44.4 | 210 | 20 | 42.3]
+      linha 196 dCarinae: Az(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 196 dCarinae: Alt(sec): célula convertida pelo Excel em data (16/08/2026) -> reconstruída como '16.8'
+      linha 196 dCarinae: [208 | 33 | 14/07/2026 | 7 | 6 | 16/08/2026] -> [208 | 33 | 14.7 | 7 | 6 | 16.8]
+      linha 197 Avior: Az(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 197 Avior: [207 | 43 | 24/08/2026 | 4 | 59 | 50.6] -> [207 | 43 | 24.8 | 4 | 59 | 50.6]
+      linha 198 Canopus: Az(sec): célula convertida pelo Excel em data (01/05/2026) -> reconstruída como '1.5'
+      linha 198 Canopus: Alt(sec): célula convertida pelo Excel em data (04/02/2026) -> reconstruída como '4.2'
+      linha 198 Canopus: [201 | 43 | 01/05/2026 | -11 | 49 | 04/02/2026] -> [201 | 43 | 1.5 | -11 | 49 | 4.2]
+      linha 199 uCarinae: Az(sec): célula convertida pelo Excel em data (04/08/2026) -> reconstruída como '4.8'
+      linha 199 uCarinae: [212 | 55 | 04/08/2026 | 23 | 17 | 38.3] -> [212 | 55 | 4.8 | 23 | 17 | 38.3]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 188 Miaplacidus: Az(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 188 Miaplacidus: [200 | 4 | 04/01/2026 | 12 | 53 | 48.6] -> [200 | 4 | 4.1 | 12 | 53 | 48.6]
+      linha 189 OmegaCarinae: [200 | 53 | 08.0 | 18 | 1 | 17.0] -> [200 | 53 | 08.0 | 18 | 1 | 17.0]
+      linha 190 ThetaCarinae: [206 | 59 | 37.6 | 20 | 33 | 41.6] -> [206 | 59 | 37.6 | 20 | 33 | 41.6]
+      linha 191 wCarinae: Alt(sec): célula convertida pelo Excel em data (07/03/2026) -> reconstruída como '7.3'
+      linha 191 wCarinae: [211 | 4 | 53.5 | 20 | 33 | 07/03/2026] -> [211 | 4 | 53.5 | 20 | 33 | 7.3]
+      linha 192 xCarinae: [212 | 45 | 42.0 | 23 | 42 | 52.2] -> [212 | 45 | 42.0 | 23 | 42 | 52.2]
+      linha 193 uCarinae: Alt(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 193 uCarinae: [212 | 56 | 34.6 | 21 | 46 | 25/04/2026] -> [212 | 56 | 34.6 | 21 | 46 | 25.4]
+      linha 194 sCarinae: [212 | 52 | 32.3 | 18 | 27 | 45.8] -> [212 | 52 | 32.3 | 18 | 27 | 45.8]
+      linha 195 qCarinae: Az(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 195 qCarinae: Alt(sec): célula convertida pelo Excel em data (11/03/2026) -> reconstruída como '11.3'
+      linha 195 qCarinae: [210 | 0 | 30/07/2026 | 17 | 25 | 11/03/2026] -> [210 | 0 | 30.7 | 17 | 25 | 11.3]
+      linha 196 Aspidiske: Alt(sec): célula convertida pelo Excel em data (15/06/2026) -> reconstruída como '15.6'
+      linha 196 Aspidiske: [210 | 13 | 46.9 | 9 | 46 | 15/06/2026] -> [210 | 13 | 46.9 | 9 | 46 | 15.6]
+      linha 197 aCarinae: Az(sec): célula convertida pelo Excel em data (10/06/2026) -> reconstruída como '10.6'
+      linha 197 aCarinae: Alt(sec): célula convertida pelo Excel em data (05/03/2026) -> reconstruída como '5.3'
+      linha 197 aCarinae: [210 | 14 | 10/06/2026 | 8 | 56 | 05/03/2026] -> [210 | 14 | 10.6 | 8 | 56 | 5.3]
+      linha 198 dCarinae: Alt(sec): célula convertida pelo Excel em data (06/05/2026) -> reconstruída como '6.5'
+      linha 198 dCarinae: [207 | 52 | 44.0 | 5 | 48 | 06/05/2026] -> [207 | 52 | 44.0 | 5 | 48 | 6.5]
+      linha 199 Avior: Az(sec): célula convertida pelo Excel em data (26/03/2026) -> reconstruída como '26.3'
+      linha 199 Avior: [206 | 57 | 26/03/2026 | 3 | 44 | 54.2] -> [206 | 57 | 26.3 | 3 | 44 | 54.2]
+      linha 200 Canopus: Alt(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 200 Canopus: [200 | 11 | 50.0 | -12 | 49 | 11/05/2026] -> [200 | 11 | 50.0 | -12 | 49 | 11.5]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 67 Miaplacidus: [199 | 41 | 45.3 | 11 | 56 | 32.5] -> [199 | 41 | 45.3 | 11 | 56 | 32.5]
+      linha 68 OmegaCarinae: [200 | 45 | 39.9 | 17 | 01 | 24.6] -> [200 | 45 | 39.9 | 17 | 01 | 24.6]
+      linha 69 ThetaCarinae: [206 | 56 | 52.7 | 19 | 17 | 22.7] -> [206 | 56 | 52.7 | 19 | 17 | 22.7]
+      linha 70 wCarinae: [210 | 59 | 46.6 | 19 | 06 | 23.9] -> [210 | 59 | 46.6 | 19 | 06 | 23.9]
+      linha 71 xCarinae: [212 | 48 | 31.2 | 22 | 11 | 47.9] -> [212 | 48 | 31.2 | 22 | 11 | 47.9]
+      linha 72 uCarinae: [212 | 53 | 43.9 | 20 | 15 | 01.7] -> [212 | 53 | 43.9 | 20 | 15 | 01.7]
+      linha 73 sCarinae: [212 | 40 | 35.8 | 16 | 56 | 44.5] -> [212 | 40 | 35.8 | 16 | 56 | 44.5]
+      linha 74 qCarinae: [209 | 47 | 13.3 | 16 | 01 | 21.9] -> [209 | 47 | 13.3 | 16 | 01 | 21.9]
+      linha 75 Aspidiske: [209 | 39 | 52.7 | 08 | 22 | 34.8] -> [209 | 39 | 52.7 | 08 | 22 | 34.8]
+      linha 76 aCarinae: [209 | 38 | 04.9 | 07 | 32 | 31.4] -> [209 | 38 | 04.9 | 07 | 32 | 31.4]
+      linha 77 dCarinae: [207 | 08 | 53.2 | 04 | 31 | 19.3] -> [207 | 08 | 53.2 | 04 | 31 | 19.3]
+      linha 78 Avior: [206 | 08 | 11.8 | 02 | 31 | 45.2] -> [206 | 08 | 11.8 | 02 | 31 | 45.2]
+      linha 79 Canopus: [198 | 37 | 29.2 | -13 | 45 | 03.3] -> [198 | 37 | 29.2 | -13 | 45 | 03.3]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 187 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (13/03/2026) -> reconstruída como '13.3'
+      linha 187 Miaplacidus: [199 | 16 | 48.1 | 11 | 1 | 13/03/2026] -> [199 | 16 | 48.1 | 11 | 1 | 13.3]
+      linha 188 OmegaCarinae: Az(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 188 OmegaCarinae: [200 | 35 | 15/09/2026 | 16 | 2 | 32.5] -> [200 | 35 | 15.9 | 16 | 2 | 32.5]
+      linha 189 IC260237: Az(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 189 IC260237: [206 | 50 | 26/04/2026 | 18 | 1 | 47.7] -> [206 | 50 | 26.4 | 18 | 1 | 47.7]
+      linha 190 wCarinae: [210 | 50 | 39.7 | 17 | 40 | 31.0] -> [210 | 50 | 39.7 | 17 | 40 | 31.0]
+      linha 191 xCarinae: Alt(sec): célula convertida pelo Excel em data (09/05/2026) -> reconstruída como '9.5'
+      linha 191 xCarinae: [212 | 46 | 58.1 | 20 | 41 | 09/05/2026] -> [212 | 46 | 58.1 | 20 | 41 | 9.5]
+      linha 192 sCarinae: [212 | 24 | 41.1 | 15 | 26 | 55.0] -> [212 | 24 | 41.1 | 15 | 26 | 55.0]
+      linha 193 qCarinae: Az(sec): célula convertida pelo Excel em data (12/01/2026) -> reconstruída como '12.1'
+      linha 193 qCarinae: [209 | 30 | 12/01/2026 | 14 | 38 | 50.5] -> [209 | 30 | 12.1 | 14 | 38 | 50.5]
+      linha 194 Aspidiske: Az(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 194 Aspidiske: [209 | 2 | 29/04/2026 | 7 | 1 | 47.1] -> [209 | 2 | 29.4 | 7 | 1 | 47.1]
+      linha 195 aCarinae: Az(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 195 aCarinae: Alt(sec): célula convertida pelo Excel em data (06/09/2026) -> reconstruída como '6.9'
+      linha 195 aCarinae: [208 | 58 | 30/09/2026 | 6 | 12 | 06/09/2026] -> [208 | 58 | 30.9 | 6 | 12 | 6.9]
+      linha 196 dCarinae: Alt(sec): célula convertida pelo Excel em data (11/02/2026) -> reconstruída como '11.2'
+      linha 196 dCarinae: [206 | 21 | 45.7 | 3 | 19 | 11/02/2026] -> [206 | 21 | 45.7 | 3 | 19 | 11.2]
+      linha 197 Avior: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 197 Avior: [205 | 15 | 44.5 | 1 | 25 | 29/05/2026] -> [205 | 15 | 44.5 | 1 | 25 | 29.5]
+      linha 198 Canopus: Az(sec): célula convertida pelo Excel em data (08/03/2026) -> reconstruída como '8.3'
+      linha 198 Canopus: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 198 Canopus: [197 | 0 | 08/03/2026 | -14 | 36 | 28/07/2026] -> [197 | 0 | 8.3 | -14 | 36 | 28.7]
+      linha 199 uCarinae: Alt(sec): célula convertida pelo Excel em data (20/08/2026) -> reconstruída como '20.8'
+      linha 199 uCarinae: [212 | 46 | 40.8 | 18 | 44 | 20/08/2026] -> [212 | 46 | 40.8 | 18 | 44 | 20.8]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 412 Miaplacidus: Az(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 412 Miaplacidus: [198 | 49 | 16/04/2026 | 10 | 1 | 32.7] -> [198 | 49 | 16.4 | 10 | 1 | 32.7]
+      linha 413 OmegaCarinae: Alt(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 413 OmegaCarinae: [200 | 21 | 59.8 | 15 | 0 | 24/01/2026] -> [200 | 21 | 59.8 | 15 | 0 | 24.1]
+      linha 414 ThetaCarinae: Az(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 414 ThetaCarinae: [206 | 40 | 24/01/2026 | 16 | 43 | 09.70] -> [206 | 40 | 24.1 | 16 | 43 | 09.70]
+      linha 415 wCarinae: [210 | 37 | 39.2 | 16 | 11 | 35.5] -> [210 | 37 | 39.2 | 16 | 11 | 35.5]
+      linha 416 xCarinae: [212 | 41 | 11.0 | 19 | 7 | 42.3] -> [212 | 41 | 11.0 | 19 | 7 | 42.3]
+      linha 417 uCarinae: [212 | 35 | 32.5 | 17 | 10 | 44.2] -> [212 | 35 | 32.5 | 17 | 10 | 44.2]
+      linha 418 sCarinae: [212 | 4 | 54.2 | 13 | 53 | 46.5] -> [212 | 4 | 54.2 | 13 | 53 | 46.5]
+      linha 419 qCarinae: [209 | 9 | 32.4 | 13 | 12 | 51.3] -> [209 | 9 | 32.4 | 13 | 12 | 51.3]
+      linha 420 Aspidiske: [208 | 21 | 40.7 | 5 | 33 | 50.5] -> [208 | 21 | 40.7 | 5 | 33 | 50.5]
+      linha 421 aCarinae: [208 | 15 | 31.9 | 4 | 43 | 34.7] -> [208 | 15 | 31.9 | 4 | 43 | 34.7]
+      linha 422 dCarinae: Az(sec): célula convertida pelo Excel em data (24/09/2026) -> reconstruída como '24.9'
+      linha 422 dCarinae: [205 | 31 | 24/09/2026 | 1 | 52 | 43.9] -> [205 | 31 | 24.9 | 1 | 52 | 43.9]
+      linha 423 Avior: [204 | 20 | 08.30 | 0 | 5 | 32.5] -> [204 | 20 | 08.30 | 0 | 5 | 32.5]
+      linha 424 Canopus: Alt(sec): célula convertida pelo Excel em data (17/04/2026) -> reconstruída como '17.4'
+      linha 424 Canopus: [195 | 19 | 58.3 | -15 | 23 | 17/04/2026] -> [195 | 19 | 58.3 | -15 | 23 | 17.4]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 67 Miaplacidus: [198 | 19 | 14.5 | 09 | 13 | 10.0] -> [198 | 19 | 14.5 | 09 | 13 | 10.0]
+      linha 68 OmegaCarinae: [200 | 05 | 55.5 | 14 | 05 | 42.9] -> [200 | 05 | 55.5 | 14 | 05 | 42.9]
+      linha 69 ThetaCarinae: [206 | 26 | 51.2 | 15 | 31 | 08.1] -> [206 | 26 | 51.2 | 15 | 31 | 08.1]
+      linha 70 wCarinae: [210 | 20 | 51.0 | 14 | 49 | 35.7] -> [210 | 20 | 51.0 | 14 | 49 | 35.7]
+      linha 71 xCarinae: [212 | 31 | 17.3 | 17 | 39 | 53.2] -> [212 | 31 | 17.3 | 17 | 39 | 53.2]
+      linha 72 uCarinae: [212 | 20 | 25.6 | 15 | 43 | 36.1] -> [212 | 20 | 25.6 | 15 | 43 | 36.1]
+      linha 73 sCarinae: [211 | 41 | 20.3 | 12 | 28 | 52.4] -> [211 | 41 | 20.3 | 12 | 28 | 52.4]
+      linha 74 qCarinae: [208 | 45 | 19.0 | 11 | 55 | 31.9] -> [208 | 45 | 19.0 | 11 | 55 | 31.9]
+      linha 75 Aspidiske: [207 | 37 | 29.9 | 04 | 24 | 31.1] -> [207 | 37 | 29.9 | 04 | 24 | 31.1]
+      linha 76 aCarinae: [207 | 29 | 11.2 | 03 | 36 | 04.6] -> [207 | 29 | 11.2 | 03 | 36 | 04.6]
+      linha 77 dCarinae: [204 | 37 | 54.6 | 01 | 02 | 17.2] -> [204 | 37 | 54.6 | 01 | 02 | 17.2]
+      linha 78 Avior: [203 | 21 | 27.1 | -00 | 37 | 30.5] -> [203 | 21 | 27.1 | -00 | 37 | 30.5]
+      linha 79 Canopus: [193 | 37 | 11.7 | -16 | 05 | 18.8] -> [193 | 37 | 11.7 | -16 | 05 | 18.8]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 67 Miaplacidus: [197 | 46 | 46.4 | 08 | 22 | 07.0] -> [197 | 46 | 46.4 | 08 | 22 | 07.0]
+      linha 68 OmegaCarinae: [199 | 47 | 06.6 | 13 | 08 | 59.6] -> [199 | 47 | 06.6 | 13 | 08 | 59.6]
+      linha 69 ThetaCarinae: [206 | 09 | 52.1 | 14 | 17 | 15.1] -> [206 | 09 | 52.1 | 14 | 17 | 15.1]
+      linha 70 wCarinae: [210 | 00 | 20.3 | 13 | 25 | 48.0] -> [210 | 00 | 20.3 | 13 | 25 | 48.0]
+      linha 71 xCarinae: [212 | 17 | 23.6 | 16 | 10 | 22.0] -> [212 | 17 | 23.6 | 16 | 10 | 22.0]
+      linha 72 uCarinae: [212 | 01 | 26.0 | 14 | 14 | 44.3] -> [212 | 01 | 26.0 | 14 | 14 | 44.3]
+      linha 73 sCarinae: [211 | 14 | 04.2 | 11 | 02 | 04.4] -> [211 | 14 | 04.2 | 11 | 02 | 04.4]
+      linha 74 qCarinae: [208 | 17 | 36.4 | 10 | 36 | 11.8] -> [208 | 17 | 36.4 | 10 | 36 | 11.8]
+      linha 75 Aspidiske: [206 | 50 | 00.2 | 03 | 11 | 19.1] -> [206 | 50 | 00.2 | 03 | 11 | 19.1]
+      linha 76 aCarinae: [206 | 39 | 31.9 | 02 | 24 | 19.1] -> [206 | 39 | 31.9 | 02 | 24 | 19.1]
+      linha 77 dCarinae: [203 | 41 | 18.5 | 00 | 04 | 46.8] -> [203 | 41 | 18.5 | 00 | 04 | 46.8]
+      linha 78 Avior: [202 | 19 | 45.1 | -01 | 37 | 33.6] -> [202 | 19 | 45.1 | -01 | 37 | 33.6]
+      linha 79 Canopus: [191 | 52 | 02.4 | -16 | 42 | 23.9] -> [191 | 52 | 02.4 | -16 | 42 | 23.9]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 64 Miaplacidus: [197 | 11 | 56.2 | 07 | 32 | 14.1] -> [197 | 11 | 56.2 | 07 | 32 | 14.1]
+      linha 65 OmegaCarinae: [199 | 25 | 36.9 | 12 | 12 | 54.6] -> [199 | 25 | 36.9 | 12 | 12 | 54.6]
+      linha 66 ThetaCarinae: [205 | 49 | 31.5 | 13 | 03 | 56.7] -> [205 | 49 | 31.5 | 13 | 03 | 56.7]
+      linha 67 wCarinae: [209 | 36 | 11.7 | 12 | 02 | 43.3] -> [209 | 36 | 11.7 | 12 | 02 | 43.3]
+      linha 68 xCarinae: [211 | 59 | 35.8 | 14 | 41 | 18.0] -> [211 | 59 | 35.8 | 14 | 41 | 18.0]
+      linha 69 uCarinae: [211 | 38 | 38.7 | 12 | 46 | 31.6] -> [211 | 38 | 38.7 | 12 | 46 | 31.6]
+      linha 70 sCarinae: [210 | 43 | 09.7 | 09 | 36 | 15.0] -> [210 | 43 | 09.7 | 09 | 36 | 15.0]
+      linha 71 qCarinae: [207 | 46 | 28.5 | 09 | 17 | 52.3] -> [207 | 46 | 28.5 | 09 | 17 | 52.3]
+      linha 72 Aspidiske: [205 | 59 | 14.6 | 02 | 00 | 49.0] -> [205 | 59 | 14.6 | 02 | 00 | 49.0]
+      linha 73 aCarinae: [205 | 46 | 37.2 | 01 | 15 | 53.5] -> [205 | 46 | 37.2 | 01 | 15 | 53.5]
+      linha 74 dCarinae: [202 | 41 | 40.4 | -00 | 51 | 15.9] -> [202 | 41 | 40.4 | -00 | 51 | 15.9]
+      linha 75 Avior: [201 | 15 | 06.6 | -02 | 58 | 33.6] -> [201 | 15 | 06.6 | -02 | 58 | 33.6]
+      linha 76 Canopus: [190 | 04 | 45.7 | -17 | 14 | 23.9] -> [190 | 04 | 45.7 | -17 | 14 | 23.9]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 64 Miaplacidus: [196 | 34 | 48.4 | 06 | 43 | 23.3] -> [196 | 34 | 48.4 | 06 | 43 | 23.3]
+      linha 65 OmegaCarinae: [199 | 01 | 30.0 | 11 | 17 | 27.2] -> [199 | 01 | 30.0 | 11 | 17 | 27.2]
+      linha 66 ThetaCarinae: [205 | 25 | 53.7 | 11 | 51 | 13.2] -> [205 | 25 | 53.7 | 11 | 51 | 13.2]
+      linha 67 wCarinae: [209 | 08 | 29.7 | 10 | 40 | 21.0] -> [209 | 08 | 29.7 | 10 | 40 | 21.0]
+      linha 68 xCarinae: [211 | 37 | 59.2 | 13 | 12 | 42.9] -> [211 | 37 | 59.2 | 13 | 12 | 42.9]
+      linha 69 uCarinae: [211 | 12 | 08.4 | 11 | 18 | 58.3] -> [211 | 12 | 08.4 | 11 | 18 | 58.3]
+      linha 70 sCarinae: [210 | 08 | 40.7 | 08 | 11 | 22.0] -> [210 | 08 | 40.7 | 08 | 11 | 22.0]
+      linha 71 qCarinae: [207 | 11 | 59.1 | 08 | 00 | 29.7] -> [207 | 11 | 59.1 | 08 | 00 | 29.7]
+      linha 72 Aspidiske: [205 | 05 | 16.7 | 00 | 52 | 42.1] -> [205 | 05 | 16.7 | 00 | 52 | 42.1]
+      linha 73 aCarinae: [204 | 50 | 30.3 | 00 | 10 | 12.5] -> [204 | 50 | 30.3 | 00 | 10 | 12.5]
+      linha 74 dCarinae: [201 | 39 | 04.7 | -02 | 03 | 01.5] -> [201 | 39 | 04.7 | -02 | 03 | 01.5]
+      linha 75 Avior: [200 | 07 | 36.8 | -04 | 14 | 55.0] -> [200 | 07 | 36.8 | -04 | 14 | 55.0]
+      linha 76 Canopus: [188 | 15 | 38.6 | -17 | 41 | 11.5] -> [188 | 15 | 38.6 | -17 | 41 | 11.5]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 64 Miaplacidus: [195 | 55 | 27.8 | 05 | 57 | 49.3] -> [195 | 55 | 27.8 | 05 | 57 | 49.3]
+      linha 65 OmegaCarinae: [198 | 34 | 50.1 | 10 | 24 | 04.4] -> [198 | 34 | 50.1 | 10 | 24 | 04.4]
+      linha 66 ThetaCarinae: [204 | 54 | 03.0 | 10 | 40 | 30.2] -> [204 | 54 | 03.0 | 10 | 40 | 30.2]
+      linha 67 wCarinae: [208 | 37 | 18.7 | 09 | 20 | 16] -> [208 | 37 | 18.7 | 09 | 20 | 16]
+      linha 68 xCarinae: [211 | 12 | 39.2 | 11 | 45 | 55.9] -> [211 | 12 | 39.2 | 11 | 45 | 55.9]
+      linha 69 uCarinae: [210 | 41 | 59.7 | 09 | 53 | 34.7] -> [210 | 41 | 59.7 | 09 | 53 | 34.7]
+      linha 70 sCarinae: [209 | 30 | 41.1 | 06 | 49 | 25.8] -> [209 | 30 | 41.1 | 06 | 49 | 25.8]
+      linha 71 qCarinae: [206 | 34 | 16.3 | 06 | 46 | 05.4] -> [206 | 34 | 16.3 | 06 | 46 | 05.4]
+      linha 72 Aspidiske: [204 | 08 | 10.3 | -00 | 05 | 09.8] -> [204 | 08 | 10.3 | -00 | 05 | 09.8]
+      linha 73 aCarinae: [203 | 51 | 15.3 | -00 | 45 | 34.4] -> [203 | 51 | 15.3 | -00 | 45 | 34.4]
+      linha 74 dCarinae: [200 | 33 | 36.6 | -03 | 20 | 25.9] -> [200 | 33 | 36.6 | -03 | 20 | 25.9]
+      linha 75 Avior: [198 | 57 | 21.7 | -05 | 16 | 45.4] -> [198 | 57 | 21.7 | -05 | 16 | 45.4]
+      linha 76 Canopus: [186 | 24 | 59.7 | -18 | 02 | 40.4] -> [186 | 24 | 59.7 | -18 | 02 | 40.4]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 400 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (22/04/2026) -> reconstruída como '22.4'
+      linha 400 Miaplacidus: [195 | 13 | 59.2 | 5 | 4 | 22/04/2026] -> [195 | 13 | 59.2 | 5 | 4 | 22.4]
+      linha 401 OmegaCarinae: [198 | 5 | 41.4 | 9 | 26 | 06.60] -> [198 | 5 | 41.4 | 9 | 26 | 06.60]
+      linha 402 ThetaCarinae: Alt(sec): célula convertida pelo Excel em data (13/02/2026) -> reconstruída como '13.2'
+      linha 402 ThetaCarinae: [204 | 29 | 03.90 | 9 | 25 | 13/02/2026] -> [204 | 29 | 03.90 | 9 | 25 | 13.2]
+      linha 403 wCarinae: [208 | 2 | 42.6 | 7 | 54 | 53.2] -> [208 | 2 | 42.6 | 7 | 54 | 53.2]
+      linha 404 xCarinae: [210 | 43 | 39.7 | 10 | 14 | 55.4] -> [210 | 43 | 39.7 | 10 | 14 | 55.4]
+      linha 405 uCarinae: Az(sec): célula convertida pelo Excel em data (16/06/2026) -> reconstruída como '16.6'
+      linha 405 uCarinae: [210 | 8 | 16/06/2026 | 8 | 23 | 09.50] -> [210 | 8 | 16.6 | 8 | 23 | 09.50]
+      linha 406 sCarinae: Az(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 406 sCarinae: [208 | 49 | 14/01/2026 | 5 | 20 | 06.50] -> [208 | 49 | 14.1 | 5 | 20 | 06.50]
+      linha 407 qCarinae: Az(sec): célula convertida pelo Excel em data (11/08/2026) -> reconstruída como '11.8'
+      linha 407 qCarinae: Alt(sec): célula convertida pelo Excel em data (20/06/2026) -> reconstruída como '20.6'
+      linha 407 qCarinae: [205 | 53 | 11/08/2026 | 5 | 24 | 20/06/2026] -> [205 | 53 | 11.8 | 5 | 24 | 20.6]
+      linha 408 Aspidiske: [203 | 7 | 59.3 | -1 | 46 | 34.2] -> [203 | 7 | 59.3 | -1 | 46 | 34.2]
+      linha 409 aCarinae: Alt(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 409 aCarinae: [202 | 48 | 56.4 | -2 | 33 | 29/04/2026] -> [202 | 48 | 56.4 | -2 | 33 | 29.4]
+      linha 410 dCarinae: Az(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 410 dCarinae: [199 | 25 | 21/07/2026 | -4 | 34 | 55.9] -> [199 | 25 | 21.7 | -4 | 34 | 55.9]
+      linha 411 Avior: Az(sec): célula convertida pelo Excel em data (27/09/2026) -> reconstruída como '27.9'
+      linha 411 Avior: [197 | 44 | 27/09/2026 | -6 | 9 | 40.5] -> [197 | 44 | 27.9 | -6 | 9 | 40.5]
+      linha 412 Canopus: [184 | 33 | 08.60 | -18 | 18 | 45.0] -> [184 | 33 | 08.60 | -18 | 18 | 45.0]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 76 Canopus: Az(sec): célula convertida pelo Excel em data (17/04/2026) -> reconstruída como '17.4'
+      linha 76 Canopus: Alt(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 76 Canopus: [182 | 41 | 17/04/2026 | -18 | 29 | 28/03/2026] -> [182 | 41 | 17.4 | -18 | 29 | 28.3]
+      linha 77 Avior: [196 | 29 | 37.6 | -6 | 58 | 56.8] -> [196 | 29 | 37.6 | -6 | 58 | 56.8]
+      linha 78 Miaplacidus: Alt(sec): célula convertida pelo Excel em data (22/07/2026) -> reconstruída como '22.7'
+      linha 78 Miaplacidus: [194 | 30 | 47.8 | 4 | 21 | 22/07/2026] -> [194 | 30 | 47.8 | 4 | 21 | 22.7]
+      linha 79 GammaVelor.: Az(sec): célula convertida pelo Excel em data (22/04/2026) -> reconstruída como '22.4'
+      linha 79 GammaVelor.: [201 | 19 | 22/04/2026 | -18 | 22 | 18.0] -> [201 | 19 | 22.4 | -18 | 22 | 18.0]
+      linha 80 Naos: Az(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 80 Naos: Alt(sec): célula convertida pelo Excel em data (17/01/2026) -> reconstruída como '17.1'
+      linha 80 Naos: [204 | 22 | 26/07/2026 | -25 | 13 | 17/01/2026] -> [204 | 22 | 26.7 | -25 | 13 | 17.1]
+      linha 81 Aspidiske: Az(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 81 Aspidiske: [202 | 5 | 17/06/2026 | -2 | 50 | 52.0] -> [202 | 5 | 17.6 | -2 | 50 | 52.0]
+      linha 82 uCarinae: Az(sec): célula convertida pelo Excel em data (19/06/2026) -> reconstruída como '19.6'
+      linha 82 uCarinae: Alt(sec): célula convertida pelo Excel em data (01/09/2026) -> reconstruída como '1.9'
+      linha 82 uCarinae: [209 | 31 | 19/06/2026 | 7 | 0 | 01/09/2026] -> [209 | 31 | 19.6 | 7 | 0 | 1.9]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 64 Miaplacidus: [193 | 44 | 58.3 | 03 | 51 | 49.5] -> [193 | 44 | 58.3 | 03 | 51 | 49.5]
+      linha 65 OmegaCarinae: [197 | 00 | 13.3 | 07 | 51 | 14.6] -> [197 | 00 | 13.3 | 07 | 51 | 14.6]
+      linha 66 ThetaCarinae: [203 | 19 | 55.5 | 07 | 15 | 56.1] -> [203 | 19 | 55.5 | 07 | 15 | 56.1]
+      linha 67 wCarinae: [206 | 43 | 29.3 | 05 | 29 | 05.2] -> [206 | 43 | 29.3 | 05 | 29 | 05.2]
+      linha 68 xCarinae: [209 | 34 | 59.0 | 07 | 32 | 46.6] -> [209 | 34 | 59.0 | 07 | 32 | 46.6]
+      linha 69 uCarinae: [208 | 50 | 20.7 | 05 | 46 | 08.9] -> [208 | 50 | 20.7 | 05 | 46 | 08.9]
+      linha 70 sCarinae: [207 | 16 | 10.4 | 02 | 56 | 00.6] -> [207 | 16 | 10.4 | 02 | 56 | 00.6]
+      linha 71 qCarinae: [204 | 21 | 44.0 | 03 | 14 | 40.4] -> [204 | 21 | 44.0 | 03 | 14 | 40.4]
+      linha 72 Aspidiske: [200 | 58 | 40.7 | -03 | 40 | 20.8] -> [200 | 58 | 40.7 | -03 | 40 | 20.8]
+      linha 73 aCarinae: [200 | 35 | 24.1 | -04 | 34 | 36.7] -> [200 | 35 | 24.1 | -04 | 34 | 36.7]
+      linha 74 dCarinae: [197 | 00 | 55.6 | -06 | 20 | 05.4] -> [197 | 00 | 55.6 | -06 | 20 | 05.4]
+      linha 75 Avior: [195 | 11 | 12.5 | -07 | 45 | 00.1] -> [195 | 11 | 12.5 | -07 | 45 | 00.1]
+      linha 76 Canopus: [180 | 47 | 11.8 | -18 | 34 | 25.8] -> [180 | 47 | 11.8 | -18 | 34 | 25.8]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 61 Miaplacidus: [192 | 57 | 36.7 | 03 | 01 | 22.3] -> [192 | 57 | 36.7 | 03 | 01 | 22.3]
+      linha 62 OmegaCarinae: [196 | 24 | 02.4 | 06 | 56 | 22.7] -> [196 | 24 | 02.4 | 06 | 56 | 22.7]
+      linha 63 ThetaCarinae: [202 | 40 | 54.2 | 06 | 03 | 13.2] -> [202 | 40 | 54.2 | 06 | 03 | 13.2]
+      linha 64 wCarinae: [205 | 58 | 59.2 | 04 | 05 | 35.0] -> [205 | 58 | 59.2 | 04 | 05 | 35.0]
+      linha 65 xCarinae: [208 | 55 | 24.7 | 06 | 03 | 51.1] -> [208 | 55 | 24.7 | 06 | 03 | 51.1]
+      linha 66 uCarinae: [208 | 06 | 14.5 | 04 | 17 | 29.5] -> [208 | 06 | 14.5 | 04 | 17 | 29.5]
+      linha 67 sCarinae: [206 | 24 | 39.8 | 01 | 26 | 06.2] -> [206 | 24 | 39.8 | 01 | 26 | 06.2]
+      linha 68 qCarinae: [203 | 31 | 24.1 | 01 | 53 | 20.3] -> [203 | 31 | 24.1 | 01 | 53 | 20.3]
+      linha 69 Aspidiske: [199 | 49 | 43.2 | -04 | 51 | 27.7] -> [199 | 49 | 43.2 | -04 | 51 | 27.7]
+      linha 70 aCarinae: [199 | 24 | 21.4 | -05 | 35 | 20.7] -> [199 | 24 | 21.4 | -05 | 35 | 20.7]
+      linha 71 dCarinae: [195 | 44 | 58.7 | -07 | 07 | 30.2] -> [195 | 44 | 58.7 | -07 | 07 | 30.2]
+      linha 72 Avior: [193 | 51 | 07.8 | -08 | 27 | 08.9] -> [193 | 51 | 07.8 | -08 | 27 | 08.9]
+      linha 73 Canopus: [178 | 53 | 48.9 | -18 | 33 | 58.7] -> [178 | 53 | 48.9 | -18 | 33 | 58.7]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 61 Miaplacidus: [192 | 08 | 28.8 | 02 | 38 | 23.5] -> [192 | 08 | 28.8 | 02 | 38 | 23.5]
+      linha 62 OmegaCarinae: [195 | 45 | 40.0 | 06 | 17 | 02.0] -> [195 | 45 | 40.0 | 06 | 17 | 02.0]
+      linha 63 ThetaCarinae: [201 | 59 | 00.6 | 05 | 07 | 51.8] -> [201 | 59 | 00.6 | 05 | 07 | 51.8]
+      linha 64 wCarinae: [205 | 11 | 18.3 | 03 | 05 | 16.8] -> [205 | 11 | 18.3 | 03 | 05 | 16.8]
+      linha 65 xCarinae: [208 | 12 | 25.7 | 04 | 52 | 20.9] -> [208 | 12 | 25.7 | 04 | 52 | 20.9]
+      linha 66 uCarinae: [207 | 18 | 47.2 | 03 | 11 | 22.0] -> [207 | 18 | 47.2 | 03 | 11 | 22.0]
+      linha 67 sCarinae: [205 | 29 | 54.6 | 00 | 36 | 27.5] -> [205 | 29 | 54.6 | 00 | 36 | 27.5]
+      linha 68 qCarinae: [202 | 38 | 05.9 | 01 | 07 | 40.6] -> [202 | 38 | 05.9 | 01 | 07 | 40.6]
+      linha 69 Aspidiske: [198 | 38 | 01.6 | -05 | 46 | 49.6] -> [198 | 38 | 01.6 | -05 | 46 | 49.6]
+      linha 70 aCarinae: [198 | 10 | 36.0 | -06 | 29 | 29.5] -> [198 | 10 | 36.0 | -06 | 29 | 29.5]
+      linha 71 dCarinae: [194 | 26 | 43.5 | -07 | 51 | 17.2] -> [194 | 26 | 43.5 | -07 | 51 | 17.2]
+      linha 72 Avior: [192 | 28 | 57.5 | -09 | 05 | 26.5] -> [192 | 28 | 57.5 | -09 | 05 | 26.5]
+      linha 73 Canopus: [177 | 00 | 38.7 | -18 | 27 | 59.3] -> [177 | 00 | 38.7 | -18 | 27 | 59.3]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 61 Miaplacidus: [191 | 17 | 40.9 | 02 | 07 | 38.4] -> [191 | 17 | 40.9 | 02 | 07 | 38.4]
+      linha 62 OmegaCarinae: [195 | 05 | 10.7 | 05 | 33 | 53.4] -> [195 | 05 | 10.7 | 05 | 33 | 53.4]
+      linha 63 ThetaCarinae: [201 | 14 | 18.9 | 04 | 08 | 29.4] -> [201 | 14 | 18.9 | 04 | 08 | 29.4]
+      linha 64 wCarinae: [204 | 20 | 30.3 | 02 | 00 | 05.2] -> [204 | 20 | 30.3 | 02 | 00 | 05.2]
+      linha 65 xCarinae: [207 | 26 | 05.2 | 03 | 37 | 12.6] -> [207 | 26 | 05.2 | 03 | 37 | 12.6]
+      linha 66 uCarinae: [206 | 28 | 01.9 | 02 | 00 | 46.2] -> [206 | 28 | 01.9 | 02 | 00 | 46.2]
+      linha 67 sCarinae: [204 | 31 | 58.3 | -00 | 21 | 19.4] -> [204 | 31 | 58.3 | -00 | 21 | 19.4]
+      linha 68 qCarinae: [201 | 41 | 53.5 | 00 | 14 | 20.7] -> [201 | 41 | 53.5 | 00 | 14 | 20.7]
+      linha 69 Aspidiske: [197 | 23 | 42.4 | -06 | 38 | 48.7] -> [197 | 23 | 42.4 | -06 | 38 | 48.7]
+      linha 70 aCarinae: [196 | 54 | 15.0 | -07 | 20 | 09.1] -> [196 | 54 | 15.0 | -07 | 20 | 09.1]
+      linha 71 dCarinae: [193 | 06 | 19.2 | -08 | 31 | 19.0] -> [193 | 06 | 19.2 | -08 | 31 | 19.0]
+      linha 72 Avior: [191 | 04 | 52.4 | -09 | 39 | 46.2] -> [191 | 04 | 52.4 | -09 | 39 | 46.2]
+      linha 73 Canopus: [175 | 08 | 02.8 | -18 | 16 | 29.2] -> [175 | 08 | 02.8 | -18 | 16 | 29.2]
