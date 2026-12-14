@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaComaeBerenices	07/07/2026	316	19	59.9	41	36	12.5
+BetaComaeBerenices	07/07/2026	325	13	56.9	33	58	55.4
+GammaComaeBerenices	07/07/2026	317	1	54.3	27	1	50.1
