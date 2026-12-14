@@ -1,0 +1,209 @@
+LOG DA CONSTELAÇÃO: Delphinus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Delphinus   |   Arquivos gerados: 31  (21 com dados da planilha, 10 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Delphinus' (80 linhas), 'Delphinus ' (25 linhas)  -> padronizado como 'Delphinus' / pasta 'Delphinus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Delphinus. Lista de estrelas copiada do dia 01/07/2026: Epsilondelphini, Rotanev, Sualocin, GammaDelphini, DeltaDelphini
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'EpsilonDelphini' (20 dia(s)) e 'Epsilondelphini' (1 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'EpsilonDelphini': 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 18/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'Epsilondelphini': 01/07/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'DeltaDelphini' ausente em 1 de 21 dias: 18/08/2026
+   'DeltaDelphini51' aparece só em 1 de 21 dias: 18/08/2026
+   'EpsilonDelphini' ausente em 1 de 21 dias: 01/07/2026
+   'Epsilondelphini' aparece só em 1 de 21 dias: 01/07/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   Nada encontrado.
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 437 Epsilondelphini: Alt(sec): célula convertida pelo Excel em data (05/04/2026) -> reconstruída como '5.4'
+      linha 437 Epsilondelphini: [77 | 16 | 58.7 | 1 | 56 | 05/04/2026] -> [77 | 16 | 58.7 | 1 | 56 | 5.4]
+      linha 438 Rotanev: Alt(sec): célula convertida pelo Excel em data (06/08/2026) -> reconstruída como '6.8'
+      linha 438 Rotanev: [74 | 31 | 34.3 | 0 | 9 | 06/08/2026] -> [74 | 31 | 34.3 | 0 | 9 | 6.8]
+      linha 439 Sualocin: [73 | 26 | 47.5 | -1 | 3 | 32.4] -> [73 | 26 | 47.5 | -1 | 3 | 32.4]
+      linha 440 GammaDelphini: [73 | 47 | 29.2 | -2 | 43 | 23.0] -> [73 | 47 | 29.2 | -2 | 43 | 23.0]
+      linha 441 DeltaDelphini: Az(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 441 DeltaDelphini: Alt(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 441 DeltaDelphini: [74 | 32 | 16/05/2026 | -1 | 39 | 25/02/2026] -> [74 | 32 | 16.5 | -1 | 39 | 25.2]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 432 EpsilonDelphini: [76 | 17 | 49.7 | 4 | 49 | 33.0] -> [76 | 17 | 49.7 | 4 | 49 | 33.0]
+      linha 433 Rotanev: [73 | 33 | 40.2 | 2 | 46 | 59.7] -> [73 | 33 | 40.2 | 2 | 46 | 59.7]
+      linha 434 Sualocin: Alt(sec): célula convertida pelo Excel em data (05/06/2026) -> reconstruída como '5.6'
+      linha 434 Sualocin: [72 | 29 | 36.7 | 1 | 55 | 05/06/2026] -> [72 | 29 | 36.7 | 1 | 55 | 5.6]
+      linha 435 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (01/04/2026) -> reconstruída como '1.4'
+      linha 435 GammaDelphini: [72 | 51 | 42.7 | 0 | 26 | 01/04/2026] -> [72 | 51 | 42.7 | 0 | 26 | 1.4]
+      linha 436 DeltaDelphini: Alt(sec): célula convertida pelo Excel em data (01/09/2026) -> reconstruída como '1.9'
+      linha 436 DeltaDelphini: [73 | 35 | 35.2 | 1 | 23 | 01/09/2026] -> [73 | 35 | 35.2 | 1 | 23 | 1.9]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 453 EpsilonDelphini: Az(sec): célula convertida pelo Excel em data (20/05/2026) -> reconstruída como '20.5'
+      linha 453 EpsilonDelphini: [75 | 15 | 20/05/2026 | 7 | 30 | 56.4] -> [75 | 15 | 20.5 | 7 | 30 | 56.4]
+      linha 454 Rotanev: Az(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 454 Rotanev: [72 | 32 | 19/07/2026 | 5 | 23 | 36.9] -> [72 | 32 | 19.7 | 5 | 23 | 36.9]
+      linha 455 Sualocin: [71 | 28 | 57.9 | 4 | 28 | 42.8] -> [71 | 28 | 57.9 | 4 | 28 | 42.8]
+      linha 456 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (17/03/2026) -> reconstruída como '17.3'
+      linha 456 GammaDelphini: [71 | 52 | 41.2 | 2 | 53 | 17/03/2026] -> [71 | 52 | 41.2 | 2 | 53 | 17.3]
+      linha 457 DeltaDelphini: [72 | 35 | 37.5 | 3 | 55 | 50.6] -> [72 | 35 | 37.5 | 3 | 55 | 50.6]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 130 EpsilonDelphini: [74 | 12 | 48.5 | 10 | 4 | 38.7] -> [74 | 12 | 48.5 | 10 | 4 | 38.7]
+      linha 131 Rotanev: Az(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 131 Rotanev: [71 | 30 | 30/08/2026 | 7 | 52 | 59.7] -> [71 | 30 | 30.8 | 7 | 52 | 59.7]
+      linha 132 Sualocin: [70 | 27 | 40.6 | 6 | 55 | 45.6] -> [70 | 27 | 40.6 | 6 | 55 | 45.6]
+      linha 133 GammaDelphini: [70 | 52 | 58.3 | 5 | 16 | 56.7] -> [70 | 52 | 58.3 | 5 | 16 | 56.7]
+      linha 134 DeltaDelphini: [71 | 35 | 6.9 | 6 | 22 | 48.0] -> [71 | 35 | 6.9 | 6 | 22 | 48.0]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 162 EpsilonDelphini: [73 | 06 | 18.8 | 12 | 49 | 39.6] -> [73 | 06 | 18.8 | 12 | 49 | 39.6]
+      linha 163 Rotanev: [70 | 24 | 41.0 | 10 | 36 | 21.4] -> [70 | 24 | 41.0 | 10 | 36 | 21.4]
+      linha 164 Sualocin: [69 | 22 | 22.3 | 09 | 38 | 31.0] -> [69 | 22 | 22.3 | 09 | 38 | 31.0]
+      linha 165 GammaDelphini: [69 | 49 | 29.3 | 08 | 01 | 02.2] -> [69 | 49 | 29.3 | 08 | 01 | 02.2]
+      linha 166 DeltaDelphini: [70 | 30 | 47.3 | 09 | 06 | 55.6] -> [70 | 30 | 47.3 | 09 | 06 | 55.6]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 446 EpsilonDelphini: [71 | 55 | 00.7 | 15 | 30 | 58.7] -> [71 | 55 | 00.7 | 15 | 30 | 58.7]
+      linha 447 Rotanev: [69 | 14 | 01.9" | 13 | 14 | 48.6] -> [69 | 14 | 01.9 | 13 | 14 | 48.6]
+      linha 448 Sualocin: Az(sec): célula convertida pelo Excel em data (15/07/2026) -> reconstruída como '15.7'
+      linha 448 Sualocin: [68 | 12 | 15/07/2026 | 12 | 15 | 44.0] -> [68 | 12 | 15.7 | 12 | 15 | 44.0]
+      linha 449 GammaDelphini: Az(sec): célula convertida pelo Excel em data (28/06/2026) -> reconstruída como '28.6'
+      linha 449 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (30/01/2026) -> reconstruída como '30.1'
+      linha 449 GammaDelphini: [68 | 41 | 28/06/2026 | 10 | 38 | 30/01/2026] -> [68 | 41 | 28.6 | 10 | 38 | 30.1]
+      linha 450 DeltaDelphini: [69 | 21 | 51.7 | 11 | 45 | 19.0] -> [69 | 21 | 51.7 | 11 | 45 | 19.0]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 411 EpsilonDelphini: Alt(sec): célula convertida pelo Excel em data (17/07/2026) -> reconstruída como '17.7'
+      linha 411 EpsilonDelphini: [70 | 3 | 33.5 | 18 | 8 | 17/07/2026] -> [70 | 3 | 33.5 | 18 | 8 | 17.7]
+      linha 412 Rotanev: Alt(sec): célula convertida pelo Excel em data (26/08/2026) -> reconstruída como '26.8'
+      linha 412 Rotanev: [68 | 2 | 52.5 | 15 | 49 | 26/08/2026] -> [68 | 2 | 52.5 | 15 | 49 | 26.8]
+      linha 413 Sualocin: Az(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 413 Sualocin: Alt(sec): célula convertida pelo Excel em data (13/05/2026) -> reconstruída como '13.5'
+      linha 413 Sualocin: [67 | 1 | 30/07/2026 | 14 | 49 | 13/05/2026] -> [67 | 1 | 30.7 | 14 | 49 | 13.5]
+      linha 414 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 414 GammaDelphini: [67 | 32 | 49.2 | 13 | 12 | 19/07/2026] -> [67 | 32 | 49.2 | 13 | 12 | 19.7]
+      linha 415 DeltaDelphini: [68 | 12 | 24.0 | 14 | 19 | 57.4] -> [68 | 12 | 24.0 | 14 | 19 | 57.4]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 162 EpsilonDelphini: [69 | 26 | 27.0 | 20 | 45 | 38.5] -> [69 | 26 | 27.0 | 20 | 45 | 38.5]
+      linha 163 Rotanev: [66 | 46 | 07.1 | 18 | 23 | 49.3] -> [66 | 46 | 07.1 | 18 | 23 | 49.3]
+      linha 164 Sualocin: [65 | 45 | 12.8 | 17 | 22 | 21.5] -> [65 | 45 | 12.8 | 17 | 22 | 21.5]
+      linha 165 GammaDelphini: [66 | 18 | 56.3 | 15 | 45 | 56.6] -> [66 | 18 | 56.3 | 15 | 45 | 56.6]
+      linha 166 DeltaDelphini: [66 | 57 | 36.4 | 16 | 54 | 24.9] -> [66 | 57 | 36.4 | 16 | 54 | 24.9]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 446 EpsilonDelphini: Alt(sec): célula convertida pelo Excel em data (20/01/2026) -> reconstruída como '20.1'
+      linha 446 EpsilonDelphini: [68 | 2 | 38.8 | 23 | 23 | 20/01/2026] -> [68 | 2 | 38.8 | 23 | 23 | 20.1]
+      linha 447 Rotanev: Alt(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 447 Rotanev: [65 | 22 | 47.7 | 20 | 58 | 19/03/2026] -> [65 | 22 | 47.7 | 20 | 58 | 19.3]
+      linha 448 Sualocin: Az(sec): célula convertida pelo Excel em data (25/05/2026) -> reconstruída como '25.5'
+      linha 448 Sualocin: [64 | 22 | 25/05/2026 | 19 | 55 | 33.3] -> [64 | 22 | 25.5 | 19 | 55 | 33.3]
+      linha 449 GammaDelphini: [64 | 58 | 55.6 | 18 | 19 | 50.6] -> [64 | 58 | 55.6 | 18 | 19 | 50.6]
+      linha 450 DeltaDelphini: [65 | 36 | 33.0 | 19 | 29 | 08.5"] -> [65 | 36 | 33.0 | 19 | 29 | 08.5]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 170 EpsilonDelphini: Az(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 170 EpsilonDelphini: Alt(sec): célula convertida pelo Excel em data (01/10/2026) -> reconstruída como '1.1'
+      linha 170 EpsilonDelphini: [66 | 38 | 16/09/2026 | 25 | 55 | 01/10/2026] -> [66 | 38 | 16.9 | 25 | 55 | 1.1]
+      linha 171 Rotanev: [63 | 58 | 39.1 | 23 | 26 | 42.5] -> [63 | 58 | 39.1 | 23 | 26 | 42.5]
+      linha 172 Sualocin: [62 | 58 | 43.8 | 22 | 22 | 34.7] -> [62 | 58 | 43.8 | 22 | 22 | 34.7]
+      linha 173 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 173 GammaDelphini: [63 | 38 | 04.0 | 20 | 47 | 23/09/2026] -> [63 | 38 | 04.0 | 20 | 47 | 23.9]
+      linha 174 DeltaDelphini: [64 | 14 | 42.3 | 21 | 57 | 37.1] -> [64 | 14 | 42.3 | 21 | 57 | 37.1]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 162 EpsilonDelphini: [65 | 06 | 02.3 | 28 | 30 | 00.1] -> [65 | 06 | 02.3 | 28 | 30 | 00.1]
+      linha 163 Rotanev: [62 | 26 | 52.9 | 25 | 58 | 31.5] -> [62 | 26 | 52.9 | 25 | 58 | 31.5]
+      linha 164 Sualocin: [61 | 27 | 32.5 | 24 | 53 | 09.0] -> [61 | 27 | 32.5 | 24 | 53 | 09.0]
+      linha 165 GammaDelphini: [62 | 10 | 08.3 | 23 | 19 | 02.0] -> [62 | 10 | 08.3 | 23 | 19 | 02.0]
+      linha 166 DeltaDelphini: [62 | 45 | 36.4 | 24 | 29 | 56.4] -> [62 | 45 | 36.4 | 24 | 29 | 56.4]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 161 EpsilonDelphini: [63 | 24 | 35.6 | 31 | 02 | 15.4] -> [63 | 24 | 35.6 | 31 | 02 | 15.4]
+      linha 162 Rotanev: [60 | 46 | 17.1 | 28 | 27 | 05.2] -> [60 | 46 | 17.1 | 28 | 27 | 05.2]
+      linha 163 Sualocin: [59 | 47 | 42.7 | 27 | 20 | 15.4] -> [59 | 47 | 42.7 | 27 | 20 | 15.4]
+      linha 164 GammaDelphini: [60 | 34 | 02.7 | 25 | 47 | 13.5] -> [60 | 34 | 02.7 | 25 | 47 | 13.5]
+      linha 165 DeltaDelphini: [61 | 08 | 06.5 | 26 | 58 | 58.8] -> [61 | 08 | 06.5 | 26 | 58 | 58.8]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 158 EpsilonDelphini: [61 | 41 | 40.5 | 33 | 30 | 23.4] -> [61 | 41 | 40.5 | 33 | 30 | 23.4]
+      linha 159 Rotanev: [59 | 04 | 08.1 | 30 | 51 | 38.7] -> [59 | 04 | 08.1 | 30 | 51 | 38.7]
+      linha 160 Sualocin: [58 | 06 | 19.0 | 29 | 43 | 25.0] -> [58 | 06 | 19.0 | 29 | 43 | 25.0]
+      linha 161 GammaDelphini: [58 | 56 | 32.4 | 28 | 11 | 31.1] -> [58 | 56 | 32.4 | 28 | 11 | 31.1]
+      linha 162 DeltaDelphini: [59 | 29 | 11.1 | 29 | 24 | 04.1] -> [59 | 29 | 11.1 | 29 | 24 | 04.1]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 159 EpsilonDelphini: [59 | 47 | 51.1 | 35 | 56 | 44.5] -> [59 | 47 | 51.1 | 35 | 56 | 44.5]
+      linha 160 Rotanev: [57 | 11 | 41.7 | 33 | 14 | 04.3] -> [57 | 11 | 41.7 | 33 | 14 | 04.3]
+      linha 161 Sualocin: [56 | 14 | 54.6 | 32 | 04 | 19.8] -> [56 | 14 | 54.6 | 32 | 04 | 19.8]
+      linha 162 GammaDelphini: [57 | 09 | 35.1 | 30 | 33 | 46.7] -> [57 | 09 | 35.1 | 30 | 33 | 46.7]
+      linha 163 DeltaDelphini: [57 | 40 | 29.6 | 31 | 47 | 09.8] -> [57 | 40 | 29.6 | 31 | 47 | 09.8]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 159 EpsilonDelphini: [57 | 44 | 57.4 | 38 | 20 | 29.8] -> [57 | 44 | 57.4 | 38 | 20 | 29.8]
+      linha 160 Rotanev: [55 | 10 | 46.1 | 35 | 33 | 45.1] -> [55 | 10 | 46.1 | 35 | 33 | 45.1]
+      linha 161 Sualocin: [54 | 15 | 16.8 | 34 | 22 | 27.9] -> [54 | 15 | 16.8 | 34 | 22 | 27.9]
+      linha 162 GammaDelphini: [55 | 14 | 53.8 | 32 | 53 | 28.9] -> [55 | 14 | 53.8 | 32 | 53 | 28.9]
+      linha 163 DeltaDelphini: [55 | 43 | 46.9 | 34 | 07 | 40.5] -> [55 | 43 | 46.9 | 34 | 07 | 40.5]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 128 EpsilonDelphini: [55 | 31 | 51.7 | 40 | 39 | 34.6] -> [55 | 31 | 51.7 | 40 | 39 | 34.6]
+      linha 129 Rotanev: Az(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 129 Rotanev: Alt(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 129 Rotanev: [53 | 0 | 26/01/2026 | 37 | 48 | 27/03/2026] -> [53 | 0 | 26.1 | 37 | 48 | 27.3]
+      linha 130 Sualocin: Alt(sec): célula convertida pelo Excel em data (31/03/2026) -> reconstruída como '31.3'
+      linha 130 Sualocin: [52 | 6 | 34.8 | 36 | 35 | 31/03/2026] -> [52 | 6 | 34.8 | 36 | 35 | 31.3]
+      linha 131 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (15/05/2026) -> reconstruída como '15.5'
+      linha 131 GammaDelphini: [53 | 11 | 40.8 | 35 | 8 | 15/05/2026] -> [53 | 11 | 40.8 | 35 | 8 | 15.5]
+      linha 132 DeltaDelphini: Az(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 132 DeltaDelphini: Alt(sec): célula convertida pelo Excel em data (18/05/2026) -> reconstruída como '18.5'
+      linha 132 DeltaDelphini: [53 | 38 | 11/05/2026 | 36 | 23 | 18/05/2026] -> [53 | 38 | 11.5 | 36 | 23 | 18.5]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 147 GammaDelphini: Az(sec): célula convertida pelo Excel em data (07/01/2026) -> reconstruída como '7.1'
+      linha 147 GammaDelphini: Alt(sec): célula convertida pelo Excel em data (02/01/2026) -> reconstruída como '2.1'
+      linha 147 GammaDelphini: [51 | 0 | 07/01/2026 | 37 | 20 | 02/01/2026] -> [51 | 0 | 7.1 | 37 | 20 | 2.1]
+      linha 148 DeltaDelphini51: [51 | 23 | 51.7 | 38 | 35 | 49.8] -> [51 | 23 | 51.7 | 38 | 35 | 49.8]
+      linha 149 Sualocin: Alt(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 149 Sualocin: [49 | 48 | 59.7 | 38 | 45 | 14/07/2026] -> [49 | 48 | 59.7 | 38 | 45 | 14.7]
+      linha 150 Rotanev: [50 | 40 | 48.9 | 39 | 59 | 46.6] -> [50 | 40 | 48.9 | 39 | 59 | 46.6]
+      linha 151 EpsilonDelphini: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 151 EpsilonDelphini: Alt(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 151 EpsilonDelphini: [53 | 8 | 29/06/2026 | 42 | 55 | 15/02/2026] -> [53 | 8 | 29.6 | 42 | 55 | 15.2]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 149 EpsilonDelphini: [50 | 30 | 48.7 | 45 | 08 | 27.5] -> [50 | 30 | 48.7 | 45 | 08 | 27.5]
+      linha 150 Rotanev: [48 | 08 | 16.9 | 42 | 08 | 34.6] -> [48 | 08 | 16.9 | 42 | 08 | 34.6]
+      linha 151 Sualocin: [47 | 19 | 03.3 | 40 | 52 | 28.2] -> [47 | 19 | 03.3 | 40 | 52 | 28.2]
+      linha 152 GammaDelphini: [48 | 36 | 53.5 | 39 | 29 | 42.0] -> [48 | 36 | 53.5 | 39 | 29 | 42.0]
+      linha 153 DeltaDelphini: [48 | 57 | 19.7 | 40 | 46 | 08.3] -> [48 | 57 | 19.7 | 40 | 46 | 08.3]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 146 EpsilonDelphini: [47 | 38 | 07.1 | 47 | 16 | 03.7] -> [47 | 38 | 07.1 | 47 | 16 | 03.7]
+      linha 147 Rotanev: [45 | 22 | 27.1 | 44 | 11 | 35.3] -> [45 | 22 | 27.1 | 44 | 11 | 35.3]
+      linha 148 Sualocin: [44 | 36 | 28.8 | 42 | 53 | 51.7] -> [44 | 36 | 28.8 | 42 | 53 | 51.7]
+      linha 149 GammaDelphini: [46 | 01 | 43.5 | 41 | 33 | 50.1] -> [46 | 01 | 43.5 | 41 | 33 | 50.1]
+      linha 150 DeltaDelphini: [46 | 18 | 14.6 | 42 | 50 | 53.6] -> [46 | 18 | 14.6 | 42 | 50 | 53.6]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 169 EpsilonDelphini: [44 | 30 | 28.7 | 49 | 16 | 58.3] -> [44 | 30 | 28.7 | 49 | 16 | 58.3]
+      linha 170 Rotanev: [42 | 23 | 44.8 | 46 | 07 | 56.7] -> [42 | 23 | 44.8 | 46 | 07 | 56.7]
+      linha 171 Sualocin: [41 | 41 | 47.7 | 44 | 48 | 39.1] -> [41 | 41 | 47.7 | 44 | 48 | 39.1]
+      linha 172 GammaDelphini: [43 | 15 | 05.1 | 43 | 31 | 45.4] -> [43 | 15 | 05.1 | 43 | 31 | 45.4]
+      linha 173 DeltaDelphini: [43 | 27 | 00.8 | 44 | 49 | 19.1] -> [43 | 27 | 00.8 | 44 | 49 | 19.1]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 168 EpsilonDelphini: [41 | 05 | 23.1 | 51 | 11 | 13.7] -> [41 | 05 | 23.1 | 51 | 11 | 13.7]
+      linha 169 Rotanev: [30 | 10 | 09.2 | 47 | 57 | 47.7] -> [30 | 10 | 09.2 | 47 | 57 | 47.7]
+      linha 170 Sualocin: [38 | 33 | 08.8 | 46 | 37 | 02.1] -> [38 | 33 | 08.8 | 46 | 37 | 02.1]
+      linha 171 GammaDelphini: [40 | 15 | 08.3 | 45 | 23 | 44.5] -> [40 | 15 | 08.3 | 45 | 23 | 44.5]
+      linha 172 DeltaDelphini: [40 | 21 | 40.9 | 46 | 41 | 38.4] -> [40 | 21 | 40.9 | 46 | 41 | 38.4]

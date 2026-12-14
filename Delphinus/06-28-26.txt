@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Epsilondelphini	28/06/2026	-90	-90	-90	-90	-90	-90
+Rotanev	28/06/2026	-90	-90	-90	-90	-90	-90
+Sualocin	28/06/2026	-90	-90	-90	-90	-90	-90
+GammaDelphini	28/06/2026	-90	-90	-90	-90	-90	-90
+DeltaDelphini	28/06/2026	-90	-90	-90	-90	-90	-90

@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+EpsilonDelphini	16/07/2026	71	55	00.7	15	30	58.7
+Rotanev	16/07/2026	69	14	01.9	13	14	48.6
+Sualocin	16/07/2026	68	12	15.7	12	15	44.0
+GammaDelphini	16/07/2026	68	41	28.6	10	38	30.1
+DeltaDelphini	16/07/2026	69	21	51.7	11	45	19.0

@@ -1,0 +1,8 @@
+CORREÇÕES DE COORDENADAS — Delphinus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+07-19-26.txt | EpsilonDelphini | 70 3 33.5 / 18 8 17.7 -> 70 43 33.5 / 18 08 20.7 | desvio de 0.6° em relação ao Stellarium
+08-30-26.txt | Rotanev | 30 10 09.2 / 47 57 47.7 -> 39 10 10.1 / 47 57 46.8 | desvio de 6.0° em relação ao Stellarium
+
+Total: 2 linha(s) corrigida(s) em 2 arquivo(s).
