@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+GammaCoronaeBorealis	01/07/2026	14	7	55.7	43	44	35.6
+Alphecca	01/07/2026	11	34	23.1	43	45	53.1
+Nusakan	01/07/2026	8	55	7.4	41	42	32.2
+ThetaCoronaeBorealis	01/07/2026	9	48	36.5	39	17	38.3
+DeltaCoronaeBorealis	01/07/2026	16	15	36.0	43	32	1.7
+EpsilonCoronaeBorealis	01/07/2026	18	13	38.3	42	12	2.1
+IotaCoronaeBorealis	01/07/2026	17	57	41.1	39	6	53.3
