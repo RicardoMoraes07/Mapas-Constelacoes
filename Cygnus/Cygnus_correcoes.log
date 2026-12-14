@@ -1,0 +1,27 @@
+CORREÇÕES DE COORDENADAS — Cygnus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+07-01-26.txt | KappaCygni | 32 38 30.6 / 0 59 34.8 -> 32 38 30.6 / -0 21 24.2 | desvio de 1.3° em relação ao Stellarium
+07-07-26.txt | Sadr | 47 29 32.7 / 0 41 33.8 -> 47 30 14.8 / -0 40 45.2 | sinal da altitude invertido
+07-16-26.txt | MuCygni | 63 47 51.8 / -13 48 57.9 -> 61 37 44.1 / -6 20 03.6 | desvio de 7.8° em relação ao Stellarium
+07-16-26.txt | ZetaCygni | 60 29 53.6 / -7 39 56.8 -> 57 56 47.4 / 0 06 34.0 | desvio de 8.2° em relação ao Stellarium
+07-16-26.txt | EpsilonCygni | 55 7 19.0 / -3 10 05.2 -> 52 16 22.5 / 3 29 58.2 | desvio de 7.3° em relação ao Stellarium
+07-16-26.txt | Sadr | 47 30 38.8 / 0 41 34.7 -> 44 29 01.6 / 4 50 27.3 | desvio de 5.1° em relação ao Stellarium
+07-16-26.txt | Deneb | 44 8 32.9 / -6 30 45.5 -> 41 40 43.4 / -0 10 53.5 | desvio de 6.8° em relação ao Stellarium
+07-16-26.txt | DeltaCygni | 40 5 52.7 / 2 48 16.3 -> 36 38 24.1 / 7 53 46.0 | desvio de 6.1° em relação ao Stellarium
+07-16-26.txt | IotaCygni | 33 8 36.3 / 1 36 52.4 -> 29 50 48.0 / 5 49 32.2 | desvio de 5.3° em relação ao Stellarium
+07-16-26.txt | KappaCygni | 30 42 39.0 / 2 13 39.3 -> 27 20 15.1 / 6 10 01.6 | desvio de 5.2° em relação ao Stellarium
+07-16-26.txt | EtaCygni | 49 58 46.7 / 5 37 03.0 -> 46 16 03.8 / 11 48 53.4 | desvio de 7.2° em relação ao Stellarium
+07-16-26.txt | Albireo | 53 39 01.3 / 13 44 23.0 -> 49 11 01.9 / 20 17 58.7 | desvio de 7.8° em relação ao Stellarium
+08-12-26.txt | EtaCygni | 38 25 04.5 / 27 34 37.4 -> 30 25 05.2 / 27 34 36.7 | desvio de 7.1° em relação ao Stellarium
+
+Total: 13 linha(s) corrigida(s) em 4 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-28-26.txt | KappaCygni | (estrela ausente no arquivo) -> 33 31 08.0 / -1 51 46.8 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+
+Total: 1 linha(s) preenchida(s) em 1 arquivo(s).

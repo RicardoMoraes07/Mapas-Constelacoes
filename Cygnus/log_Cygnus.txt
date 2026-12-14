@@ -1,0 +1,408 @@
+LOG DA CONSTELAÇÃO: Cygnus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Cygnus   |   Arquivos gerados: 31  (24 com dados da planilha, 7 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Cygnus' (230 linhas), 'Cygnus ' (9 linhas)  -> padronizado como 'Cygnus' / pasta 'Cygnus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Cygnus. Lista de estrelas copiada do dia 22/06/2026: Deneb, Sadr, EpsilonCygni, ZetaCygni, MuCygni, DeltaCygni, IotaCygni, KappaCygni, EtaCygni, Albireo
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'Albireo' (23 dia(s)) e 'AlbireoA' (1 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Albireo': 22/06/2026, 25/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 18/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'AlbireoA': 01/07/2026
+   'IotaCygni' (12 dia(s)) e 'Iotacygni' (12 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'IotaCygni': 22/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 18/08/2026, 24/08/2026
+        'Iotacygni': 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 27/08/2026, 30/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'Albireo' ausente em 1 de 24 dias: 01/07/2026
+   'AlbireoA' aparece só em 1 de 24 dias: 01/07/2026
+   'IotaCygni' aparece só em 12 de 24 dias: 22/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 18/08/2026, 24/08/2026
+   'Iotacygni' aparece só em 12 de 24 dias: 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 27/08/2026, 30/08/2026
+   'KappaCygni' ausente em 1 de 24 dias: 28/06/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [22/07/2026] aba '22072026 - concluído'
+      - linha 157 MuCygni: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 129 MuCygni: Az(sec): segundos com 2 casas decimais ('06.40') — esperado 1
+      - linha 129 MuCygni: Alt(sec): segundos com 2 casas decimais ('09.30') — esperado 1
+      - linha 131 EpsilonCygni: Az(sec): segundos com 2 casas decimais ('08.90') — esperado 1
+      - linha 134 DeltaCygni: Alt(sec): segundos com 2 casas decimais ('07.80') — esperado 1
+      - linha 135 IotaCygni: Alt(sec): segundos com 2 casas decimais ('01.30') — esperado 1
+      - linha 138 KappaCygni: Alt(sec): segundos com 2 casas decimais ('07.70') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 104 Sadr: Az(sec): segundos com 2 casas decimais ('01.80') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 354 Deneb: Alt(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 354 Deneb: [46 | 53 | 53.7 | -16 | 31 | 10/04/2026] -> [46 | 53 | 53.7 | -16 | 31 | 10.4]
+      linha 355 Sadr: [51 | 11 | 47.5 | -12 | 0 | 58.4] -> [51 | 11 | 47.5 | -12 | 0 | 58.4]
+      linha 356 EpsilonCygni: [58 | 37 | 1.8 | -15 | 13 | 33.9] -> [58 | 37 | 1.8 | -15 | 13 | 33.9]
+      linha 357 ZetaCygni: Az(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 357 ZetaCygni: [63 | 38 | 15/09/2026 | -20 | 2 | 4.9] -> [63 | 38 | 15.9 | -20 | 2 | 4.9]
+      linha 358 MuCygni: [66 | 23 | 19.0 | -26 | 30 | 41.0] -> [66 | 23 | 19.0 | -26 | 30 | 41.0]
+      linha 359 DeltaCygni: [44 | 27 | 57.9 | -6 | 52 | 35.6] -> [44 | 27 | 57.9 | -6 | 52 | 35.6]
+      linha 360 IotaCygni: [37 | 20 | 57.1 | -6 | 48 | 57.4] -> [37 | 20 | 57.1 | -6 | 48 | 57.4]
+      linha 361 KappaCygni: Az(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 361 KappaCygni: [35 | 5 | 10/09/2026 | -5 | 40 | 46.0] -> [35 | 5 | 10.9 | -5 | 40 | 46.0]
+      linha 362 EtaCygni: [54 | 43 | 38.5 | -5 | 37 | 27.0] -> [54 | 43 | 38.5 | -5 | 37 | 27.0]
+      linha 363 Albireo: Az(sec): célula convertida pelo Excel em data (21/02/2026) -> reconstruída como '21.2'
+      linha 363 Albireo: [59 | 28 | 21/02/2026 | 1 | 59 | 9.3] -> [59 | 28 | 21.2 | 1 | 59 | 9.3]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 145 Albireo: [58 | 26 | 35.1 | 04 | 23 | 07.0] -> [58 | 26 | 35.1 | 04 | 23 | 07.0]
+      linha 146 EtaCygni: [53 | 54 | 23.4 | -03 | 20 | 58.2] -> [53 | 54 | 23.4 | -03 | 20 | 58.2]
+      linha 147 Sadr: [50 | 35 | 19.0 | -09 | 50 | 35.4] -> [50 | 35 | 19.0 | -09 | 50 | 35.4]
+      linha 148 Deneb: [46 | 28 | 55.2 | -14 | 28 | 54.4] -> [46 | 28 | 55.2 | -14 | 28 | 54.4]
+      linha 149 EpsilonCygni: [58 | 02 | 08.7 | -12 | 50 | 34.1] -> [58 | 02 | 08.7 | -12 | 50 | 34.1]
+      linha 150 ZetaCygni: [63 | 06 | 56.0 | -17 | 31 | 52.4] -> [63 | 06 | 56.0 | -17 | 31 | 52.4]
+      linha 151 MuCygni: [65 | 58 | 21.3 | -23 | 56 | 58.4] -> [65 | 58 | 21.3 | -23 | 56 | 58.4]
+      linha 152 DeltaCygni: [43 | 43 | 29.8 | -04 | 55 | 40.1] -> [43 | 43 | 29.8 | -04 | 55 | 40.1]
+      linha 153 Iotacygni: [36 | 38 | 03.0 | -05 | 07 | 51.1] -> [36 | 38 | 03.0 | -05 | 07 | 51.1]
+      linha 154 KappaCygni: [34 | 20 | 02.1 | -04 | 05 | 05.1] -> [34 | 20 | 02.1 | -04 | 05 | 05.1]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 340 MuCygni: [65 | 30 | 48.1 | -21 | 22 | 47.6] -> [65 | 30 | 48.1 | -21 | 22 | 47.6]
+      linha 341 ZetaCygni: [62 | 32 | 32.9 | -15 | 1 | 34.3] -> [62 | 32 | 32.9 | -15 | 1 | 34.3]
+      linha 342 EpsilonCygni: [57 | 23 | 34.9 | -10 | 28 | 00.4] -> [57 | 23 | 34.9 | -10 | 28 | 00.4]
+      linha 343 Sadr: Alt(sec): célula convertida pelo Excel em data (20/08/2026) -> reconstruída como '20.8'
+      linha 343 Sadr: [49 | 54 | 38.0 | -7 | 41 | 20/08/2026] -> [49 | 54 | 38.0 | -7 | 41 | 20.8]
+      linha 344 Deneb: [45 | 59 | 48.6 | -12 | 27 | 44.3] -> [45 | 59 | 48.6 | -12 | 27 | 44.3]
+      linha 345 DeltaCygni: Az(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 345 DeltaCygni: [42 | 54 | 25/07/2026 | -3 | 0 | 45.8] -> [42 | 54 | 25.7 | -3 | 0 | 45.8]
+      linha 346 IotaCygni: Alt(sec): célula convertida pelo Excel em data (18/08/2026) -> reconstruída como '18.8'
+      linha 346 IotaCygni: [35 | 50 | 43.5 | -3 | 29 | 18/08/2026] -> [35 | 50 | 43.5 | -3 | 29 | 18.8]
+      linha 347 EtaCygni: [53 | 0 | 36.7 | -1 | 5 | 43.1] -> [53 | 0 | 36.7 | -1 | 5 | 43.1]
+      linha 348 Albireo: [57 | 19 | 43.7 | 6 | 45 | 57.5] -> [57 | 19 | 43.7 | 6 | 45 | 57.5]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 105 Deneb: Alt(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 105 Deneb: [45 | 26 | 38.9 | -10 | 27 | 14/07/2026] -> [45 | 26 | 38.9 | -10 | 27 | 14.7]
+      linha 106 Sadr: [49 | 10 | 39.6 | -5 | 33 | 32.2] -> [49 | 10 | 39.6 | -5 | 33 | 32.2]
+      linha 107 EpsilonCygni: Alt(sec): célula convertida pelo Excel em data (31/05/2026) -> reconstruída como '31.5'
+      linha 107 EpsilonCygni: [56 | 41 | 44.9 | -8 | 7 | 31/05/2026] -> [56 | 41 | 44.9 | -8 | 7 | 31.5]
+      linha 108 ZetaCygni: [61 | 54 | 42.2 | -12 | 33 | 43.7] -> [61 | 54 | 42.2 | -12 | 33 | 43.7]
+      linha 109 MuCygni: Alt(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 109 MuCygni: [64 | 59 | 6.1 | -18 | 51 | 12/06/2026] -> [64 | 59 | 6.1 | -18 | 51 | 12.6]
+      linha 110 DeltaCygni: [42 | 2 | 32.5 | -1 | 6 | 54.2] -> [42 | 2 | 32.5 | -1 | 6 | 54.2]
+      linha 111 IotaCygni: [35 | 0 | 43.5 | -1 | 51 | 4.9] -> [35 | 0 | 43.5 | -1 | 51 | 4.9]
+      linha 112 KappaCygni: Az(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 112 KappaCygni: [32 | 38 | 30/06/2026 | 0 | 59 | 34.8] -> [32 | 38 | 30.6 | 0 | 59 | 34.8]
+      linha 113 EtaCygni: Az(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 113 EtaCygni: Alt(sec): célula convertida pelo Excel em data (25/09/2026) -> reconstruída como '25.9'
+      linha 113 EtaCygni: [52 | 4 | 21/08/2026 | 1 | 7 | 25/09/2026] -> [52 | 4 | 21.8 | 1 | 7 | 25.9]
+      linha 114 AlbireoA: [56 | 11 | 9.4 | 9 | 6 | 00.0] -> [56 | 11 | 9.4 | 9 | 6 | 00.0]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 456 MuCygni: Alt(sec): célula convertida pelo Excel em data (18/02/2026) -> reconstruída como '18.2'
+      linha 456 MuCygni: [64 | 24 | 55.6 | -16 | 19 | 18/02/2026] -> [64 | 24 | 55.6 | -16 | 19 | 18.2]
+      linha 457 ZetaCygni: [61 | 13 | 47.6 | -10 | 5 | 57.9] -> [61 | 13 | 47.6 | -10 | 5 | 57.9]
+      linha 458 EpsilonCygni: Az(sec): célula convertida pelo Excel em data (11/01/2026) -> reconstruída como '11.1'
+      linha 458 EpsilonCygni: [55 | 56 | 11/01/2026 | -5 | 47 | 42.4] -> [55 | 56 | 11.1 | -5 | 47 | 42.4]
+      linha 459 Sadr: Az(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 459 Sadr: [48 | 22 | 26/07/2026 | -3 | 6 | 38.8] -> [48 | 22 | 26.7 | -3 | 6 | 38.8]
+      linha 460 Deneb: Az(sec): célula convertida pelo Excel em data (27/08/2026) -> reconstruída como '27.8'
+      linha 460 Deneb: Alt(sec): célula convertida pelo Excel em data (08/09/2026) -> reconstruída como '8.9'
+      linha 460 Deneb: [44 | 49 | 27/08/2026 | -8 | 28 | 08/09/2026] -> [44 | 49 | 27.8 | -8 | 28 | 8.9]
+      linha 461 DeltaCygni: Alt(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 461 DeltaCygni: [41 | 6 | 00.4 | 1 | 7 | 13/06/2026] -> [41 | 6 | 00.4 | 1 | 7 | 13.6]
+      linha 462 IotaCygni: [34 | 6 | 20.0 | 0 | 14 | 39.7] -> [34 | 6 | 20.0 | 0 | 14 | 39.7]
+      linha 463 EtaCygni: Az(sec): célula convertida pelo Excel em data (22/02/2026) -> reconstruída como '22.2'
+      linha 463 EtaCygni: Alt(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 463 EtaCygni: [51 | 3 | 22/02/2026 | 3 | 31 | 30/07/2026] -> [51 | 3 | 22.2 | 3 | 31 | 30.7]
+      linha 464 Albireo: Az(sec): célula convertida pelo Excel em data (01/04/2026) -> reconstruída como '1.4'
+      linha 464 Albireo: Alt(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 464 Albireo: [54 | 57 | 01/04/2026 | 11 | 29 | 14/01/2026] -> [54 | 57 | 1.4 | 11 | 29 | 14.1]
+      linha 465 KappaCygni: Az(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 465 KappaCygni: Alt(sec): célula convertida pelo Excel em data (09/04/2026) -> reconstruída como '9.4'
+      linha 465 KappaCygni: [31 | 42 | 10/07/2026 | 0 | 54 | 09/04/2026] -> [31 | 42 | 10.7 | 0 | 54 | 9.4]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 346 MuCygni: Alt(sec): célula convertida pelo Excel em data (15/01/2026) -> reconstruída como '15.1'
+      linha 346 MuCygni: [63 | 47 | 47.5 | -13 | 47 | 15/01/2026] -> [63 | 47 | 47.5 | -13 | 47 | 15.1]
+      linha 347 ZetaCygni: Az(sec): célula convertida pelo Excel em data (18/07/2026) -> reconstruída como '18.7'
+      linha 347 ZetaCygni: Alt(sec): célula convertida pelo Excel em data (30/03/2026) -> reconstruída como '30.3'
+      linha 347 ZetaCygni: [60 | 29 | 18/07/2026 | -7 | 38 | 30/03/2026] -> [60 | 29 | 18.7 | -7 | 38 | 30.3]
+      linha 348 EpsilonCygni: Az(sec): célula convertida pelo Excel em data (23/06/2026) -> reconstruída como '23.6'
+      linha 348 EpsilonCygni: [55 | 6 | 23/06/2026 | -3 | 8 | 53.9] -> [55 | 6 | 23.6 | -3 | 8 | 53.9]
+      linha 349 Sadr: [47 | 29 | 32.7 | 0 | 41 | 33.8] -> [47 | 29 | 32.7 | 0 | 41 | 33.8]
+      linha 350 Deneb: [44 | 7 | 53.8 | -6 | 30 | 43.1] -> [44 | 7 | 53.8 | -6 | 30 | 43.1]
+      linha 351 DeltaCygni: Az(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 351 DeltaCygni: [40 | 4 | 26/01/2026 | 2 | 47 | 52.8] -> [40 | 4 | 26.1 | 2 | 47 | 52.8]
+      linha 352 IotaCygni: Az(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 352 IotaCygni: [33 | 7 | 16/05/2026 | 1 | 35 | 54.5] -> [33 | 7 | 16.5 | 1 | 35 | 54.5]
+      linha 353 KappaCygni: Az(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 353 KappaCygni: Alt(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 353 KappaCygni: [30 | 41 | 15/09/2026 | 2 | 12 | 29/09/2026] -> [30 | 41 | 15.9 | 2 | 12 | 29.9]
+      linha 354 EtaCygni: [49 | 57 | 05.0 | 5 | 37 | 31.6] -> [49 | 57 | 05.0 | 5 | 37 | 31.6]
+      linha 355 Albireo: Alt(sec): célula convertida pelo Excel em data (12/09/2026) -> reconstruída como '12.9'
+      linha 355 Albireo: [53 | 36 | 36.5 | 13 | 45 | 12/09/2026] -> [53 | 36 | 36.5 | 13 | 45 | 12.9]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 169 MuCygni: Az(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 169 MuCygni: [63 | 7 | 30/05/2026 | -11 | 17 | 50.0] -> [63 | 7 | 30.5 | -11 | 17 | 50.0]
+      linha 170 ZetaCygni: [59 | 42 | 8.6 | -5 | 13 | 32.9] -> [59 | 42 | 8.6 | -5 | 13 | 32.9]
+      linha 171 EpsilonCygni: [54 | 13 | 59.8 | -1 | 12 | 5.9] -> [54 | 13 | 59.8 | -1 | 12 | 5.9]
+      linha 172 Sadr: [46 | 33 | 59.8 | 0 | 40 | 33.5] -> [46 | 33 | 59.8 | 0 | 40 | 33.5]
+      linha 173 Deneb: Alt(sec): célula convertida pelo Excel em data (11/06/2026) -> reconstruída como '11.6'
+      linha 173 Deneb: [43 | 23 | 6.1 | -4 | 34 | 11/06/2026] -> [43 | 23 | 6.1 | -4 | 34 | 11.6]
+      linha 174 DeltaCygni: [39 | 0 | 36.0 | 4 | 20 | 56.0 ] -> [39 | 0 | 36.0 | 4 | 20 | 56.0]
+      linha 175 IotaCygni: [32 | 6 | 8.3 | 2 | 47 | 51.4] -> [32 | 6 | 8.3 | 2 | 47 | 51.4]
+      linha 176 EtaCygni: Alt(sec): célula convertida pelo Excel em data (17/09/2026) -> reconstruída como '17.9'
+      linha 176 EtaCygni: [48 | 48 | 43.0 | 7 | 36 | 17/09/2026] -> [48 | 48 | 43.0 | 7 | 36 | 17.9]
+      linha 177 Albireo: [52 | 14 | 32.5 | 15 | 55 | 7.8] -> [52 | 14 | 32.5 | 15 | 55 | 7.8]
+      linha 178 KappaCygni: Az(sec): célula convertida pelo Excel em data (28/09/2026) -> reconstruída como '28.9'
+      linha 178 KappaCygni: Alt(sec): célula convertida pelo Excel em data (24/02/2026) -> reconstruída como '24.2'
+      linha 178 KappaCygni: [29 | 38 | 28/09/2026 | 3 | 21 | 24/02/2026] -> [29 | 38 | 28.9 | 3 | 21 | 24.2]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 151 Albireo: [50 | 45 | 34.8 | 18 | 09 | 18.5] -> [50 | 45 | 34.8 | 18 | 09 | 18.5]
+      linha 152 EtaCygni: [47 | 34 | 43.7 | 09 | 46 | 26.5] -> [47 | 34 | 43.7 | 09 | 46 | 26.5]
+      linha 153 Sadr: [45 | 33 | 37.2 | 02 | 54 | 20.0] -> [45 | 33 | 37.2 | 02 | 54 | 20.0]
+      linha 154 Deneb: [42 | 33 | 55.3 | -02 | 06 | 25.3] -> [42 | 33 | 55.3 | -02 | 06 | 25.3]
+      linha 155 EpsilonCygni: [53 | 17 | 10.5 | 01 | 22 | 14.1] -> [53 | 17 | 10.5 | 01 | 22 | 14.1]
+      linha 156 ZetaCygni: [58 | 51 | 14.1 | -02 | 18 | 29.2] -> [58 | 51 | 14.1 | -02 | 18 | 29.2]
+      linha 157 MuCygni: [62 | 24 | 11.8 | -08 | 48 | 26.4] -> [62 | 24 | 11.8 | -08 | 48 | 26.4]
+      linha 158 DeltaCygni: [37 | 51 | 37.5 | 06 | 12 | 40.7] -> [37 | 51 | 37.5 | 06 | 12 | 40.7]
+      linha 159 Iotacygni: [31 | 00 | 21.2 | 04 | 25 | 20.3] -> [31 | 00 | 21.2 | 04 | 25 | 20.3]
+      linha 160 KappaCygni: [28 | 31 | 10.0 | 04 | 51 | 57.0] -> [28 | 31 | 10.0 | 04 | 51 | 57.0]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 339 MuCygni: [63 | 47 | 51.8 | -13 | 48 | 57.9] -> [63 | 47 | 51.8 | -13 | 48 | 57.9]
+      linha 340 ZetaCygni: [60 | 29 | 53.6 | -7 | 39 | 56.8] -> [60 | 29 | 53.6 | -7 | 39 | 56.8]
+      linha 341 EpsilonCygni: [55 | 7 | 19.0 | -3 | 10 | 05.2"] -> [55 | 7 | 19.0 | -3 | 10 | 05.2]
+      linha 342 Sadr: [47 | 30 | 38.8 | 0 | 41 | 34.7] -> [47 | 30 | 38.8 | 0 | 41 | 34.7]
+      linha 343 Deneb: [44 | 8 | 32.9 | -6 | 30 | 45.5] -> [44 | 8 | 32.9 | -6 | 30 | 45.5]
+      linha 344 DeltaCygni: Alt(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 344 DeltaCygni: [40 | 5 | 52.7 | 2 | 48 | 16/03/2026] -> [40 | 5 | 52.7 | 2 | 48 | 16.3]
+      linha 345 IotaCygni: [33 | 8 | 36.3 | 1 | 36 | 52.4] -> [33 | 8 | 36.3 | 1 | 36 | 52.4]
+      linha 346 KappaCygni: [30 | 42 | 39.0 | 2 | 13 | 39.3] -> [30 | 42 | 39.0 | 2 | 13 | 39.3]
+      linha 347 EtaCygni: [49 | 58 | 46.7 | 5 | 37 | 03.0] -> [49 | 58 | 46.7 | 5 | 37 | 03.0]
+      linha 348 Albireo: [53 | 39 | 01.3" | 13 | 44 | 23.0] -> [53 | 39 | 01.3 | 13 | 44 | 23.0]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 435 MuCygni: Az(sec): célula convertida pelo Excel em data (01/06/2026) -> reconstruída como '1.6'
+      linha 435 MuCygni: Alt(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 435 MuCygni: [60 | 48 | 01/06/2026 | -3 | 40 | 12/06/2026] -> [60 | 48 | 1.6 | -3 | 40 | 12.6]
+      linha 436 ZetaCygni: Alt(sec): célula convertida pelo Excel em data (21/05/2026) -> reconstruída como '21.5'
+      linha 436 ZetaCygni: [56 | 58 | 40.2 | 2 | 12 | 21/05/2026] -> [56 | 58 | 40.2 | 2 | 12 | 21.5]
+      linha 437 EpsilonCygni: Az(sec): célula convertida pelo Excel em data (26/09/2026) -> reconstruída como '26.9'
+      linha 437 EpsilonCygni: [51 | 11 | 26/09/2026 | 5 | 37 | 53.7] -> [51 | 11 | 26.9 | 5 | 37 | 53.7]
+      linha 438 Sadr: Alt(sec): célula convertida pelo Excel em data (28/09/2026) -> reconstruída como '28.9'
+      linha 438 Sadr: [43 | 20 | 07.0 | 6 | 44 | 28/09/2026] -> [43 | 20 | 07.0 | 6 | 44 | 28.9]
+      linha 439 Deneb: Az(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 439 Deneb: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 439 Deneb: [40 | 43 | 28/03/2026 | 1 | 24 | 28/07/2026] -> [40 | 43 | 28.3 | 1 | 24 | 28.7]
+      linha 440 DeltaCygni: Alt(sec): célula convertida pelo Excel em data (23/06/2026) -> reconstruída como '23.6'
+      linha 440 DeltaCygni: [35 | 20 | 52.4 | 9 | 31 | 23/06/2026] -> [35 | 20 | 52.4 | 9 | 31 | 23.6]
+      linha 441 IotaCygni: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 441 IotaCygni: Alt(sec): célula convertida pelo Excel em data (05/08/2026) -> reconstruída como '5.8'
+      linha 441 IotaCygni: [28 | 37 | 29/06/2026 | 7 | 10 | 05/08/2026] -> [28 | 37 | 29.6 | 7 | 10 | 5.8]
+      linha 442 EtaCygni: Az(sec): célula convertida pelo Excel em data (31/05/2026) -> reconstruída como '31.5'
+      linha 442 EtaCygni: Alt(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 442 EtaCygni: [44 | 52 | 31/05/2026 | 13 | 48 | 10/09/2026] -> [44 | 52 | 31.5 | 13 | 48 | 10.9]
+      linha 443 Albireo: Alt(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 443 Albireo: [47 | 30 | 32.1 | 22 | 23 | 13/08/2026] -> [47 | 30 | 32.1 | 22 | 23 | 13.8]
+      linha 444 KappaCygni: Alt(sec): célula convertida pelo Excel em data (15/08/2026) -> reconstruída como '15.8'
+      linha 444 KappaCygni: [26 | 5 | 56.8 | 7 | 24 | 15/08/2026] -> [26 | 5 | 56.8 | 7 | 24 | 15.8]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 151 Albireo: [45 | 43 | 43.1 | 24 | 24 | 56.6] -> [45 | 43 | 43.1 | 24 | 24 | 56.6]
+      linha 152 EtaCygni: [43 | 23 | 54.3 | 15 | 44 | 24.0] -> [43 | 23 | 54.3 | 15 | 44 | 24.0]
+      linha 153 Sadr: [42 | 06 | 46.3 | 08 | 36 | 27.4] -> [42 | 06 | 46.3 | 08 | 36 | 27.4]
+      linha 154 Deneb: [39 | 42 | 07.1 | 03 | 04 | 32.8] -> [39 | 42 | 07.1 | 03 | 04 | 32.8]
+      linha 155 EpsilonCygni: [50 | 02 | 13.5 | 07 | 45 | 03.1] -> [50 | 02 | 13.5 | 07 | 45 | 03.1]
+      linha 156 ZetaCygni: [55 | 56 | 42.4 | 04 | 25 | 16.0] -> [55 | 56 | 42.4 | 04 | 25 | 16.0]
+      linha 157 MuCygni: [59 | 54 | 57.0 | -00 | 49 | 09.7] -> [59 | 54 | 57.0 | -00 | 49 | 09.7]
+      linha 158 DeltaCygni: [33 | 58 | 59.2 | 11 | 05 | 46.7] -> [33 | 58 | 59.2 | 11 | 05 | 46.7]
+      linha 159 Iotacygni: [27 | 20 | 27.8 | 08 | 27 | 23.1] -> [27 | 20 | 27.8 | 08 | 27 | 23.1]
+      linha 160 KappaCygni: [24 | 47 | 48.0 | 08 | 35 | 01.8] -> [24 | 47 | 48.0 | 08 | 35 | 01.8]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 339 MuCygni: [58 | 58 | 49.4 | 1 | 18 | 34.9] -> [58 | 58 | 49.4 | 1 | 18 | 34.9]
+      linha 340 ZetaCygni: Az(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 340 ZetaCygni: [54 | 51 | 17/08/2026 | 6 | 40 | 54.5] -> [54 | 51 | 17.8 | 6 | 40 | 54.5]
+      linha 341 EpsilonCygni: Az(sec): célula convertida pelo Excel em data (11/03/2026) -> reconstruída como '11.3'
+      linha 341 EpsilonCygni: Alt(sec): célula convertida pelo Excel em data (26/06/2026) -> reconstruída como '26.6'
+      linha 341 EpsilonCygni: [48 | 49 | 11/03/2026 | 9 | 51 | 26/06/2026] -> [48 | 49 | 11.3 | 9 | 51 | 26.6]
+      linha 342 Sadr: [40 | 49 | 34.1 | 10 | 26 | 55.6] -> [40 | 49 | 34.1 | 10 | 26 | 55.6]
+      linha 343 Deneb: Az(sec): célula convertida pelo Excel em data (10/03/2026) -> reconstruída como '10.3'
+      linha 343 Deneb: [38 | 37 | 10/03/2026 | 4 | 47 | 57.3] -> [38 | 37 | 10.3 | 4 | 47 | 57.3]
+      linha 344 DeltaCygni: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 344 DeltaCygni: [32 | 33 | 27/05/2026 | 12 | 37 | 39.6] -> [32 | 33 | 27.5 | 12 | 37 | 39.6]
+      linha 345 IotaCygni: Az(sec): célula convertida pelo Excel em data (25/09/2026) -> reconstruída como '25.9'
+      linha 345 IotaCygni: [26 | 0 | 25/09/2026 | 9 | 42 | 38.7] -> [26 | 0 | 25.9 | 9 | 42 | 38.7]
+      linha 346 KappaCygni: [23 | 27 | 03.8" | 9 | 43 | 39.8] -> [23 | 27 | 03.8 | 9 | 43 | 39.8]
+      linha 347 EtaCygni: [41 | 50 | 52.5 | 17 | 37 | 42.7] -> [41 | 50 | 52.5 | 17 | 37 | 42.7]
+      linha 348 Albireo: Az(sec): célula convertida pelo Excel em data (18/08/2026) -> reconstruída como '18.8'
+      linha 348 Albireo: [43 | 51 | 18/08/2026 | 26 | 22 | 52.4] -> [43 | 51 | 18.8 | 26 | 22 | 52.4]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 129 MuCygni: [57 | 58 | 06.40 | 3 | 21 | 09.30] -> [57 | 58 | 06.40 | 3 | 21 | 09.30]
+      linha 130 ZetaCygni: Az(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 130 ZetaCygni: Alt(sec): célula convertida pelo Excel em data (24/05/2026) -> reconstruída como '24.5'
+      linha 130 ZetaCygni: [53 | 40 | 29/05/2026 | 8 | 50 | 24/05/2026] -> [53 | 40 | 29.5 | 8 | 50 | 24.5]
+      linha 131 EpsilonCygni: [47 | 30 | 08.90 | 11 | 51 | 49.8] -> [47 | 30 | 08.90 | 11 | 51 | 49.8]
+      linha 132 Sadr: Alt(sec): célula convertida pelo Excel em data (31/07/2026) -> reconstruída como '31.7'
+      linha 132 Sadr: [39 | 26 | 19.0 | 12 | 10 | 31/07/2026] -> [39 | 26 | 19.0 | 12 | 10 | 31.7]
+      linha 133 Deneb: [37 | 26 | 55.3 | 6 | 21 | 51.3] -> [37 | 26 | 55.3 | 6 | 21 | 51.3]
+      linha 134 DeltaCygni: [31 | 1 | 59.5 | 14 | 2 | 07.80] -> [31 | 1 | 59.5 | 14 | 2 | 07.80]
+      linha 135 IotaCygni: Az(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 135 IotaCygni: [24 | 35 | 24/06/2026 | 10 | 49 | 01.30] -> [24 | 35 | 24.6 | 10 | 49 | 01.30]
+      linha 136 EtaCygni: Alt(sec): célula convertida pelo Excel em data (20/06/2026) -> reconstruída como '20.6'
+      linha 136 EtaCygni: [40 | 10 | 36.6 | 19 | 25 | 20/06/2026] -> [40 | 10 | 36.6 | 19 | 25 | 20.6]
+      linha 137 Albireo: [41 | 49 | 37.4 | 28 | 15 | 37.1] -> [41 | 49 | 37.4 | 28 | 15 | 37.1]
+      linha 138 KappaCygni: [22 | 1 | 36.2 | 10 | 43 | 07.70] -> [22 | 1 | 36.2 | 10 | 43 | 07.70]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 151 Albireo: [39 | 41 | 36.3 | 30 | 06 | 52.1] -> [39 | 41 | 36.3 | 30 | 06 | 52.1]
+      linha 152 EtaCygni: [38 | 25 | 32.0 | 21 | 14 | 02.9] -> [38 | 25 | 32.0 | 21 | 14 | 02.9]
+      linha 153 Sadr: [37 | 58 | 58.3 | 13 | 59 | 05.6] -> [37 | 58 | 58.3 | 13 | 59 | 05.6]
+      linha 154 Deneb: [36 | 12 | 58.4 | 08 | 08 | 21.8] -> [36 | 12 | 58.4 | 08 | 08 | 21.8]
+      linha 155 EpsilonCygni: [46 | 06 | 53.5 | 13 | 57 | 49.2] -> [46 | 06 | 53.5 | 13 | 57 | 49.2]
+      linha 156 ZetaCygni: [52 | 25 | 48.6 | 11 | 09 | 01.2] -> [52 | 25 | 48.6 | 11 | 09 | 01.2]
+      linha 157 MuCygni: [56 | 53 | 59.6 | 05 | 50 | 26.1] -> [56 | 53 | 59.6 | 05 | 50 | 26.1]
+      linha 158 DeltaCygni: [29 | 26 | 50.7 | 15 | 29 | 53.9] -> [29 | 26 | 50.7 | 15 | 29 | 53.9]
+      linha 159 Iotacygni: [23 | 07 | 31.1 | 12 | 01 | 00.9] -> [23 | 07 | 31.1 | 12 | 01 | 00.9]
+      linha 160 KappaCygni: [20 | 33 | 34.4 | 11 | 48 | 14.7] -> [20 | 33 | 34.4 | 11 | 48 | 14.7]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 150 Albireo: [37 | 22 | 52.9 | 31 | 50 | 57.4] -> [37 | 22 | 52.9 | 31 | 50 | 57.4]
+      linha 151 EtaCygni: [36 | 32 | 20.7 | 22 | 55 | 37.1] -> [36 | 32 | 20.7 | 22 | 55 | 37.1]
+      linha 152 Sadr: [36 | 24 | 58.8 | 15 | 39 | 54.0] -> [36 | 24 | 58.8 | 15 | 39 | 54.0]
+      linha 153 Deneb: [34 | 53 | 21.4 | 09 | 44 | 52.0] -> [34 | 53 | 21.4 | 09 | 44 | 52.0]
+      linha 154 EpsilonCygni: [44 | 36 | 44.7 | 15 | 57 | 01.9] -> [44 | 36 | 44.7 | 15 | 57 | 01.9]
+      linha 155 ZetaCygni: [51 | 04 | 48.3 | 13 | 20 | 49.6] -> [51 | 04 | 48.3 | 13 | 20 | 49.6]
+      linha 156 MuCygni: [55 | 44 | 31.9 | 08 | 09 | 22.8] -> [55 | 44 | 31.9 | 08 | 09 | 22.8]
+      linha 157 DeltaCygni: [27 | 45 | 29.5 | 16 | 49 | 09.0] -> [27 | 45 | 29.5 | 16 | 49 | 09.0]
+      linha 158 Iotacygni: [21 | 34 | 39.4 | 13 | 03 | 23.6] -> [21 | 34 | 39.4 | 13 | 03 | 23.6]
+      linha 159 KappaCygni: [19 | 00 | 56.3 | 12 | 43 | 30.2] -> [19 | 00 | 56.3 | 12 | 43 | 30.2]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 147 Albireo: [35 | 01 | 57.4 | 33 | 30 | 54.3] -> [35 | 01 | 57.4 | 33 | 30 | 54.3]
+      linha 148 EtaCygni: [34 | 37 | 36.4 | 24 | 34 | 02.7] -> [34 | 37 | 36.4 | 24 | 34 | 02.7]
+      linha 149 Sadr: [34 | 49 | 29.2 | 17 | 18 | 15.1] -> [34 | 49 | 29.2 | 17 | 18 | 15.1]
+      linha 150 Deneb: [33 | 32 | 07.5 | 11 | 19 | 32.2] -> [33 | 32 | 07.5 | 11 | 19 | 32.2]
+      linha 151 EpsilonCygni: [43 | 04 | 50.5 | 17 | 53 | 22.4] -> [43 | 04 | 50.5 | 17 | 53 | 22.4]
+      linha 152 ZetaCygni: [49 | 42 | 03.6 | 15 | 29 | 38.1] -> [49 | 42 | 03.6 | 15 | 29 | 38.1]
+      linha 153 MuCygni: [54 | 33 | 19.9 | 10 | 25 | 36.3] -> [54 | 33 | 19.9 | 10 | 25 | 36.3]
+      linha 154 DeltaCygni: [26 | 03 | 18.0 | 18 | 06 | 17.2] -> [26 | 03 | 18.0 | 18 | 06 | 17.2]
+      linha 155 Iotacygni: [20 | 01 | 27.9 | 14 | 04 | 26.7] -> [20 | 01 | 27.9 | 14 | 04 | 26.7]
+      linha 156 KappaCygni: [17 | 28 | 15.2 | 13 | 37 | 38.5] -> [17 | 28 | 15.2 | 13 | 37 | 38.5]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 148 Albireo: [32 | 29 | 48.5 | 35 | 04 | 05.7] -> [32 | 29 | 48.5 | 35 | 04 | 05.7]
+      linha 149 EtaCygni: [32 | 34 | 27.9 | 26 | 06 | 42.8] -> [32 | 34 | 27.9 | 26 | 06 | 42.8]
+      linha 150 Sadr: [33 | 07 | 09.4 | 18 | 51 | 37.1] -> [33 | 07 | 09.4 | 18 | 51 | 37.1]
+      linha 151 Deneb: [32 | 05 | 08.2 | 12 | 49 | 39.8] -> [32 | 05 | 08.2 | 12 | 49 | 39.8]
+      linha 152 EpsilonCygni: [41 | 25 | 35.4 | 19 | 45 | 48.9] -> [41 | 25 | 35.4 | 19 | 45 | 48.9]
+      linha 153 ZetaCygni: [48 | 12 | 26.4 | 17 | 35 | 39.4] -> [48 | 12 | 26.4 | 17 | 35 | 39.4]
+      linha 154 MuCygni: [53 | 16 | 17.6 | 12 | 40 | 08.0] -> [53 | 16 | 17.6 | 12 | 40 | 08.0]
+      linha 155 DeltaCygni: [24 | 15 | 00.2 | 19 | 17 | 15.6] -> [24 | 15 | 00.2 | 19 | 17 | 15.6]
+      linha 156 Iotacygni: [18 | 23 | 33.3 | 14 | 59 | 09.6] -> [18 | 23 | 33.3 | 14 | 59 | 09.6]
+      linha 157 KappaCygni: [15 | 51 | 16.2 | 14 | 25 | 15.4] -> [15 | 51 | 16.2 | 14 | 25 | 15.4]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 148 Albireo: [29 | 49 | 13.5 | 36 | 31 | 09.2] -> [29 | 49 | 13.5 | 36 | 31 | 09.2]
+      linha 149 EtaCygni: [38 | 25 | 04.5 | 27 | 34 | 37.4] -> [38 | 25 | 04.5 | 27 | 34 | 37.4]
+      linha 150 Sadr: [31 | 19 | 40.3 | 20 | 21 | 19.6] -> [31 | 19 | 40.3 | 20 | 21 | 19.6]
+      linha 151 Deneb: [30 | 33 | 43.9 | 14 | 17 | 03.9] -> [30 | 33 | 43.9 | 14 | 17 | 03.9]
+      linha 152 EpsilonCygni: [39 | 40 | 33.1 | 21 | 35 | 07.8] -> [39 | 40 | 33.1 | 21 | 35 | 07.8]
+      linha 153 ZetaCygni: [46 | 37 | 15.6 | 19 | 39 | 23.3] -> [46 | 37 | 15.6 | 19 | 39 | 23.3]
+      linha 154 MuCygni: [51 | 54 | 25.2 | 14 | 53 | 26.7] -> [51 | 54 | 25.2 | 14 | 53 | 26.7]
+      linha 155 DeltaCygni: [22 | 22 | 28.6 | 20 | 23 | 55.0] -> [22 | 22 | 28.6 | 20 | 23 | 55.0]
+      linha 156 Iotacygni: [16 | 42 | 35.7 | 15 | 50 | 02.2] -> [16 | 42 | 35.7 | 15 | 50 | 02.2]
+      linha 157 KappaCygni: [14 | 11 | 38.5 | 15 | 09 | 02.8] -> [14 | 11 | 38.5 | 15 | 09 | 02.8]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 102 Albireo: Az(sec): célula convertida pelo Excel em data (14/02/2026) -> reconstruída como '14.2'
+      linha 102 Albireo: [27 | 0 | 14/02/2026 | 37 | 49 | 45.6] -> [27 | 0 | 14.2 | 37 | 49 | 45.6]
+      linha 103 EtaCygni: Az(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 103 EtaCygni: [28 | 9 | 26/07/2026 | 28 | 54 | 55.3] -> [28 | 9 | 26.7 | 28 | 54 | 55.3]
+      linha 104 Sadr: [29 | 27 | 01.80 | 21 | 43 | 40.3] -> [29 | 27 | 01.80 | 21 | 43 | 40.3]
+      linha 105 Deneb: [28 | 57 | 56.0 | 15 | 36 | 40.2] -> [28 | 57 | 56.0 | 15 | 36 | 40.2]
+      linha 106 EpsilonCygni: [37 | 49 | 32.4 | 23 | 17 | 48.5] -> [37 | 49 | 32.4 | 23 | 17 | 48.5]
+      linha 107 ZetaCygni: Az(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 107 ZetaCygni: [44 | 56 | 14/01/2026 | 21 | 37 | 03.0] -> [44 | 56 | 14.1 | 21 | 37 | 03.0]
+      linha 108 MuCygni: Az(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 108 MuCygni: [50 | 27 | 26/01/2026 | 17 | 0 | 42.3] -> [50 | 27 | 26.1 | 17 | 0 | 42.3]
+      linha 109 DeltaCygni: [20 | 25 | 53.9 | 21 | 22 | 35.0] -> [20 | 25 | 53.9 | 21 | 22 | 35.0]
+      linha 110 Iotacygni: Alt(sec): célula convertida pelo Excel em data (28/04/2026) -> reconstruída como '28.4'
+      linha 110 Iotacygni: [14 | 58 | 48.9 | 16 | 32 | 28/04/2026] -> [14 | 58 | 48.9 | 16 | 32 | 28.4]
+      linha 111 KappaCygni: Alt(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 111 KappaCygni: [12 | 29 | 37.3 | 15 | 44 | 13/08/2026] -> [12 | 29 | 37.3 | 15 | 44 | 13.8]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 136 Deneb: Az(sec): célula convertida pelo Excel em data (28/06/2026) -> reconstruída como '28.6'
+      linha 136 Deneb: Alt(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 136 Deneb: [27 | 18 | 28/06/2026 | 16 | 55 | 30/08/2026] -> [27 | 18 | 28.6 | 16 | 55 | 30.8]
+      linha 137 Sadr: Az(sec): célula convertida pelo Excel em data (05/04/2026) -> reconstruída como '5.4'
+      linha 137 Sadr: Alt(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 137 Sadr: [27 | 30 | 05/04/2026 | 23 | 3 | 23/02/2026] -> [27 | 30 | 5.4 | 23 | 3 | 23.2]
+      linha 138 DeltaCygni: Az(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 138 DeltaCygni: Alt(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 138 DeltaCygni: [18 | 26 | 18/06/2026 | 22 | 18 | 16/03/2026] -> [18 | 26 | 18.6 | 22 | 18 | 16.3]
+      linha 139 IotaCygni: Az(sec): célula convertida pelo Excel em data (10/03/2026) -> reconstruída como '10.3'
+      linha 139 IotaCygni: Alt(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 139 IotaCygni: [13 | 13 | 10/03/2026 | 17 | 13 | 17/06/2026] -> [13 | 13 | 10.3 | 17 | 13 | 17.6]
+      linha 140 KappaCygni: Az(sec): célula convertida pelo Excel em data (09/09/2026) -> reconstruída como '9.9'
+      linha 140 KappaCygni: Alt(sec): célula convertida pelo Excel em data (02/06/2026) -> reconstruída como '2.6'
+      linha 140 KappaCygni: [10 | 46 | 09/09/2026 | 16 | 18 | 02/06/2026] -> [10 | 46 | 9.9 | 16 | 18 | 2.6]
+      linha 141 EpsilonCygni: Az(sec): célula convertida pelo Excel em data (13/09/2026) -> reconstruída como '13.9'
+      linha 141 EpsilonCygni: Alt(sec): célula convertida pelo Excel em data (02/03/2026) -> reconstruída como '2.3'
+      linha 141 EpsilonCygni: [35 | 53 | 13/09/2026 | 24 | 58 | 02/03/2026] -> [35 | 53 | 13.9 | 24 | 58 | 2.3]
+      linha 142 ZetaCygni: Alt(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 142 ZetaCygni: [43 | 9 | 51.6 | 23 | 33 | 11/07/2026] -> [43 | 9 | 51.6 | 23 | 33 | 11.7]
+      linha 143 MuCygni: Alt(sec): célula convertida pelo Excel em data (03/05/2026) -> reconstruída como '3.5'
+      linha 143 MuCygni: [48 | 55 | 43.0 | 19 | 8 | 03/05/2026] -> [48 | 55 | 43.0 | 19 | 8 | 3.5]
+      linha 144 EtaCygni: [25 | 48 | 39.0 | 30 | 10 | 47.9] -> [25 | 48 | 39.0 | 30 | 10 | 47.9]
+      linha 145 Albireo: Az(sec): célula convertida pelo Excel em data (16/07/2026) -> reconstruída como '16.7'
+      linha 145 Albireo: [24 | 4 | 16/07/2026 | 39 | 1 | 52.0] -> [24 | 4 | 16.7 | 39 | 1 | 52.0]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 138 Albireo: [20 | 58 | 43.5 | 40 | 07 | 22.8] -> [20 | 58 | 43.5 | 40 | 07 | 22.8]
+      linha 139 EtaCygni: [23 | 20 | 28.4 | 31 | 22 | 16.4] -> [23 | 20 | 28.4 | 31 | 22 | 16.4]
+      linha 140 Sadr: [25 | 26 | 57.4 | 24 | 20 | 26.9] -> [25 | 26 | 57.4 | 24 | 20 | 26.9]
+      linha 141 Deneb: [25 | 33 | 46.1 | 18 | 13 | 15.3] -> [25 | 33 | 46.1 | 18 | 13 | 15.3]
+      linha 142 EpsilonCygni: [33 | 49 | 29.4 | 26 | 36 | 03.6] -> [33 | 49 | 29.4 | 26 | 36 | 03.6]
+      linha 143 ZetaCygni: [41 | 15 | 59.5 | 25 | 28 | 13.4] -> [41 | 15 | 59.5 | 25 | 28 | 13.4]
+      linha 144 MuCygni: [47 | 17 | 21.1 | 21 | 15 | 44.8] -> [47 | 17 | 21.1 | 21 | 15 | 44.8]
+      linha 145 DeltaCygni: [16 | 22 | 00.2 | 23 | 10 | 44.9] -> [16 | 22 | 00.2 | 23 | 10 | 44.9]
+      linha 146 Iotacygni: [11 | 24 | 13.5 | 17 | 52 | 02.5] -> [11 | 24 | 13.5 | 17 | 52 | 02.5]
+      linha 147 KappaCygni: [08 | 59 | 53.2 | 16 | 49 | 58.9] -> [08 | 59 | 53.2 | 16 | 49 | 58.9]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 135 Albireo: [17 | 40 | 55.3 | 41 | 03 | 21.0] -> [17 | 40 | 55.3 | 41 | 03 | 21.0]
+      linha 136 EtaCygni: [20 | 45 | 47.9 | 32 | 25 | 37.4] -> [20 | 45 | 47.9 | 32 | 25 | 37.4]
+      linha 137 Sadr: [23 | 18 | 16.5 | 25 | 30 | 02.8] -> [23 | 18 | 16.5 | 25 | 30 | 02.8]
+      linha 138 Deneb: [23 | 44 | 19.8 | 19 | 23 | 30.0] -> [23 | 44 | 19.8 | 19 | 23 | 30.0]
+      linha 139 EpsilonCygni: [31 | 38 | 44.8 | 28 | 07 | 17.2] -> [31 | 38 | 44.8 | 28 | 07 | 17.2]
+      linha 140 ZetaCygni: [39 | 14 | 50.7 | 27 | 17 | 14.2] -> [39 | 14 | 50.7 | 27 | 17 | 14.2]
+      linha 141 MuCygni: [45 | 32 | 26.0 | 23 | 17 | 52.6] -> [45 | 32 | 26.0 | 23 | 17 | 52.6]
+      linha 142 DeltaCygni: [14 | 13 | 48.5 | 23 | 55 | 12.8] -> [14 | 13 | 48.5 | 23 | 55 | 12.8]
+      linha 143 IotaCygni: [09 | 32 | 43.4 | 18 | 22 | 37.4] -> [09 | 32 | 43.4 | 18 | 22 | 37.4]
+      linha 144 KappaCygni: [07 | 11 | 32.0 | 17 | 13 | 38.8] -> [07 | 11 | 32.0 | 17 | 13 | 38.8]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 158 Albireo: [14 | 25 | 28.1 | 41 | 49 | 47.5] -> [14 | 25 | 28.1 | 41 | 49 | 47.5]
+      linha 159 EtaCygni: [18 | 06 | 26.7 | 33 | 21 | 21.2] -> [18 | 06 | 26.7 | 33 | 21 | 21.2]
+      linha 160 Sadr: [21 | 05 | 26.7 | 26 | 33 | 15.8] -> [21 | 05 | 26.7 | 26 | 33 | 15.8]
+      linha 161 Deneb: [21 | 51 | 20.0 | 20 | 28 | 13.2] -> [21 | 51 | 20.0 | 20 | 28 | 13.2]
+      linha 162 EpsilonCygni: [29 | 22 | 11.4 | 29 | 32 | 20.2] -> [29 | 22 | 11.4 | 29 | 32 | 20.2]
+      linha 163 ZetaCygni: [37 | 07 | 18.0 | 29 | 00 | 49.8] -> [37 | 07 | 18.0 | 29 | 00 | 49.8]
+      linha 164 MuCygni: [43 | 41 | 37.0 | 25 | 15 | 31.1] -> [43 | 41 | 37.0 | 25 | 15 | 31.1]
+      linha 165 DeltaCygni: [12 | 03 | 18.0 | 24 | 33 | 09.5] -> [12 | 03 | 18.0 | 24 | 33 | 09.5]
+      linha 166 Iotacygni: [07 | 40 | 03.1 | 18 | 47 | 26.0] -> [07 | 40 | 03.1 | 18 | 47 | 26.0]
+      linha 167 KappaCygni: [05 | 22 | 27.7 | 17 | 31 | 41.4] -> [05 | 22 | 27.7 | 17 | 31 | 41.4]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 157 Albireo: [11 | 00 | 14.5 | 42 | 26 | 53.3] -> [11 | 00 | 14.5 | 42 | 26 | 53.3]
+      linha 158 EtaCygni: [15 | 21 | 59.5 | 34 | 09 | 52.7] -> [15 | 21 | 59.5 | 34 | 09 | 52.7]
+      linha 159 Sadr: [18 | 47 | 58.7 | 27 | 30 | 43.8] -> [18 | 47 | 58.7 | 27 | 30 | 43.8]
+      linha 160 Deneb: [19 | 54 | 19.1 | 21 | 28 | 16.3] -> [19 | 54 | 19.1 | 21 | 28 | 16.3]
+      linha 161 EpsilonCygni: [26 | 59 | 05.7 | 30 | 51 | 48.2] -> [26 | 59 | 05.7 | 30 | 51 | 48.2]
+      linha 162 ZetaCygni: [34 | 52 | 26.4 | 30 | 39 | 41.7] -> [34 | 52 | 26.4 | 30 | 39 | 41.7]
+      linha 163 MuCygni: [41 | 43 | 57.7 | 27 | 09 | 34.8] -> [41 | 43 | 57.7 | 27 | 09 | 34.8]
+      linha 164 DeltaCygni: [09 | 50 | 08.5 | 25 | 05 | 14.9] -> [09 | 50 | 08.5 | 25 | 05 | 14.9]
+      linha 165 Iotacygni: [05 | 45 | 54.6 | 19 | 07 | 20.2] -> [05 | 45 | 54.6 | 19 | 07 | 20.2]
+      linha 166 KappaCygni: [3 | 32 | 22.8 | 17 | 45 | 01.9] -> [3 | 32 | 22.8 | 17 | 45 | 01.9]
