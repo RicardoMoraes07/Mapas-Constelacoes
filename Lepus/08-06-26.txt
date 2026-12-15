@@ -1,0 +1,14 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+ThetaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+EtaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+ZetaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+Arneb	06/08/2026	-90	-90	-90	-90	-90	-90
+DeltaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+GammaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+Nibal	06/08/2026	-90	-90	-90	-90	-90	-90
+EpsilonLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+MuLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+LambdaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+KappaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+IotaLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
+NuLeporis	06/08/2026	-90	-90	-90	-90	-90	-90
