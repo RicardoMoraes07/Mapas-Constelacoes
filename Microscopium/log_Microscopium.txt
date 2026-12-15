@@ -1,0 +1,169 @@
+LOG DA CONSTELAÇÃO: Microscopium
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Microscopium   |   Arquivos gerados: 31  (23 com dados da planilha, 8 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Microscopium' (15 linhas), 'Microscopium ' (54 linhas)  -> padronizado como 'Microscopium' / pasta 'Microscopium'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Microscopium. Lista de estrelas copiada do dia 22/06/2026: AlphaMicoscopii, GammaMicroscopii, EpsilonMicroscopii
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Microscopium. Lista de estrelas copiada do dia 15/08/2026: AlphaMicroscopii, GammaMicroscopii, EpsilonMicroscopii
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'AlphaMicoscopii' (1 dia(s)) e 'AlphaMicroscopii' (22 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'AlphaMicoscopii': 22/06/2026
+        'AlphaMicroscopii': 25/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'AlphaMicoscopii' aparece só em 1 de 23 dias: 22/06/2026
+   'AlphaMicroscopii' ausente em 1 de 23 dias: 22/06/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   Nada encontrado.
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 378 AlphaMicoscopii: Az(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 378 AlphaMicoscopii: [124 | 4 | 20/09/2026 | 4 | 34 | 38.7] -> [124 | 4 | 20.9 | 4 | 34 | 38.7]
+      linha 379 GammaMicroscopii: Alt(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 379 GammaMicroscopii: [123 | 27 | 34.9 | 1 | 49 | 30/07/2026] -> [123 | 27 | 34.9 | 1 | 49 | 30.7]
+      linha 380 EpsilonMicroscopii: Alt(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 380 EpsilonMicroscopii: [124 | 42 | 4.3 | -1 | 28 | 14/03/2026] -> [124 | 42 | 4.3 | -1 | 28 | 14.3]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 275 AlphaMicroscopii: [123 | 16 | 47.4 | 07 | 01 | 02.8] -> [123 | 16 | 47.4 | 07 | 01 | 02.8]
+      linha 276 GammaMicroscopii: [122 | 35 | 27.0 | 04 | 20 | 04.8] -> [122 | 35 | 27.0 | 04 | 20 | 04.8]
+      linha 277 EpsilonMicroscopii: [123 | 44 | 37.5 | 01 | 10 | 37.3] -> [123 | 44 | 37.5 | 01 | 10 | 37.3]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 266 AlphaMicroscopii: Alt(sec): célula convertida pelo Excel em data (11/04/2026) -> reconstruída como '11.4'
+      linha 266 AlphaMicroscopii: [122 | 32 | 49.3 | 9 | 21 | 11/04/2026] -> [122 | 32 | 49.3 | 9 | 21 | 11.4]
+      linha 267 GammaMicroscopii: Alt(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 267 GammaMicroscopii: [121 | 46 | 54.9 | 6 | 40 | 13/06/2026] -> [121 | 46 | 54.9 | 6 | 40 | 13.6]
+      linha 268 EpsilonMicroscopii: [122 | 50 | 56.5 | 3 | 23 | 59.3] -> [122 | 50 | 56.5 | 3 | 23 | 59.3]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 173 EpsilonMicroscopii: [122 | 0 | 53.7 | 5 | 32 | 57.2] -> [122 | 0 | 53.7 | 5 | 32 | 57.2]
+      linha 174 GammaMicroscopii: [121 | 1 | 53.2 | 8 | 55 | 59.9] -> [121 | 1 | 53.2 | 8 | 55 | 59.9]
+      linha 175 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (24/07/2026) -> reconstruída como '24.7'
+      linha 175 AlphaMicroscopii: [121 | 52 | 24/07/2026 | 11 | 37 | 41.9] -> [121 | 52 | 24.7 | 11 | 37 | 41.9]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 264 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 264 AlphaMicroscopii: [121 | 15 | 30/05/2026 | 14 | 4 | 40.5] -> [121 | 15 | 30.5 | 14 | 4 | 40.5]
+      linha 265 GammaMicroscopii: Az(sec): célula convertida pelo Excel em data (17/07/2026) -> reconstruída como '17.7'
+      linha 265 GammaMicroscopii: Alt(sec): célula convertida pelo Excel em data (10/01/2026) -> reconstruída como '10.1'
+      linha 265 GammaMicroscopii: [120 | 20 | 17/07/2026 | 11 | 25 | 10/01/2026] -> [120 | 20 | 17.7 | 11 | 25 | 10.1]
+      linha 266 EpsilonMicroscopii: Az(sec): célula convertida pelo Excel em data (23/01/2026) -> reconstruída como '23.1'
+      linha 266 EpsilonMicroscopii: Alt(sec): célula convertida pelo Excel em data (23/08/2026) -> reconstruída como '23.8'
+      linha 266 EpsilonMicroscopii: [121 | 14 | 23/01/2026 | 8 | 2 | 23/08/2026] -> [121 | 14 | 23.1 | 8 | 2 | 23.8]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 251 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (06/05/2026) -> reconstruída como '6.5'
+      linha 251 AlphaMicroscopii: Alt(sec): célula convertida pelo Excel em data (12/01/2026) -> reconstruída como '12.1'
+      linha 251 AlphaMicroscopii: [120 | 42 | 06/05/2026 | 16 | 28 | 12/01/2026] -> [120 | 42 | 6.5 | 16 | 28 | 12.1]
+      linha 252 GammaMicroscopii: Az(sec): célula convertida pelo Excel em data (05/09/2026) -> reconstruída como '5.9'
+      linha 252 GammaMicroscopii: [119 | 42 | 05/09/2026 | 13 | 49 | 53.9] -> [119 | 42 | 5.9 | 13 | 49 | 53.9]
+      linha 253 EpsilonMicroscopii: Az(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 253 EpsilonMicroscopii: Alt(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 253 EpsilonMicroscopii: [120 | 31 | 19/07/2026 | 10 | 25 | 20/09/2026] -> [120 | 31 | 19.7 | 10 | 25 | 20.9]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 73 AlphaMicroscopii: [120 | 12 | 14.0 | 18 | 49 | 46.9] -> [120 | 12 | 14.0 | 18 | 49 | 46.9]
+      linha 74 GammaMicroscopii: Az(sec): célula convertida pelo Excel em data (15/01/2026) -> reconstruída como '15.1'
+      linha 74 GammaMicroscopii: Alt(sec): célula convertida pelo Excel em data (21/06/2026) -> reconstruída como '21.6'
+      linha 74 GammaMicroscopii: [119 | 7 | 15/01/2026 | 16 | 12 | 21/06/2026] -> [119 | 7 | 15.1 | 16 | 12 | 21.6]
+      linha 75 EpsilonMicroscopii: Alt(sec): célula convertida pelo Excel em data (27/09/2026) -> reconstruída como '27.9'
+      linha 75 EpsilonMicroscopii: [119 | 51 | 39.9 | 12 | 45 | 27/09/2026] -> [119 | 51 | 39.9 | 12 | 45 | 27.9]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 293 AlphaMicroscopii: [119 | 45 | 56.6 | 21 | 17 | 34.4] -> [119 | 45 | 56.6 | 21 | 17 | 34.4]
+      linha 294 GammaMicroscopii: [118 | 35 | 47.4 | 18 | 42 | 06.7] -> [118 | 35 | 47.4 | 18 | 42 | 06.7]
+      linha 295 EpsilonMicroscopii: [119 | 15 | 22.0 | 15 | 14 | 48.7] -> [119 | 15 | 22.0 | 15 | 14 | 48.7]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 247 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (19/09/2026) -> reconstruída como '19.9'
+      linha 247 AlphaMicroscopii: [119 | 23 | 19/09/2026 | 23 | 43 | 40.8] -> [119 | 23 | 19.9 | 23 | 43 | 40.8]
+      linha 248 GammaMicroscopii: [118 | 7 | 44.9 | 21 | 9 | 59.3] -> [118 | 7 | 44.9 | 21 | 9 | 59.3]
+      linha 249 EpsilonMicroscopii: Az(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 249 EpsilonMicroscopii: [118 | 42 | 26/01/2026 | 17 | 41 | 39.4] -> [118 | 42 | 26.1 | 17 | 41 | 39.4]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 248 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (31/05/2026) -> reconstruída como '31.5'
+      linha 248 AlphaMicroscopii: Alt(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 248 AlphaMicroscopii: [119 | 4 | 31/05/2026 | 26 | 10 | 04/04/2026] -> [119 | 4 | 31.5 | 26 | 10 | 4.4]
+      linha 249 GammaMicroscopii: Az(sec): célula convertida pelo Excel em data (11/09/2026) -> reconstruída como '11.9'
+      linha 249 GammaMicroscopii: Alt(sec): célula convertida pelo Excel em data (04/05/2026) -> reconstruída como '4.5'
+      linha 249 GammaMicroscopii: [117 | 43 | 11/09/2026 | 23 | 38 | 04/05/2026] -> [117 | 43 | 11.9 | 23 | 38 | 4.5]
+      linha 250 EpsilonMicroscopii: [118 | 12 | 53.4 | 20 | 8 | 58.7] -> [118 | 12 | 53.4 | 20 | 8 | 58.7]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 290 AlphaMicroscopii: [118 | 49 | 41.6 | 28 | 36 | 44.7] -> [118 | 49 | 41.6 | 28 | 36 | 44.7]
+      linha 291 GammaMicroscopii: [117 | 22 | 14.6 | 26 | 06 | 38.4] -> [117 | 22 | 14.6 | 26 | 06 | 38.4]
+      linha 292 EpsilonMicroscopii: [117 | 46 | 47.1 | 22 | 36 | 49.1] -> [117 | 46 | 47.1 | 22 | 36 | 49.1]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 247 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 247 AlphaMicroscopii: Alt(sec): célula convertida pelo Excel em data (04/06/2026) -> reconstruída como '4.6'
+      linha 247 AlphaMicroscopii: [118 | 39 | 04/01/2026 | 31 | 4 | 04/06/2026] -> [118 | 39 | 4.1 | 31 | 4 | 4.6]
+      linha 248 GammaMicroscopii: Az(sec): célula convertida pelo Excel em data (02/07/2026) -> reconstruída como '2.7'
+      linha 248 GammaMicroscopii: Alt(sec): célula convertida pelo Excel em data (02/02/2026) -> reconstruída como '2.2'
+      linha 248 GammaMicroscopii: [117 | 5 | 02/07/2026 | 28 | 36 | 02/02/2026] -> [117 | 5 | 2.7 | 28 | 36 | 2.2]
+      linha 249 EpsilonMicroscopii: Az(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 249 EpsilonMicroscopii: [117 | 24 | 13/01/2026 | 25 | 5 | 41.8] -> [117 | 24 | 13.1 | 25 | 5 | 41.8]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 280 AlphaMicroscopii: [118 | 32 | 56.5 | 33 | 29 | 59.4] -> [118 | 32 | 56.5 | 33 | 29 | 59.4]
+      linha 281 GammaMicroscopii: [116 | 51 | 48.4 | 31 | 4 | 00.2] -> [116 | 51 | 48.4 | 31 | 4 | 00.2]
+      linha 282 EpsilonMicroscopii: Az(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 282 EpsilonMicroscopii: [117 | 5 | 19/05/2026 | 27 | 33 | 00.6] -> [117 | 5 | 19.5 | 27 | 33 | 00.6]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 288 AlphaMicroscopii: [118 | 31 | 40.5 | 35 | 58 | 50.2] -> [118 | 31 | 40.5 | 35 | 58 | 50.2]
+      linha 289 GammaMicroscopii: [116 | 42 | 47.7 | 33 | 35 | 20.7] -> [116 | 42 | 47.7 | 33 | 35 | 20.7]
+      linha 290 EpsilonMicroscopii: [116 | 50 | 17.3 | 30 | 04 | 18.7] -> [116 | 50 | 17.3 | 30 | 04 | 18.7]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 289 AlphaMicroscopii: [118 | 35 | 43.1 | 38 | 26 | 26.2] -> [118 | 35 | 43.1 | 38 | 26 | 26.2]
+      linha 290 GammaMicroscopii: [116 | 38 | 20.7 | 36 | 05 | 30.0] -> [116 | 38 | 20.7 | 36 | 05 | 30.0]
+      linha 291 EpsilonMicroscopii: [116 | 39 | 20.7 | 32 | 34 | 21.9] -> [116 | 39 | 20.7 | 32 | 34 | 21.9]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 283 AlphaMicroscopii: [118 | 45 | 37.6 | 40 | 53 | 46.3] -> [118 | 45 | 37.6 | 40 | 53 | 46.3]
+      linha 284 GammaMicroscopii: [116 | 38 | 52.4 | 38 | 35 | 35.3] -> [116 | 38 | 52.4 | 38 | 35 | 35.3]
+      linha 285 EpsilonMicroscopii: [116 | 32 | 47.6 | 35 | 04 | 29.2] -> [116 | 32 | 47.6 | 35 | 04 | 29.2]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 282 AlphaMicroscopii: [119 | 02 | 05.5 | 43 | 20 | 42.1] -> [119 | 02 | 05.5 | 43 | 20 | 42.1]
+      linha 283 GammaMicroscopii: [116 | 44 | 54.5 | 41 | 05 | 30.3] -> [116 | 44 | 54.5 | 41 | 05 | 30.3]
+      linha 284 EpsilonMicroscopii: [116 | 31 | 01.1 | 37 | 34 | 35.2] -> [116 | 31 | 01.1 | 37 | 34 | 35.2]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 287 AlphaMicroscopii: [119 | 25 | 58.2 | 45 | 47 | 21.3] -> [119 | 25 | 58.2 | 45 | 47 | 21.3]
+      linha 288 GammaMicroscopii: [116 | 57 | 06.8 | 43 | 35 | 26.3] -> [116 | 57 | 06.8 | 43 | 35 | 26.3]
+      linha 289 EpsilonMicroscopii: [116 | 34 | 30.2 | 40 | 04 | 55.0] -> [116 | 34 | 30.2 | 40 | 04 | 55.0]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 244 AlphaMicroscopii: Az(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 244 AlphaMicroscopii: Alt(sec): célula convertida pelo Excel em data (22/04/2026) -> reconstruída como '22.4'
+      linha 244 AlphaMicroscopii: [119 | 58 | 19/03/2026 | 48 | 12 | 22/04/2026] -> [119 | 58 | 19.3 | 48 | 12 | 22.4]
+      linha 245 GammaMicroscopii: Az(sec): célula convertida pelo Excel em data (18/03/2026) -> reconstruída como '18.3'
+      linha 245 GammaMicroscopii: [117 | 16 | 18/03/2026 | 46 | 3 | 59.4] -> [117 | 16 | 18.3 | 46 | 3 | 59.4]
+      linha 246 EpsilonMicroscopii: [116 | 43 | 50.9 | 42 | 33 | 56.5] -> [116 | 43 | 50.9 | 42 | 33 | 56.5]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 272 AlphaMicroscopii: [121 | 34 | 00.1 | 53 | 02 | 03.3] -> [121 | 34 | 00.1 | 53 | 02 | 03.3]
+      linha 273 GammaMicroscopii: [118 | 19 | 59.2 | 51 | 02 | 11.7] -> [118 | 19 | 59.2 | 51 | 02 | 11.7]
+      linha 274 EpsilonMicroscopii: [117 | 23 | 15.3 | 47 | 34 | 13.7] -> [117 | 23 | 15.3 | 47 | 34 | 13.7]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 268 AlphaMicroscopii: [122 | 41 | 02.4 | 55 | 24 | 20.0] -> [122 | 41 | 02.4 | 55 | 24 | 20.0]
+      linha 269 GammaMicroscopii: [119 | 07 | 24.1 | 53 | 29 | 30.2] -> [119 | 07 | 24.1 | 53 | 29 | 30.2]
+      linha 270 EpsilonMicroscopii: [117 | 55 | 25.6 | 50 | 03 | 00.6] -> [117 | 55 | 25.6 | 50 | 03 | 00.6]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 321 AlphaMicroscopii: [124 | 04 | 09.6 | 57 | 44 | 34.4] -> [124 | 04 | 09.6 | 57 | 44 | 34.4]
+      linha 322 GammaMicroscopii: [120 | 07 | 49.0 | 55 | 55 | 28.3] -> [120 | 07 | 49.0 | 55 | 55 | 28.3]
+      linha 323 EpsilonMicroscopii: [118 | 37 | 46.8 | 52 | 30 | 52.2] -> [118 | 37 | 46.8 | 52 | 30 | 52.2]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 325 AlphaMicroscopii: [125 | 46 | 38.4 | 60 | 02 | 23.7] -> [125 | 46 | 38.4 | 60 | 02 | 23.7]
+      linha 326 GammaMicroscopii: [121 | 23 | 52.9 | 58 | 19 | 53.7] -> [121 | 23 | 52.9 | 58 | 19 | 53.7]
+      linha 327 EpsilonMicroscopii: [119 | 32 | 11.2 | 54 | 57 | 44.8] -> [119 | 32 | 11.2 | 54 | 57 | 44.8]

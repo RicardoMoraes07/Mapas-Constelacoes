@@ -1,0 +1,17 @@
+CORREÇÕES DE COORDENADAS — Microscopium
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+Nenhum arquivo modificado: todas as coordenadas conferem com o Stellarium (diferenças menores que 0,3°, ou até 0,8° perto do horizonte).
+
+Total: 0 linha(s) corrigida(s) em 0 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+08-18-26.txt | AlphaMicroscopii | -90 -90 -90 / -90 -90 -90 -> 120 40 27.1 / 50 38 15.7 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | GammaMicroscopii | -90 -90 -90 / -90 -90 -90 -> 117 43 30.0 / 48 33 56.5 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EpsilonMicroscopii | -90 -90 -90 / -90 -90 -90 -> 116 59 47.0 / 45 04 51.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+
+Total: 3 linha(s) preenchida(s) em 1 arquivo(s).

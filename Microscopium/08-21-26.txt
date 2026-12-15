@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaMicroscopii	21/08/2026	121	34	00.1	53	02	03.3
+GammaMicroscopii	21/08/2026	118	19	59.2	51	02	11.7
+EpsilonMicroscopii	21/08/2026	117	23	15.3	47	34	13.7

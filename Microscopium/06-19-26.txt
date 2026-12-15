@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaMicoscopii	19/06/2026	-90	-90	-90	-90	-90	-90
+GammaMicroscopii	19/06/2026	-90	-90	-90	-90	-90	-90
+EpsilonMicroscopii	19/06/2026	-90	-90	-90	-90	-90	-90
