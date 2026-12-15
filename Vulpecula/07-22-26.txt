@@ -1,0 +1,3 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaVulpeculae	22/07/2026	48	14	31.4	26	50	50.9
+15Vulpeculae	22/07/2026	50	15	29.9	19	11	12.4

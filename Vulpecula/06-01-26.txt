@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaVulpeculae	01/06/2026	-90	-90	-90	-90	-90	-90
+8Vulpeculae	01/06/2026	-90	-90	-90	-90	-90	-90
+15Vulpeculae	01/06/2026	-90	-90	-90	-90	-90	-90
