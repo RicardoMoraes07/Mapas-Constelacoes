@@ -1,0 +1,5 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+10LeonisMinoris	25/06/2026	308	56	50.0	00	37	16.6
+21LeonisMinoris	25/06/2026	310	53	54.0	07	09	49.2
+BetaLeonisMinoris	25/06/2026	314	17	56.2	09	58	53.9
+46LeonisMinoris	25/06/2026	315	10	54.1	15	39	51.4

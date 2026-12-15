@@ -1,0 +1,161 @@
+LOG DA CONSTELAÇÃO: Leo Minor
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Leo-Minor   |   Arquivos gerados: 31  (17 com dados da planilha, 14 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Leo Minor ' (44 linhas), 'Leo minor ' (4 linhas), 'Leo Minor' (20 linhas)  -> padronizado como 'Leo Minor' / pasta 'Leo-Minor'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 16/07/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 16/07/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 16/07/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Leo Minor. Lista de estrelas copiada do dia 16/07/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 16/07/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   12/08/2026  (08-12-26.txt) — aba '12082026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   21/08/2026  (08-21-26.txt) — aba '21082026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+   30/08/2026  (08-30-26.txt) — aba '30082026 - concluído' não contém Leo Minor. Lista de estrelas copiada do dia 18/08/2026: 10LeonisMinoris, 21LeonisMinoris, BetaLeonisMinoris, 46LeonisMinoris
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   Nada encontrado — o mesmo conjunto de estrelas em todos os dias.
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   Nada encontrado.
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 353 10LeonisMinoris: [319° | 01' | 57.4" | 16 | 49' | 32.8"] -> [319 | 01 | 57.4 | 16 | 49 | 32.8]
+      linha 354 21LeonisMinoris: [322° | 58' | 15.9" | 22 | 32' | 44.1"] -> [322 | 58 | 15.9 | 22 | 32 | 44.1]
+      linha 355 BetaLeonisMinoris: [327° | 23' | 13.4" | 24 | 13' | 09.9"] -> [327 | 23 | 13.4 | 24 | 13 | 09.9]
+      linha 356 46LeonisMinoris: [330° | 20' | 16.4" | 29 | 19' | 15.2"] -> [330 | 20 | 16.4 | 29 | 19 | 15.2]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 18 46LeonisMinoris: [328° | 05' | 39.6" | 27° | 56' | 49.2"] -> [328 | 05 | 39.6 | 27 | 56 | 49.2]
+      linha 19 BetaLeonisMinoris: [325° | 26' | 30.3" | 22° | 43' | 51.8"] -> [325 | 26 | 30.3 | 22 | 43 | 51.8]
+      linha 20 21LeonisMinoris: [321° | 09' | 26.6" | 20° | 53' | 09.4"] -> [321 | 09 | 26.6 | 20 | 53 | 09.4]
+      linha 21 10LeonisMinoris: [317° | 30' | 04.2" | 15° | 01' | 36.4"] -> [317 | 30 | 04.2 | 15 | 01 | 36.4]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 240 10LeonisMinoris: Az(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 240 10LeonisMinoris: [316 | 8 | 19/03/2026 | 13 | 19 | 49.5] -> [316 | 8 | 19.3 | 13 | 19 | 49.5]
+      linha 241 21LeonisMinoris: Az(sec): célula convertida pelo Excel em data (13/05/2026) -> reconstruída como '13.5'
+      linha 241 21LeonisMinoris: [319 | 32 | 13/05/2026 | 19 | 18 | 31.2] -> [319 | 32 | 13.5 | 19 | 18 | 31.2]
+      linha 242 BetaLeonisMinoris: Alt(sec): célula convertida pelo Excel em data (28/02/2026) -> reconstruída como '28.2'
+      linha 242 BetaLeonisMinoris: [323 | 41 | 51.8 | 21 | 18 | 28/02/2026] -> [323 | 41 | 51.8 | 21 | 18 | 28.2]
+      linha 243 46LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (07/08/2026) -> reconstruída como '7.8'
+      linha 243 46LeonisMinoris: [326 | 4 | 43.2 | 26 | 37 | 07/08/2026] -> [326 | 4 | 43.2 | 26 | 37 | 7.8]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 348 10LeonisMinoris: [314° | 39' | 21.2" | 11° | 06' | 05.8"] -> [314 | 39 | 21.2 | 11 | 06 | 05.8]
+      linha 349 21LeonisMinoris: [317° | 46' | 35.9" | 17° | 11' | 41.4"] -> [317 | 46 | 35.9 | 17 | 11 | 41.4]
+      linha 350 BetaLeonisMinoris: [321° | 47' | 35.9" | 19° | 21' | 19.0"] -> [321 | 47 | 35.9 | 19 | 21 | 19.0]
+      linha 351 46LeonisMinoris: [323° | 52' | 41.5" | 24° | 45' | 27.6"] -> [323 | 52 | 41.5 | 24 | 45 | 27.6]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 232 10LeonisMinoris: [313° | 22' | 23.6" | 09° | 09' | 42.8"] -> [313 | 22 | 23.6 | 09 | 09 | 42.8]
+      linha 233 21LeonisMinoris: [316° | 14' | 35.1" | 15° | 21' | 01.2"] -> [316 | 14 | 35.1 | 15 | 21 | 01.2]
+      linha 234 BetaLeonisMinoris: [320° | 07' | 51.0" | 17° | 39' | 17.2"] -> [320 | 07 | 51.0 | 17 | 39 | 17.2]
+      linha 235 46LeonisMinoris: [321° | 57' | 08.8" | 23° | 07' | 49.2"] -> [321 | 57 | 08.8 | 23 | 07 | 49.2]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 235 10LeonisMinoris: [312 | 09 | 20.2 | 07 | 00 | 36.2] -> [312 | 09 | 20.2 | 07 | 00 | 36.2]
+      linha 236 21LeonisMinoris: [314 | 47 | 03.4 | 13 | 19 | 45.4] -> [314 | 47 | 03.4 | 13 | 19 | 45.4]
+      linha 237 BetaLeonisMinoris: [318 | 32 | 40.7 | 15 | 46 | 44.5] -> [318 | 32 | 40.7 | 15 | 46 | 44.5]
+      linha 238 46LeonisMinoris: [320 | 06 | 50.7 | 21 | 19 | 50.7] -> [320 | 06 | 50.7 | 21 | 19 | 50.7]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 317 10LeonisMinoris: [311° | 00' | 00.4" | 05° | 00' | 58.7"] -> [311 | 00 | 00.4 | 05 | 00 | 58.7]
+      linha 318 21LeonisMinoris: [313° | 23' | 51.2" | 11° | 20' | 14.3"] -> [313 | 23 | 51.2 | 11 | 20 | 14.3]
+      linha 319 BetaLeonisMinoris: [317° | 02' | 00.3" | 13° | 54' | 09.7"] -> [317 | 02 | 00.3 | 13 | 54 | 09.7]
+      linha 320 46LeonisMinoris: [318° | 21' | 44.9" | 19° | 29' | 19.7"] -> [318 | 21 | 44.9 | 19 | 29 | 19.7]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 340 46LeonisMinoris: [316 | 43 | 56.7 | 17 | 36 | 41.8] -> [316 | 43 | 56.7 | 17 | 36 | 41.8]
+      linha 341 BetaLeonisMinoris: [315 | 37 | 54.3 | 11 | 57 | 48.5] -> [315 | 37 | 54.3 | 11 | 57 | 48.5]
+      linha 342 21LeonisMinoris: [312 | 6 | 54.9 | 9 | 15 | 40.5] -> [312 | 6 | 54.9 | 9 | 15 | 40.5]
+      linha 343 10LeonisMinoris: Az(sec): célula convertida pelo Excel em data (28/02/2026) -> reconstruída como '28.2'
+      linha 343 10LeonisMinoris: [309 | 56 | 28/02/2026 | 2 | 47 | 3.8] -> [309 | 56 | 28.2 | 2 | 47 | 3.8]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 240 10LeonisMinoris: [308 | 56 | 50.0 | 00 | 37 | 16.6] -> [308 | 56 | 50.0 | 00 | 37 | 16.6]
+      linha 241 21LeonisMinoris: [310 | 53 | 54.0 | 07 | 09 | 49.2] -> [310 | 53 | 54.0 | 07 | 09 | 49.2]
+      linha 242 BetaLeonisMinoris: [314 | 17 | 56.2 | 09 | 58 | 53.9] -> [314 | 17 | 56.2 | 09 | 58 | 53.9]
+      linha 243 46LeonisMinoris: [315 | 10 | 54.1 | 15 | 39 | 51.4] -> [315 | 10 | 54.1 | 15 | 39 | 51.4]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 446 10LeonisMinoris: Az(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 446 10LeonisMinoris: [307 | 59 | 28/07/2026 | -1 | 37 | 45.7] -> [307 | 59 | 28.7 | -1 | 37 | 45.7]
+      linha 447 21LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (12/08/2026) -> reconstruída como '12.8'
+      linha 447 21LeonisMinoris: [309 | 44 | 36.5 | 4 | 58 | 12/08/2026] -> [309 | 44 | 36.5 | 4 | 58 | 12.8]
+      linha 448 BetaLeonisMinoris: [313 | 1 | 56.7 | 7 | 53 | 49.5] -> [313 | 1 | 56.7 | 7 | 53 | 49.5]
+      linha 449 46LeonisMinoris: Az(sec): célula convertida pelo Excel em data (27/04/2026) -> reconstruída como '27.4'
+      linha 449 46LeonisMinoris: [313 | 42 | 27/04/2026 | 13 | 36 | 22.0] -> [313 | 42 | 27.4 | 13 | 36 | 22.0]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 13 46LeonisMinoris: Az(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 13 46LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (02/01/2026) -> reconstruída como '2.1'
+      linha 13 46LeonisMinoris: [312 | 20 | 29/09/2026 | 11 | 37 | 02/01/2026] -> [312 | 20 | 29.9 | 11 | 37 | 2.1]
+      linha 14 BetaLeonisMinoris: Alt(sec): célula convertida pelo Excel em data (20/08/2026) -> reconstruída como '20.8'
+      linha 14 BetaLeonisMinoris: [311 | 51 | 57.9 | 5 | 53 | 20/08/2026] -> [311 | 51 | 57.9 | 5 | 53 | 20.8]
+      linha 15 21LeonisMinoris: Az(sec): célula convertida pelo Excel em data (04/07/2026) -> reconstruída como '4.7'
+      linha 15 21LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (30/04/2026) -> reconstruída como '30.4'
+      linha 15 21LeonisMinoris: [308 | 41 | 04/07/2026 | 2 | 51 | 30/04/2026] -> [308 | 41 | 4.7 | 2 | 51 | 30.4]
+      linha 16 10LeonisMinoris: Az(sec): célula convertida pelo Excel em data (08/06/2026) -> reconstruída como '8.6'
+      linha 16 10LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 16 10LeonisMinoris: [307 | 8 | 08/06/2026 | -3 | 47 | 29/04/2026] -> [307 | 8 | 8.6 | -3 | 47 | 29.4]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 427 10LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (10/03/2026) -> reconstruída como '10.3'
+      linha 427 10LeonisMinoris: [306 | 19 | 50.9 | -6 | 2 | 10/03/2026] -> [306 | 19 | 50.9 | -6 | 2 | 10.3]
+      linha 428 21LeonisMinoris: [307 | 40 | 57.2 | 1 | 2 | 35.8] -> [307 | 40 | 57.2 | 1 | 2 | 35.8]
+      linha 429 BetaLeonisMinoris: [310 | 45 | 38.3 | 3 | 58 | 33.4] -> [310 | 45 | 38.3 | 3 | 58 | 33.4]
+      linha 430 46LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (01/06/2026) -> reconstruída como '1.6'
+      linha 430 46LeonisMinoris: [311 | 2 | 41.8 | 9 | 37 | 01/06/2026] -> [311 | 2 | 41.8 | 9 | 37 | 1.6]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 459 10LeonisMinoris: Az(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 459 10LeonisMinoris: [305 | 34 | 25/02/2026 | -8 | 21 | 37.9] -> [305 | 34 | 25.2 | -8 | 21 | 37.9]
+      linha 460 21LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (18/01/2026) -> reconstruída como '18.1'
+      linha 460 21LeonisMinoris: [306 | 44 | 01.4" | 0 | 55 | 18/01/2026] -> [306 | 44 | 01.4 | 0 | 55 | 18.1]
+      linha 461 BetaLeonisMinoris: Alt(sec): célula convertida pelo Excel em data (26/06/2026) -> reconstruída como '26.6'
+      linha 461 BetaLeonisMinoris: [309 | 42 | 46.8 | 1 | 53 | 26/06/2026] -> [309 | 42 | 46.8 | 1 | 53 | 26.6]
+      linha 462 46LeonisMinoris: [309 | 48 | 50.1 | 7 | 27 | 01.9"] -> [309 | 48 | 50.1 | 7 | 27 | 01.9]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 285 10LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 285 10LeonisMinoris: [304 | 54 | 31.4 | -10 | 35 | 26/01/2026] -> [304 | 54 | 31.4 | -10 | 35 | 26.1]
+      linha 286 21LeonisMinoris: [305 | 52 | 35.1 | -3 | 49 | 50.3] -> [305 | 52 | 35.1 | -3 | 49 | 50.3]
+      linha 287 BetaLeonisMinoris: Alt(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 287 BetaLeonisMinoris: [308 | 45 | 33.8 | 0 | 31 | 18/09/2026] -> [308 | 45 | 33.8 | 0 | 31 | 18.9]
+      linha 288 46LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 288 46LeonisMinoris: [308 | 40 | 50.8 | 5 | 13 | 29/06/2026] -> [308 | 40 | 50.8 | 5 | 13 | 29.6]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 258 10LeonisMinoris: [304 | 17 | 25.3 | -12 | 53 | 45.6] -> [304 | 17 | 25.3 | -12 | 53 | 45.6]
+      linha 259 21LeonisMinoris: [305 | 04 | 07.6 | -06 | 06 | 41.8] -> [305 | 04 | 07.6 | -06 | 06 | 41.8]
+      linha 260 BetaLeonisMinoris: [307 | 51 | 34.1 | -02 | 10 | 53.3] -> [307 | 51 | 34.1 | -02 | 10 | 53.3]
+      linha 261 46LeonisMinoris: [307 | 36 | 25.3 | 03 | 13 | 16.5] -> [307 | 36 | 25.3 | 03 | 13 | 16.5]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 452 10LeonisMinoris: [303 | 42 | 58.9 | -15 | 16 | 28.0] -> [303 | 42 | 58.9 | -15 | 16 | 28.0]
+      linha 453 21LeonisMinoris: Az(sec): célula convertida pelo Excel em data (27/07/2026) -> reconstruída como '27.7'
+      linha 453 21LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 453 21LeonisMinoris: [304 | 18 | 27/07/2026 | -8 | 28 | 16/09/2026] -> [304 | 18 | 27.7 | -8 | 28 | 16.9]
+      linha 454 BetaLeonisMinoris: [307 | 0 | 37.4 | -5 | 0 | 03.3"] -> [307 | 0 | 37.4 | -5 | 0 | 03.3]
+      linha 455 46LeonisMinoris: Az(sec): célula convertida pelo Excel em data (20/01/2026) -> reconstruída como '20.1'
+      linha 455 46LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (31/08/2026) -> reconstruída como '31.8'
+      linha 455 46LeonisMinoris: [306 | 35 | 20/01/2026 | 1 | 6 | 31/08/2026] -> [306 | 35 | 20.1 | 1 | 6 | 31.8]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 221 10LeonisMinoris: Az(sec): célula convertida pelo Excel em data (24/09/2026) -> reconstruída como '24.9'
+      linha 221 10LeonisMinoris: [302 | 16 | 24/09/2026 | -41 | 15 | 41.5] -> [302 | 16 | 24.9 | -41 | 15 | 41.5]
+      linha 222 21LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (03/09/2026) -> reconstruída como '3.9'
+      linha 222 21LeonisMinoris: [300 | 16 | 37.0 | -34 | 37 | 03/09/2026] -> [300 | 16 | 37.0 | -34 | 37 | 3.9]
+      linha 223 BetaLeonisMinoris: [302 | 2 | 46.6 | -30 | 29 | 31.6] -> [302 | 2 | 46.6 | -30 | 29 | 31.6]
+      linha 224 46LeonisMinoris: Alt(sec): célula convertida pelo Excel em data (20/08/2026) -> reconstruída como '20.8'
+      linha 224 46LeonisMinoris: [299 | 37 | 56.0 | -25 | 9 | 20/08/2026] -> [299 | 37 | 56.0 | -25 | 9 | 20.8]
