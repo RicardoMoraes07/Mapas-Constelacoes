@@ -1,0 +1,63 @@
+CORREÇÕES DE COORDENADAS — Hydra
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-04-26.txt | MuHydrae | 256 51 50.7 / 50 51 50.8 -> 265 51 50.7 / 50 51 51.6 | desvio de 5.7° em relação ao Stellarium
+06-07-26.txt | BetaHydrae | 277 58 04.9 / 64 50 01.5 -> 227 58 04.9 / 64 50 29.8 | desvio de 20.7° em relação ao Stellarium
+06-10-26.txt | HD114098 | -90 42 45.4 / 84 58 19.8 -> 231 42 49.5 / 82 29 40.9 | valor inválido/ausente na planilha
+06-13-26.txt | Upsilon^2Hydrae | 269 00 24.7 / 42 21 00.1 -> 267 15 31.9 / 36 46 26.3 | desvio de 5.7° em relação ao Stellarium
+06-22-26.txt | DeltaHydrae | 281 43 05.3 / 15 47 37.1 -> 276 36 03.6 / 2 15 02.8 | desvio de 14.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | SigmaHydrae | 279 31 10.2 / 16 53 31.0 -> 274 27 08.6 / 3 13 11.7 | desvio de 14.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EtaHydrae | 279 59 17.0 / 17 54 54.1 -> 274 52 05.7 / 4 13 02.5 | desvio de 14.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EpsilonHydrae | 283 16 46.9 / 17 38 24.7 -> 278 01 06.5 / 4 04 11.5 | desvio de 14.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | RhoHydrae | 282 52 27.4 / 18 14 24.1 -> 277 36 18.2 / 4 38 02.4 | desvio de 14.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ZetaHydrae | 283 39 56.1 / 19 48 15.5 -> 278 17 00.3 / 6 11 41.8 | desvio de 14.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ThetaHydrae | 281 56 34.2 / 25 33 17.8 -> 276 25 05.9 / 11 48 32.9 | desvio de 14.7° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Tau^2Hydrae | 280 04 48.6 / 30 56 00.1 -> 274 31 03.3 / 17 05 55.5 | desvio de 14.7° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | TauHydrae | 278 03 43.9 / 30 49 35.9 -> 272 42 39.5 / 16 56 29.6 | desvio de 14.7° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Alphard | 271 21 16.2 / 32 18 27.2 -> 266 42 01.4 / 18 21 33.0 | desvio de 14.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | UpsilonHydrae | 265 44 35.7 / 39 30 39.1 -> 261 56 23.1 / 25 37 30.0 | desvio de 14.2° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Upsilon^2Hydrae | 269 00 24.7 / 42 21 00.1 -> 264 46 51.0 / 28 24 03.7 | desvio de 14.4° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | LambdaHydrae | 270 22 40.8 / 43 28 34.3 -> 265 56 41.1 / 29 30 45.7 | desvio de 14.4° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | MuHydrae | 265 10 16.2 / 48 03 30.7 -> 261 47 49.6 / 34 10 17.9 | desvio de 14.1° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | NuHydrae | 267 37 54.3 / 53 31 18.5 -> 263 57 14.2 / 39 34 43.6 | desvio de 14.2° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | XiHydrae | 236 16 35.8 / 62 01 12.2 -> 242 11 05.4 / 49 56 13.5 | desvio de 12.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | BetaHydrae | 277 58 04.9 / 64 50 01.5 -> 237 31 46.3 / 53 35 40.6 | desvio de 23.0° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | PsiHydrae | 213 56 03.3 / 84 28 46.9 -> 251 48 46.0 / 72 29 12.2 | desvio de 13.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | GammaHydrae | 189 58 39.8 / 85 19 36.5 -> 249 49 05.8 / 74 41 05.5 | desvio de 13.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-25-26.txt | EtaHydrae | 273 54 34.3 / 01 147 21.3 -> 273 54 34.3 / 1 34 28.4 | valor inválido/ausente na planilha
+07-04-26.txt | Upsilon2Hydrae | 258 49 8.7 / 14 36 25.7 -> 261 32 13.2 / 17 18 03.6 | desvio de 3.8° em relação ao Stellarium
+07-04-26.txt | Upsilon1Hydrae | 260 24 10.7 / 20 5 59.8 -> 258 49 08.7 / 14 36 29.3 | desvio de 5.7° em relação ao Stellarium
+07-07-26.txt | XiHydrae | 243 32 53.3 / 57 27 16.9 -> 243 32 53.3 / 37 27 17.7 | desvio de 20.0° em relação ao Stellarium
+07-19-26.txt | NuHydrae | 257 4 00.9 / 14 45 15.2 -> 257 24 00.9 / 14 45 18.8 | desvio de 0.3° em relação ao Stellarium
+07-25-26.txt | GammaHydrae | 225 23 26.7 / 44 59 26.7 -> 255 23 26.7 / 44 59 28.0 | desvio de 21.1° em relação ao Stellarium
+
+Total: 29 linha(s) corrigida(s) em 10 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-04-26.txt | Upsilon2Hydrae | (estrela ausente no arquivo) -> 269 55 50.9 / 45 10 02.3 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+07-01-26.txt | Upsilon2Hydrae | (estrela ausente no arquivo) -> 262 21 12.2 / 20 03 59.8 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | DeltaHydrae | -90 -90 -90 / -90 -90 -90 -> 255 20 34.1 / -50 53 35.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | SigmaHydrae | -90 -90 -90 / -90 -90 -90 -> 252 08 35.5 / -49 40 38.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EtaHydrae | -90 -90 -90 / -90 -90 -90 -> 252 56 43.1 / -48 41 30.5 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EpsilonHydrae | -90 -90 -90 / -90 -90 -90 -> 257 41 47.8 / -49 03 41.4 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | RhoHydrae | -90 -90 -90 / -90 -90 -90 -> 257 06 25.9 / -48 27 48.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ZetaHydrae | -90 -90 -90 / -90 -90 -90 -> 258 11 48.8 / -46 53 33.4 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ThetaHydrae | -90 -90 -90 / -90 -90 -90 -> 255 59 34.8 / -41 08 27.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Tau²Hydrae | -90 -90 -90 / -90 -90 -90 -> 254 09 30.2 / -35 42 18.0 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | TauHydrae | -90 -90 -90 / -90 -90 -90 -> 252 01 20.3 / -35 40 52.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Alphard | -90 -90 -90 / -90 -90 -90 -> 245 27 28.1 / -33 19 02.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Upsilon1Hydrae | -90 -90 -90 / -90 -90 -90 -> 242 34 05.5 / -25 11 08.9 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | LambdaHydrae | -90 -90 -90 / -90 -90 -90 -> 247 20 43.1 / -22 14 51.7 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | MuHydrae | -90 -90 -90 / -90 -90 -90 -> 244 50 58.2 / -16 53 49.9 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | NuHydrae | -90 -90 -90 / -90 -90 -90 -> 247 55 00.5 / -12 03 20.9 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | XiHydrae | -90 -90 -90 / -90 -90 -90 -> 237 09 22.3 / 3 16 08.8 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | BetaHydrae | -90 -90 -90 / -90 -90 -90 -> 236 33 45.4 / 7 46 37.9 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | PsiHydrae | -90 -90 -90 / -90 -90 -90 -> 251 35 28.3 / 21 15 23.0 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | GammaHydrae | -90 -90 -90 / -90 -90 -90 -> 252 01 45.5 / 23 29 06.7 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+07-10-26.txt | Upsilon2Hydrae | -90 -90 -90 / -90 -90 -90 -> 259 52 19.6 / 11 47 50.6 | linha sem dados na planilha; preenchido com Stellarium
+
+Total: 21 linha(s) preenchida(s) em 4 arquivo(s).

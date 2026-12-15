@@ -1,0 +1,840 @@
+LOG DA CONSTELAÇÃO: Hydra
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Hydra   |   Arquivos gerados: 31  (30 com dados da planilha, 1 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Hydra' (556 linhas)  -> padronizado como 'Hydra' / pasta 'Hydra'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Hydra. Lista de estrelas copiada do dia 15/08/2026: DeltaHydrae, SigmaHydrae, EtaHydrae, EpsilonHydrae, RhoHydrae, ZetaHydrae, ThetaHydrae, Tau²Hydrae, TauHydrae, Alphard, Upsilon1Hydrae, LambdaHydrae, MuHydrae, NuHydrae, XiHydrae, BetaHydrae, PsiHydrae, GammaHydrae
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'Tau2Hydrae' (11 dia(s)) e 'Tau^2Hydrae' (16 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Tau2Hydrae': 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026
+        'Tau^2Hydrae': 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+   'Tau2Hydrae' (11 dia(s)) e 'Tau²Hydrae' (3 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Tau2Hydrae': 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026
+        'Tau²Hydrae': 04/06/2026, 01/07/2026, 15/08/2026
+   'Tau^2Hydrae' (16 dia(s)) e 'Tau²Hydrae' (3 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Tau^2Hydrae': 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'Tau²Hydrae': 04/06/2026, 01/07/2026, 15/08/2026
+   'Upsilon1Hydrae' (13 dia(s)) e 'Upsilon^1Hydrae' (12 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Upsilon1Hydrae': 01/06/2026, 04/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 15/08/2026
+        'Upsilon^1Hydrae': 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+   'Upsilon1Hydrae' (13 dia(s)) e 'Upsilon¹Hydrae' (1 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Upsilon1Hydrae': 01/06/2026, 04/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 15/08/2026
+        'Upsilon¹Hydrae': 01/07/2026
+   'Upsilon2Hydrae' (8 dia(s)) e 'Upsilon^2Hydrae' (5 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Upsilon2Hydrae': 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 10/07/2026, 19/07/2026, 28/07/2026
+        'Upsilon^2Hydrae': 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 25/06/2026
+   'Upsilon^1Hydrae' (12 dia(s)) e 'Upsilon¹Hydrae' (1 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Upsilon^1Hydrae': 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'Upsilon¹Hydrae': 01/07/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'HD114098' aparece só em 3 de 30 dias: 01/06/2026, 10/06/2026, 19/06/2026
+   'Tau2Hydrae' aparece só em 11 de 30 dias: 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026
+   'TauHydrae' ausente em 3 de 30 dias: 04/06/2026, 01/07/2026, 10/07/2026
+   'Tau^2Hydrae' ausente em 14 de 30 dias: 01/06/2026, 04/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 15/08/2026
+   'Tau²Hydrae' aparece só em 3 de 30 dias: 04/06/2026, 01/07/2026, 15/08/2026
+   'Tau¹Hydrae' aparece só em 3 de 30 dias: 04/06/2026, 01/07/2026, 10/07/2026
+   'Upsilon1Hydrae' aparece só em 13 de 30 dias: 01/06/2026, 04/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 15/08/2026
+   'Upsilon2Hydrae' aparece só em 8 de 30 dias: 01/06/2026, 10/06/2026, 19/06/2026, 28/06/2026, 04/07/2026, 10/07/2026, 19/07/2026, 28/07/2026
+   'UpsilonHydrae' aparece só em 4 de 30 dias: 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026
+   'Upsilon^1Hydrae' aparece só em 12 de 30 dias: 25/06/2026, 13/07/2026, 22/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+   'Upsilon^2Hydrae' aparece só em 5 de 30 dias: 07/06/2026, 13/06/2026, 16/06/2026, 22/06/2026, 25/06/2026
+   'Upsilon¹Hydrae' aparece só em 1 de 30 dias: 01/07/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   07/06/2026 e 13/06/2026: a estrela Upsilon^2Hydrae tem Az/Alt exatamente iguais nos dois dias.
+   07/06/2026 e 22/06/2026: 19 de 19 estrela(s) com Az/Alt EXATAMENTE iguais — as posições deveriam mudar de um dia para outro. Estrelas: DeltaHydrae, SigmaHydrae, EtaHydrae, EpsilonHydrae, RhoHydrae, ZetaHydrae, ThetaHydrae, Tau^2Hydrae, TauHydrae, Alphard, UpsilonHydrae, Upsilon^2Hydrae, LambdaHydrae, MuHydrae, NuHydrae, XiHydrae, BetaHydrae, PsiHydrae, GammaHydrae
+   13/06/2026 e 22/06/2026: a estrela Upsilon^2Hydrae tem Az/Alt exatamente iguais nos dois dias.
+   28/06/2026 e 04/07/2026: a estrela Upsilon1Hydrae tem Az/Alt exatamente iguais nos dois dias.
+
+2.4 Problemas por dia
+   [07/06/2026] aba '07062026 - Concluído'
+      - linha 213 BetaHydrae: Azimute (277.97°) destoa da trajetória da estrela nos dias vizinhos em ~50° — possível erro de digitação
+   [10/06/2026] aba '10062026 - concluído'
+      - linha 181 HD114098: Az(deg) vazio — preenchido com -90 (verificar)
+   [13/06/2026] aba '13062026 - Concluído'
+      - linha 179 DeltaHydrae: Alt(min): símbolo de segundos (") usado na coluna de minutos ('22''')
+   [22/06/2026] aba '22062026- Concluído'
+      - linha 212 BetaHydrae: Azimute (277.97°) destoa da trajetória da estrela nos dias vizinhos em ~35° — possível erro de digitação
+      - linha 214 GammaHydrae: Azimute (189.98°) destoa da trajetória da estrela nos dias vizinhos em ~64° — possível erro de digitação
+      - linha 213 PsiHydrae: Azimute (213.93°) destoa da trajetória da estrela nos dias vizinhos em ~43° — possível erro de digitação
+      - linha 211 XiHydrae: Azimute (236.28°) destoa da trajetória da estrela nos dias vizinhos em ~11° — possível erro de digitação
+   [25/06/2026] aba '25062026 - concluido'
+      - linha 198 DeltaHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 200 EtaHydrae: Alt(min) fora do intervalo 0–59 (147)
+   [28/06/2026] aba '28062026 - concluído'
+      - linha 172 RhoHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 173 EpsilonHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 176 EtaHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [07/07/2026] aba '07072026 - concluído'
+      - linha 160 XiHydrae: Altitude (57.45°) destoa da trajetória da estrela nos dias vizinhos em ~20° — possível erro de digitação
+   [10/07/2026] aba '10072026- concluído'
+      - linha 325 Upsilon2Hydrae: Az(deg) vazio — preenchido com -90 (verificar)
+      - linha 325 Upsilon2Hydrae: Az(min) vazio — preenchido com -90 (verificar)
+      - linha 325 Upsilon2Hydrae: Az(sec) vazio — preenchido com -90 (verificar)
+      - linha 325 Upsilon2Hydrae: Alt(deg) vazio — preenchido com -90 (verificar)
+      - linha 325 Upsilon2Hydrae: Alt(min) vazio — preenchido com -90 (verificar)
+      - linha 325 Upsilon2Hydrae: Alt(sec) vazio — preenchido com -90 (verificar)
+   [13/07/2026] aba '13072026 - concluído'
+      - linha 228 Alphard: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [25/07/2026] aba '25072026 - concluído'
+      - linha 159 LambdaHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 153 GammaHydrae: Azimute (225.39°) destoa da trajetória da estrela nos dias vizinhos em ~30° — possível erro de digitação
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 441 PsiHydrae: Alt(sec): segundos com 2 casas decimais ('03.40') — esperado 1
+      - linha 444 NuHydrae: Alt(sec): segundos com 2 casas decimais ('06.60') — esperado 1
+      - linha 445 MuHydrae: Az(sec): segundos com 2 casas decimais ('04.90') — esperado 1
+      - linha 446 LambdaHydrae: Az(sec): segundos com 2 casas decimais ('02.40') — esperado 1
+      - linha 458 EtaHydrae: Az(sec): segundos com 2 casas decimais ('07.50') — esperado 1
+   [31/07/2026] aba '31072026 - concluído'
+      - linha 231 MuHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [06/08/2026] aba '06082026 - concluído'
+      - linha 228 NuHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 427 EtaHydrae: Alt(sec): segundos com 2 casas decimais ('06.60') — esperado 1
+      - linha 428 EpsilonHydrae: Alt(sec): segundos com 2 casas decimais ('02.70') — esperado 1
+      - linha 432 Tau²Hydrae: Alt(sec): segundos com 2 casas decimais ('04.90') — esperado 1
+      - linha 436 LambdaHydrae: Alt(sec): segundos com 2 casas decimais ('02.30') — esperado 1
+   [30/08/2026] aba '30082026 - concluído'
+      - linha 274 BetaHydrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 412 GammaHydrae: [135° | 13' | 26.5" | 83 | 29' | 11.3"] -> [135 | 13 | 26.5 | 83 | 29 | 11.3]
+      linha 413 PsiHydrae: [152° | 50' | 40.4" | 84 | 55' | 09.6"] -> [152 | 50 | 40.4 | 84 | 55 | 09.6]
+      linha 414 HD114098: [153° | 42' | 45.4" | 84 | 58' | 19.8"] -> [153 | 42 | 45.4 | 84 | 58 | 19.8]
+      linha 415 BetaHydrae: [220° | 37' | 24.6" | 68 | 46' | 14.6"] -> [220 | 37 | 24.6 | 68 | 46 | 14.6]
+      linha 416 XiHydrae: [231° | 25' | 01.7" | 66 | 33' | 12.9"] -> [231 | 25 | 01.7 | 66 | 33 | 12.9]
+      linha 417 NuHydrae: [269° | 22' | 04.6" | 59 | 05' | 34.6"] -> [269 | 22 | 04.6 | 59 | 05 | 34.6]
+      linha 418 MuHydrae: [266° | 37' | 29.3" | 53 | 37' | 17.6"] -> [266 | 37 | 29.3 | 53 | 37 | 17.6]
+      linha 419 LambdaHydrae: [272° | 27' | 22.6" | 49 | 02' | 58.6"] -> [272 | 27 | 22.6 | 49 | 02 | 58.6]
+      linha 420 Upsilon2Hydrae: [270° | 56' | 12.5" | 47 | 55' | 37.2"] -> [270 | 56 | 12.5 | 47 | 55 | 37.2]
+      linha 421 Upsilon1Hydrae: [267° | 22' | 02.5" | 45 | 04' | 54.2"] -> [267 | 22 | 02.5 | 45 | 04 | 54.2]
+      linha 422 Alphard: [273° | 26' | 13.5" | 37 | 53' | 01.9"] -> [273 | 26 | 13.5 | 37 | 53 | 01.9]
+      linha 423 TauHydrae: [280° | 34' | 38.9" | 36 | 19' | 49.7"] -> [280 | 34 | 38.9 | 36 | 19 | 49.7]
+      linha 424 Tau2Hydrae: [282° | 43' | 48.0" | 36 | 23' | 57.0"] -> [282 | 43 | 48.0 | 36 | 23 | 57.0]
+      linha 425 ThetaHydrae: [284° | 32' | 21.7" | 30 | 50' | 11.1"] -> [284 | 32 | 21.7 | 30 | 50 | 11.1]
+      linha 426 ZetaHydrae: [286° | 09' | 51.6" | 25 | 12' | 08.2"] -> [286 | 09 | 51.6 | 25 | 12 | 08.2]
+      linha 427 RhoHydrae: [285° | 17' | 48.8" | 23 | 39' | 40.4"] -> [285 | 17 | 48.8 | 23 | 39 | 40.4]
+      linha 428 EpsilonHydrae: [285° | 41' | 58.5" | 23 | 03' | 09.4"] -> [285 | 41 | 58.5 | 23 | 03 | 09.4]
+      linha 429 DeltaHydrae: [284° | 02' | 08.4" | 21 | 14' | 51.6"] -> [284 | 02 | 08.4 | 21 | 14 | 51.6]
+      linha 430 SigmaHydrae: [281° | 47' | 23.5" | 22 | 23' | 21.3"] -> [281 | 47 | 23.5 | 22 | 23 | 21.3]
+      linha 431 EtaHydrae: [282° | 17' | 51.3" | 23 | 24' | 04.2"] -> [282 | 17 | 51.3 | 23 | 24 | 04.2]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 372 GammaHydrae: [157° | 31' | 04.6" | 85° | 00' | 35.1"] -> [157 | 31 | 04.6 | 85 | 00 | 35.1]
+      linha 373 PsiHydrae: [184° | 33' | 14.0" | 85° | 26' | 15.3"] -> [184 | 33 | 14.0 | 85 | 26 | 15.3]
+      linha 374 BetaHydrae: [224° | 35' | 55.5" | 66° | 52' | 00.2"] -> [224 | 35 | 55.5 | 66 | 52 | 00.2]
+      linha 375 XiHydrae: [234° | 03' | 42.3" | 64° | 19' | 40.7"] -> [234 | 03 | 42.3 | 64 | 19 | 40.7]
+      linha 376 NuHydrae: [268° | 26' | 38.4" | 56° | 19' | 54.8"] -> [268 | 26 | 38.4 | 56 | 19 | 54.8]
+      linha 377 MuHydrae: [256° | 51' | 50.7" | 50° | 51' | 50.8"] -> [256 | 51 | 50.7 | 50 | 51 | 50.8]
+      linha 378 LambdaHydrae: [271° | 22' | 09.7" | 46° | 17' | 32.3"] -> [271 | 22 | 09.7 | 46 | 17 | 32.3]
+      linha 379 Upsilon1Hydrae: [266° | 31' | 42.6" | 42° | 19' | 23.7"] -> [266 | 31 | 42.6 | 42 | 19 | 23.7]
+      linha 380 Alphard: [272° | 21' | 50.2" | 35° | 07' | 48.3"] -> [272 | 21 | 50.2 | 35 | 07 | 48.3]
+      linha 381 Tau¹Hydrae: [279° | 16' | 37.4" | 33° | 37' | 11.9"] -> [279 | 16 | 37.4 | 33 | 37 | 11.9]
+      linha 382 Tau²Hydrae: [281° | 21' | 30.6" | 33° | 42' | 35.1"] -> [281 | 21 | 30.6 | 33 | 42 | 35.1]
+      linha 383 ThetaHydrae: [283° | 12' | 04.7" | 28° | 19' | 07.7"] -> [283 | 12 | 04.7 | 28 | 19 | 07.7]
+      linha 384 ZetaHydrae: [284° | 52' | 54.4" | 22° | 33' | 27.4"] -> [284 | 52 | 54.4 | 22 | 33 | 27.4]
+      linha 385 RhoHydrae: [284° | 03' | 19.5" | 21° | 00' | 21.3"] -> [284 | 03 | 19.5 | 21 | 00 | 21.3]
+      linha 386 EpsilonHydrae: [284° | 27' | 35.1" | 20° | 24' | 09.8"] -> [284 | 27 | 35.1 | 20 | 24 | 09.8]
+      linha 387 DeltaHydrae: [282° | 51' | 03.7" | 18° | 34' | 41.4"] -> [282 | 51 | 03.7 | 18 | 34 | 41.4]
+      linha 388 SigmaHydrae: [280° | 37' | 48.4" | 19° | 41' | 40.6"] -> [280 | 37 | 48.4 | 19 | 41 | 40.6]
+      linha 389 EtaHydrae: [281° | 06' | 59.3" | 20° | 42' | 40.2"] -> [281 | 06 | 59.3 | 20 | 42 | 40.2]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 197 DeltaHydrae: [281° | 43' | 05.3'' | 15° | 47' | 37.1''] -> [281 | 43 | 05.3 | 15 | 47 | 37.1]
+      linha 198 SigmaHydrae: [279° | 31' | 10.2'' | 16° | 53' | 31.0''] -> [279 | 31 | 10.2 | 16 | 53 | 31.0]
+      linha 199 EtaHydrae: [279° | 59' | 17.0'' | 17° | 54' | 54.1''] -> [279 | 59 | 17.0 | 17 | 54 | 54.1]
+      linha 200 EpsilonHydrae: [283° | 16' | 46.9'' | 17° | 38' | 24.7''] -> [283 | 16 | 46.9 | 17 | 38 | 24.7]
+      linha 201 RhoHydrae: [282° | 52' | 27.4'' | 18° | 14' | 24.1''] -> [282 | 52 | 27.4 | 18 | 14 | 24.1]
+      linha 202 ZetaHydrae: [283° | 39' | 56.1'' | 19° | 48' | 15.5''] -> [283 | 39 | 56.1 | 19 | 48 | 15.5]
+      linha 203 ThetaHydrae: [281° | 56' | 34.2'' | 25° | 33' | 17.8''] -> [281 | 56 | 34.2 | 25 | 33 | 17.8]
+      linha 204 Tau^2Hydrae: [280° | 04' | 48.6'' | 30° | 56' | 00.1''] -> [280 | 04 | 48.6 | 30 | 56 | 00.1]
+      linha 205 TauHydrae: [278° | 03' | 43.9'' | 30° | 49' | 35.9''] -> [278 | 03 | 43.9 | 30 | 49 | 35.9]
+      linha 206 Alphard: [271° | 21' | 16.2'' | 32° | 18' | 27.2''] -> [271 | 21 | 16.2 | 32 | 18 | 27.2]
+      linha 207 UpsilonHydrae: [265° | 44' | 35.7'' | 39° | 30' | 39.1''] -> [265 | 44 | 35.7 | 39 | 30 | 39.1]
+      linha 208 Upsilon^2Hydrae: [269° | 00' | 24.7'' | 42° | 21' | 00.1''] -> [269 | 00 | 24.7 | 42 | 21 | 00.1]
+      linha 209 LambdaHydrae: [270° | 22' | 40.8'' | 43° | 28' | 34.3''] -> [270 | 22 | 40.8 | 43 | 28 | 34.3]
+      linha 210 MuHydrae: [265° | 10' | 16.2'' | 48° | 03' | 30.7''] -> [265 | 10 | 16.2 | 48 | 03 | 30.7]
+      linha 211 NuHydrae: [267° | 37' | 54.3'' | 53° | 31' | 18.5''] -> [267 | 37 | 54.3 | 53 | 31 | 18.5]
+      linha 212 XiHydrae: [236° | 16' | 35.8'' | 62° | 01' | 12.2''] -> [236 | 16 | 35.8 | 62 | 01 | 12.2]
+      linha 213 BetaHydrae: [277° | 58' | 04.9'' | 64° | 50' | 01.5''] -> [277 | 58 | 04.9 | 64 | 50 | 01.5]
+      linha 214 PsiHydrae: [213° | 56' | 03.3'' | 84° | 28' | 46.9''] -> [213 | 56 | 03.3 | 84 | 28 | 46.9]
+      linha 215 GammaHydrae: [189° | 58' | 39.8'' | 85° | 19' | 36.5''] -> [189 | 58 | 39.8 | 85 | 19 | 36.5]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 179 GammaHydrae: [217° | 14' | 21.3" | 84° | 10' | 18.3"] -> [217 | 14 | 21.3 | 84 | 10 | 18.3]
+      linha 180 PsiHydrae: [231° | 13' | 22.7" | 82° | 33' | 44.9"] -> [231 | 13 | 22.7 | 82 | 33 | 44.9]
+      linha 181 HD114098: [ | 42' | 45.4" | 84° | 58' | 19.8"] -> [-90 | 42 | 45.4 | 84 | 58 | 19.8]
+      linha 182 BetaHydrae: [230° | 43' | 26.3" | 62° | 42' | 58.3"] -> [230 | 43 | 26.3 | 62 | 42 | 58.3]
+      linha 183 XiHydrae: [238° | 03' | 02.6" | 59° | 40' | 32.4"] -> [238 | 03 | 02.6 | 59 | 40 | 32.4]
+      linha 184 NuHydrae: [266° | 51' | 22.0" | 50° | 44' | 16.1"] -> [266 | 51 | 22.0 | 50 | 44 | 16.1]
+      linha 185 MuHydrae: [264° | 29' | 23.5" | 45° | 17' | 07.8"] -> [264 | 29 | 23.5 | 45 | 17 | 07.8]
+      linha 186 LambdaHydrae: [269° | 26' | 00.1" | 40° | 41' | 40.6"] -> [269 | 26 | 00.1 | 40 | 41 | 40.6]
+      linha 187 Upsilon2Hydrae: [268° | 07' | 08.4" | 39° | 34' | 12.3"] -> [268 | 07 | 08.4 | 39 | 34 | 12.3]
+      linha 188 Upsilon1Hydrae: [264° | 58' | 20.3" | 36° | 44' | 28.9"] -> [264 | 58 | 20.3 | 36 | 44 | 28.9]
+      linha 189 Alphard: [270° | 22' | 49.0" | 29° | 32' | 10.0"] -> [270 | 22 | 49.0 | 29 | 32 | 10.0]
+      linha 190 TauHydrae: [276° | 54' | 26.7" | 28° | 04' | 49.8"] -> [276 | 54 | 26.7 | 28 | 04 | 49.8]
+      linha 191 Tau2Hydrae: [278° | 52' | 11.5" | 28° | 12' | 05.1"] -> [278 | 52 | 11.5 | 28 | 12 | 05.1]
+      linha 192 ThetaHydrae: [280° | 44' | 47.5" | 22° | 50' | 51.6"] -> [280 | 44 | 47.5 | 22 | 50 | 51.6]
+      linha 193 ZetaHydrae: [282° | 30' | 18.9" | 17° | 07' | 43.5"] -> [282 | 30 | 18.9 | 17 | 07 | 43.5]
+      linha 194 RhoHydrae: [281° | 44' | 39.5" | 15° | 33' | 41.4"] -> [281 | 44 | 39.5 | 15 | 33 | 41.4]
+      linha 195 EpsilonHydrae: [282° | 09' | 03.0" | 14° | 58' | 05.8"] -> [282 | 09 | 03.0 | 14 | 58 | 05.8]
+      linha 196 DeltaHydrae: [280° | 37' | 46.9" | 13° | 06' | 52.2"] -> [280 | 37 | 46.9 | 13 | 06 | 52.2]
+      linha 197 SigmaHydrae: [278° | 26' | 57.3" | 14° | 11' | 20.4"] -> [278 | 26 | 57.3 | 14 | 11 | 20.4]
+      linha 198 EtaHydrae: [278° | 54' | 09.9" | 15° | 12' | 41.2"] -> [278 | 54 | 09.9 | 15 | 12 | 41.2]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 179 DeltaHydrae: [279° | 34' | 45.5'' | 10° | 22'' | 26.0''] -> [279 | 34 | 45.5 | 10 | 22 | 26.0]
+      linha 180 SigmaHydrae: [277° | 24' | 46.7'' | 11° | 25' | 45.9''] -> [277 | 24 | 46.7 | 11 | 25 | 45.9]
+      linha 181 EtaHydrae: [277° | 51' | 13.8'' | 12° | 27' | 11.0''] -> [277 | 51 | 13.8 | 12 | 27 | 11.0]
+      linha 182 EpsilonHydrae: [281° | 03' | 58.4'' | 12° | 14' | 15.1''] -> [281 | 03 | 58.4 | 12 | 14 | 15.1]
+      linha 183 RhoHydrae: [280° | 39' | 30.2'' | 12° | 49' | 33.2''] -> [280 | 39 | 30.2 | 12 | 49 | 33.2]
+      linha 184 ZetaHydrae: [281° | 23' | 35.6'' | 14° | 23' | 54.1''] -> [281 | 23 | 35.6 | 14 | 23 | 54.1]
+      linha 185 ThetaHydrae: [279° | 36' | 12.2'' | 20° | 05' | 47.2''] -> [279 | 36 | 12.2 | 20 | 05 | 47.2]
+      linha 186 Tau^2Hydrae: [277° | 43' | 01.2'' | 25° | 26' | 00.9''] -> [277 | 43 | 01.2 | 25 | 26 | 00.9]
+      linha 187 TauHydrae: [275° | 48' | 10.3'' | 25° | 18' | 02.4''] -> [275 | 48 | 10.3 | 25 | 18 | 02.4]
+      linha 188 Alphard: [269° | 26' | 01.8'' | 26° | 44' | 19.5''] -> [269 | 26 | 01.8 | 26 | 44 | 19.5]
+      linha 189 UpsilonHydrae: [264° | 12' | 38.0'' | 33° | 57' | 19.1''] -> [264 | 12 | 38.0 | 33 | 57 | 19.1]
+      linha 190 Upsilon^2Hydrae: [269° | 00' | 24.7'' | 42° | 21' | 00.1''] -> [269 | 00 | 24.7 | 42 | 21 | 00.1]
+      linha 191 LambdaHydrae: [268° | 31' | 31.0'' | 37° | 53' | 46.3''] -> [268 | 31 | 31.0 | 37 | 53 | 46.3]
+      linha 192 MuHydrae: [263° | 48' | 55.4'' | 42° | 30' | 03.1''] -> [263 | 48 | 55.4 | 42 | 30 | 03.1]
+      linha 193 NuHydrae: [266° | 06' | 26.2'' | 47° | 56' | 37.1''] -> [266 | 06 | 26.2 | 47 | 56 | 37.1]
+      linha 194 XiHydrae: [239° | 28' | 11.3'' | 57° | 16' | 52.5''] -> [239 | 28 | 11.3 | 57 | 16 | 52.5]
+      linha 195 BetaHydrae: [232° | 58' | 35.7'' | 60° | 30' | 48.3''] -> [232 | 58 | 35.7 | 60 | 30 | 48.3]
+      linha 196 PsiHydrae: [240° | 39' | 22.8'' | 80° | 13' | 59.5''] -> [240 | 39 | 22.8 | 80 | 13 | 59.5]
+      linha 197 GammaHydrae: [232° | 52' | 00.3'' | 82° | 10' | 08.7''] -> [232 | 52 | 00.3 | 82 | 10 | 08.7]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 193 DeltaHydrae: [278° | 33' | 40.3'' | 07° | 31' | 23.0''] -> [278 | 33 | 40.3 | 07 | 31 | 23.0]
+      linha 194 SigmaHydrae: [276° | 24' | 17.6'' | 08° | 34' | 16.8''] -> [276 | 24 | 17.6 | 08 | 34 | 16.8]
+      linha 195 EtaHydrae: [276° | 50' | 07.3'' | 09° | 36' | 13.5''] -> [276 | 50 | 07.3 | 09 | 36 | 13.5]
+      linha 196 EpsilonHydrae: [280° | 01' | 10.7'' | 09° | 24' | 40.6''] -> [280 | 01 | 10.7 | 09 | 24 | 40.6]
+      linha 197 RhoHydrae: [279° | 36' | 37.1'' | 09° | 59' | 57.5''] -> [279 | 36 | 37.1 | 09 | 59 | 57.5]
+      linha 198 ZetaHydrae: [280° | 19' | 22.4'' | 11° | 35' | 08.4''] -> [280 | 19 | 22.4 | 11 | 35 | 08.4]
+      linha 199 ThetaHydrae: [278° | 30' | 19.9'' | 17° | 17' | 11.1''] -> [278 | 30 | 19.9 | 17 | 17 | 11.1]
+      linha 200 Tau^2Hydrae: [276° | 36' | 44.8'' | 22° | 37' | 13.8''] -> [276 | 36 | 44.8 | 22 | 37 | 13.8]
+      linha 201 TauHydrae: [274° | 44' | 24.2'' | 22° | 28' | 38.5''] -> [274 | 44 | 24.2 | 22 | 28 | 38.5]
+      linha 202 Alphard: [268° | 30' | 31.4'' | 23° | 54' | 22.1''] -> [268 | 30 | 31.4 | 23 | 54 | 22.1]
+      linha 203 UpsilonHydrae: [263° | 27' | 13.3'' | 31° | 08' | 47.3''] -> [263 | 27 | 13.3 | 31 | 08 | 47.3]
+      linha 204 Upsilon^2Hydrae: [266° | 25' | 10.3'' | 33° | 57' | 18.7''] -> [266 | 25 | 10.3 | 33 | 57 | 18.7]
+      linha 205 LambdaHydrae: [267° | 38' | 44.0'' | 35° | 04' | 33.5''] -> [267 | 38 | 44.0 | 35 | 04 | 33.5]
+      linha 206 MuHydrae: [263° | 08' | 38.0'' | 39° | 42' | 01.2''] -> [263 | 08 | 38.0 | 39 | 42 | 01.2]
+      linha 207 NuHydrae: [265° | 22' | 39.9'' | 45° | 08' | 08.8''] -> [265 | 22 | 39.9 | 45 | 08 | 08.8]
+      linha 208 XiHydrae: [240° | 35' | 59.3'' | 54° | 50' | 37.5''] -> [240 | 35 | 59.3 | 54 | 50 | 37.5]
+      linha 209 BetaHydrae: [234° | 48' | 57.3'' | 58° | 14' | 25.4''] -> [234 | 48 | 57.3 | 58 | 14 | 25.4]
+      linha 210 PsiHydrae: [246° | 08' | 54.7'' | 77° | 43' | 19.1''] -> [246 | 08 | 54.7 | 77 | 43 | 19.1]
+      linha 211 GammaHydrae: [241° | 29' | 55.3'' | 79° | 48' | 16.8''] -> [241 | 29 | 55.3 | 79 | 48 | 16.8]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 164 GammaHydrae: [246° | 36' | 04.2" | 77° | 17' | 11.1"] -> [246 | 36 | 04.2 | 77 | 17 | 11.1]
+      linha 165 PsiHydrae: [249° | 34' | 20.4" | 75° | 07' | 48.5"] -> [249 | 34 | 20.4 | 75 | 07 | 48.5]
+      linha 166 HD114098: [249° | 42' | 26.1" | 75° | 02' | 37.5"] -> [249 | 42 | 26.1 | 75 | 02 | 37.5]
+      linha 167 BetaHydrae: [236° | 18' | 51.8" | 55° | 56' | 27.1"] -> [236 | 18 | 51.8 | 55 | 56 | 27.1]
+      linha 168 XiHydrae: [241° | 29' | 30.1" | 52° | 24' | 19.2"] -> [241 | 29 | 30.1 | 52 | 24 | 19.2]
+      linha 169 NuHydrae: [264° | 39' | 41.8" | 42° | 21' | 49.2"] -> [264 | 39 | 41.8 | 42 | 21 | 49.2]
+      linha 170 MuHydrae: [262° | 28' | 19.7" | 36° | 56' | 36.5"] -> [262 | 28 | 19.7 | 36 | 56 | 36.5]
+      linha 171 LambdaHydrae: [266° | 47' | 14.5" | 32° | 18' | 16.2"] -> [266 | 47 | 14.5 | 32 | 18 | 16.2]
+      linha 172 Upsilon2Hydrae: [265° | 35' | 42.8" | 31° | 11' | 18.2"] -> [265 | 35 | 42.8 | 31 | 11 | 18.2]
+      linha 173 Upsilon1Hydrae: [262° | 41' | 52.6" | 28° | 23' | 47.3"] -> [262 | 41 | 52.6 | 28 | 23 | 47.3]
+      linha 174 Alphard: [267° | 35' | 57.5" | 21° | 08' | 56.9"] -> [267 | 35 | 57.5 | 21 | 08 | 56.9]
+      linha 175 TauHydrae: [273° | 42' | 42.0" | 19° | 42' | 46.5"] -> [273 | 42 | 42.0 | 19 | 42 | 46.5]
+      linha 176 Tau2Hydrae: [275° | 32' | 54.1" | 19° | 52' | 49.8"] -> [275 | 32 | 54.1 | 19 | 52 | 49.8]
+      linha 177 ThetaHydrae: [277° | 26' | 45.5" | 14° | 34' | 28.3"] -> [277 | 26 | 45.5 | 14 | 34 | 28.3]
+      linha 178 ZetaHydrae: [279° | 17' | 17.3" | 08° | 55' | 27.5"] -> [279 | 17 | 17.3 | 08 | 55 | 27.5]
+      linha 179 RhoHydrae: [278° | 35' | 39.6" | 07° | 31' | 03.1"] -> [278 | 35 | 39.6 | 07 | 31 | 03.1]
+      linha 180 EpsilonHydrae: [279° | 00' | 19.8" | 06° | 46' | 28.8"] -> [279 | 00 | 19.8 | 06 | 46 | 28.8]
+      linha 181 DeltaHydrae: [277° | 39' | 12.8" | 04° | 54' | 48.6"] -> [277 | 39 | 12.8 | 04 | 54 | 48.6]
+      linha 182 SigmaHydrae: [275° | 25' | 11.0" | 05° | 55' | 33.9"] -> [275 | 25 | 11.0 | 05 | 55 | 33.9]
+      linha 183 EtaHydrae: [275° | 50' | 30.9" | 06° | 56' | 30.9"] -> [275 | 50 | 30.9 | 06 | 56 | 30.9]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 196 DeltaHydrae: [281° | 43' | 05.3'' | 15° | 47' | 37.1''] -> [281 | 43 | 05.3 | 15 | 47 | 37.1]
+      linha 197 SigmaHydrae: [279° | 31' | 10.2'' | 16° | 53' | 31.0''] -> [279 | 31 | 10.2 | 16 | 53 | 31.0]
+      linha 198 EtaHydrae: [279° | 59' | 17.0'' | 17° | 54' | 54.1''] -> [279 | 59 | 17.0 | 17 | 54 | 54.1]
+      linha 199 EpsilonHydrae: [283° | 16' | 46.9'' | 17° | 38' | 24.7''] -> [283 | 16 | 46.9 | 17 | 38 | 24.7]
+      linha 200 RhoHydrae: [282° | 52' | 27.4'' | 18° | 14' | 24.1''] -> [282 | 52 | 27.4 | 18 | 14 | 24.1]
+      linha 201 ZetaHydrae: [283° | 39' | 56.1'' | 19° | 48' | 15.5''] -> [283 | 39 | 56.1 | 19 | 48 | 15.5]
+      linha 202 ThetaHydrae: [281° | 56' | 34.2'' | 25° | 33' | 17.8''] -> [281 | 56 | 34.2 | 25 | 33 | 17.8]
+      linha 203 Tau^2Hydrae: [280° | 04' | 48.6'' | 30° | 56' | 00.1''] -> [280 | 04 | 48.6 | 30 | 56 | 00.1]
+      linha 204 TauHydrae: [278° | 03' | 43.9'' | 30° | 49' | 35.9''] -> [278 | 03 | 43.9 | 30 | 49 | 35.9]
+      linha 205 Alphard: [271° | 21' | 16.2'' | 32° | 18' | 27.2''] -> [271 | 21 | 16.2 | 32 | 18 | 27.2]
+      linha 206 UpsilonHydrae: [265° | 44' | 35.7'' | 39° | 30' | 39.1''] -> [265 | 44 | 35.7 | 39 | 30 | 39.1]
+      linha 207 Upsilon^2Hydrae: [269° | 00' | 24.7'' | 42° | 21' | 00.1''] -> [269 | 00 | 24.7 | 42 | 21 | 00.1]
+      linha 208 LambdaHydrae: [270° | 22' | 40.8'' | 43° | 28' | 34.3''] -> [270 | 22 | 40.8 | 43 | 28 | 34.3]
+      linha 209 MuHydrae: [265° | 10' | 16.2'' | 48° | 03' | 30.7''] -> [265 | 10 | 16.2 | 48 | 03 | 30.7]
+      linha 210 NuHydrae: [267° | 37' | 54.3'' | 53° | 31' | 18.5''] -> [267 | 37 | 54.3 | 53 | 31 | 18.5]
+      linha 211 XiHydrae: [236° | 16' | 35.8'' | 62° | 01' | 12.2''] -> [236 | 16 | 35.8 | 62 | 01 | 12.2]
+      linha 212 BetaHydrae: [277° | 58' | 04.9'' | 64° | 50' | 01.5''] -> [277 | 58 | 04.9 | 64 | 50 | 01.5]
+      linha 213 PsiHydrae: [213° | 56' | 03.3'' | 84° | 28' | 46.9''] -> [213 | 56 | 03.3 | 84 | 28 | 46.9]
+      linha 214 GammaHydrae: [189° | 58' | 39.8'' | 85° | 19' | 36.5''] -> [189 | 58 | 39.8 | 85 | 19 | 36.5]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 198 DeltaHydrae: [275 | 38 | 56.7 | -00 | 48 | 50.0] -> [275 | 38 | 56.7 | -00 | 48 | 50.0]
+      linha 199 SigmaHydrae: [273 | 29 | 53.2 | 00 | 12 | 04.7] -> [273 | 29 | 53.2 | 00 | 12 | 04.7]
+      linha 200 EtaHydrae: [273 | 54 | 34.3 | 01 | 147 | 21.3] -> [273 | 54 | 34.3 | 01 | 147 | 21.3]
+      linha 201 EpsilonHydrae: [277 | 03 | 12.9 | 01 | 06 | 10.0] -> [277 | 03 | 12.9 | 01 | 06 | 10.0]
+      linha 202 RhoHydrae: [276 | 38 | 15.2 | 01 | 40 | 55.4] -> [276 | 38 | 15.2 | 01 | 40 | 55.4]
+      linha 203 ZetaHydrae: [277 | 18 | 12.6 | 03 | 16 | 59.6] -> [277 | 18 | 12.6 | 03 | 16 | 59.6]
+      linha 204 ThetaHydrae: [275 | 25 | 00.3 | 08 | 56 | 48.4] -> [275 | 25 | 00.3 | 08 | 56 | 48.4]
+      linha 205 Tau^2Hydrae: [273 | 30 | 49.6 | 14 | 15 | 06.3] -> [273 | 30 | 49.6 | 14 | 15 | 06.3]
+      linha 206 TauHydrae: [271 | 43 | 55.3 | 14 | 05 | 21.5] -> [271 | 43 | 55.3 | 14 | 05 | 21.5]
+      linha 207 Alphard: [265 | 48 | 26.0 | 15 | 30 | 54.1] -> [265 | 48 | 26.0 | 15 | 30 | 54.1]
+      linha 208 Upsilon^2Hydrae: [263 | 58 | 18.2 | 25 | 34 | 59.1] -> [263 | 58 | 18.2 | 25 | 34 | 59.1]
+      linha 209 Upsilon^1Hydrae: [261 | 10 | 32.8 | 22 | 49 | 12.4] -> [261 | 10 | 32.8 | 22 | 49 | 12.4]
+      linha 210 LambdaHydrae: [265 | 06 | 44.8 | 26 | 41 | 28.2] -> [265 | 06 | 44.8 | 26 | 41 | 28.2]
+      linha 211 MuHydrae: [261 | 06 | 57.9 | 31 | 22 | 38.9] -> [261 | 06 | 57.9 | 31 | 22 | 38.9]
+      linha 212 NuHydrae: [263 | 15 | 01.6 | 36 | 46 | 31.1] -> [263 | 15 | 01.6 | 36 | 46 | 31.1]
+      linha 213 XiHydrae: [242 | 42 | 36.1 | 47 | 26 | 22.6] -> [242 | 42 | 36.1 | 47 | 26 | 22.6]
+      linha 214 BetaHydrae: [238 | 30 | 25.3 | 51 | 12 | 22.2] -> [238 | 30 | 25.3 | 51 | 12 | 22.2]
+      linha 215 PsiHydrae: [253 | 19 | 17.9 | 69 | 48 | 31.3] -> [253 | 19 | 17.9 | 69 | 48 | 31.3]
+      linha 216 GammaHydrae: [251 | 56 | 21.9 | 72 | 01 | 59.1] -> [251 | 56 | 21.9 | 72 | 01 | 59.1]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 158 GammaHydrae: Az(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 158 GammaHydrae: [253 | 22 | 28/07/2026 | 69 | 21 | 55.0] -> [253 | 22 | 28.7 | 69 | 21 | 55.0]
+      linha 159 PsiHydrae: Alt(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 159 PsiHydrae: [254 | 20 | 56.3 | 67 | 7 | 30/08/2026] -> [254 | 20 | 56.3 | 67 | 7 | 30.8]
+      linha 160 BetaHydrae: Alt(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 160 BetaHydrae: [239 | 16 | 59.8 | 48 | 49 | 19/07/2026] -> [239 | 16 | 59.8 | 48 | 49 | 19.7]
+      linha 161 XiHydrae: Az(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 161 XiHydrae: [243 | 5 | 29/05/2026 | 44 | 57 | 45.3] -> [243 | 5 | 29.5 | 44 | 57 | 45.3]
+      linha 162 NuHydrae: Alt(sec): célula convertida pelo Excel em data (13/05/2026) -> reconstruída como '13.5'
+      linha 162 NuHydrae: [262 | 32 | 51.2 | 34 | 1 | 13/05/2026] -> [262 | 32 | 51.2 | 34 | 1 | 13.5]
+      linha 163 MuHydrae: [260 | 25 | 35.6 | 28 | 38 | 34.8] -> [260 | 25 | 35.6 | 28 | 38 | 34.8]
+      linha 164 LambdaHydrae: Az(sec): célula convertida pelo Excel em data (09/02/2026) -> reconstruída como '9.2'
+      linha 164 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (21/03/2026) -> reconstruída como '21.3'
+      linha 164 LambdaHydrae: [264 | 17 | 09/02/2026 | 23 | 56 | 21/03/2026] -> [264 | 17 | 9.2 | 23 | 56 | 21.3]
+      linha 165 Upsilon2Hydrae: Alt(sec): célula convertida pelo Excel em data (19/06/2026) -> reconstruída como '19.6'
+      linha 165 Upsilon2Hydrae: [263 | 9 | 49.8 | 22 | 50 | 19/06/2026] -> [263 | 9 | 49.8 | 22 | 50 | 19.6]
+      linha 166 Upsilon1Hydrae: Az(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 166 Upsilon1Hydrae: [260 | 24 | 10/07/2026 | 20 | 5 | 59.8] -> [260 | 24 | 10.7 | 20 | 5 | 59.8]
+      linha 167 Alphard: [264 | 54 | 55.2 | 12 | 47 | 37.3] -> [264 | 54 | 55.2 | 12 | 47 | 37.3]
+      linha 168 TauHydrae: Az(sec): célula convertida pelo Excel em data (09/08/2026) -> reconstruída como '9.8'
+      linha 168 TauHydrae: Alt(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 168 TauHydrae: [270 | 43 | 09/08/2026 | 11 | 22 | 04/04/2026] -> [270 | 43 | 9.8 | 11 | 22 | 4.4]
+      linha 169 Tau2Hydrae: [272 | 31 | 52.3 | 11 | 31 | 57.0] -> [272 | 31 | 52.3 | 11 | 31 | 57.0]
+      linha 170 ThetaHydrae: Az(sec): célula convertida pelo Excel em data (09/05/2026) -> reconstruída como '9.5'
+      linha 170 ThetaHydrae: Alt(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 170 ThetaHydrae: [274 | 26 | 09/05/2026 | 6 | 17 | 24/06/2026] -> [274 | 26 | 9.5 | 6 | 17 | 24.6]
+      linha 171 ZetaHydrae: [276 | 20 | 37.0 | 0 | 54 | 31.2] -> [276 | 20 | 37.0 | 0 | 54 | 31.2]
+      linha 172 RhoHydrae: Az(sec): célula convertida pelo Excel em data (13/07/2026) -> reconstruída como '13.7'
+      linha 172 RhoHydrae: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 172 RhoHydrae: [275 | 41 | 13/07/2026 | -0.0 | 27 | 18/06/2026] -> [275 | 41 | 13.7 | -0.0 | 27 | 18.6]
+      linha 173 EpsilonHydrae: Az(sec): célula convertida pelo Excel em data (22/08/2026) -> reconstruída como '22.8'
+      linha 173 EpsilonHydrae: [276 | 6 | 22/08/2026 | -0.0 | 57 | 40.8] -> [276 | 6 | 22.8 | -0.0 | 57 | 40.8]
+      linha 174 DeltaHydrae: [274 | 42 | 35.9 | -3 | 18 | 33.9] -> [274 | 42 | 35.9 | -3 | 18 | 33.9]
+      linha 175 SigmaHydrae: Az(sec): célula convertida pelo Excel em data (08/04/2026) -> reconstruída como '8.4'
+      linha 175 SigmaHydrae: [272 | 33 | 08/04/2026 | -1 | 57 | 44.6] -> [272 | 33 | 8.4 | -1 | 57 | 44.6]
+      linha 176 EtaHydrae: [272 | 57 | 40 | -0.0 | 50 | 54.6] -> [272 | 57 | 40 | -0.0 | 50 | 54.6]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 400 GammaHydrae: Az(sec): célula convertida pelo Excel em data (14/04/2026) -> reconstruída como '14.4'
+      linha 400 GammaHydrae: Alt(sec): célula convertida pelo Excel em data (05/06/2026) -> reconstruída como '5.6'
+      linha 400 GammaHydrae: [254 | 21 | 14/04/2026 | 66 | 40 | 05/06/2026] -> [254 | 21 | 14.4 | 66 | 40 | 5.6]
+      linha 401 PsiHydrae: [255 | 2 | 34.0 | 64 | 24 | 59.4] -> [255 | 2 | 34.0 | 64 | 24 | 59.4]
+      linha 402 BetaHydrae: Az(sec): célula convertida pelo Excel em data (15/01/2026) -> reconstruída como '15.1'
+      linha 402 BetaHydrae: Alt(sec): célula convertida pelo Excel em data (31/01/2026) -> reconstruída como '31.1'
+      linha 402 BetaHydrae: [239 | 53 | 15/01/2026 | 46 | 23 | 31/01/2026] -> [239 | 53 | 15.1 | 46 | 23 | 31.1]
+      linha 403 XiHydrae: [243 | 20 | 55.2 | 42 | 26 | 43.5] -> [243 | 20 | 55.2 | 42 | 26 | 43.5]
+      linha 404 NuHydrae: Alt(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 404 NuHydrae: [261 | 50 | 31.4 | 31 | 13 | 16/04/2026] -> [261 | 50 | 31.4 | 31 | 13 | 16.4]
+      linha 405 MuHydrae: Alt(sec): célula convertida pelo Excel em data (14/08/2026) -> reconstruída como '14.8'
+      linha 405 MuHydrae: [259 | 43 | 34.2 | 25 | 51 | 14/08/2026] -> [259 | 43 | 34.2 | 25 | 51 | 14.8]
+      linha 406 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 406 LambdaHydrae: [263 | 27 | 39.4 | 21 | 7 | 03/07/2026] -> [263 | 27 | 39.4 | 21 | 7 | 3.7]
+      linha 407 Upsilon¹Hydrae: Az(sec): célula convertida pelo Excel em data (06/02/2026) -> reconstruída como '6.2'
+      linha 407 Upsilon¹Hydrae: [259 | 37 | 06/02/2026 | 17 | 17 | 49.9] -> [259 | 37 | 6.2 | 17 | 17 | 49.9]
+      linha 408 Alphard: Az(sec): célula convertida pelo Excel em data (14/02/2026) -> reconstruída como '14.2'
+      linha 408 Alphard: Alt(sec): célula convertida pelo Excel em data (09/01/2026) -> reconstruída como '9.1'
+      linha 408 Alphard: [264 | 1 | 14/02/2026 | 9 | 56 | 09/01/2026] -> [264 | 1 | 14.2 | 9 | 56 | 9.1]
+      linha 409 Tau¹Hydrae: Az(sec): célula convertida pelo Excel em data (04/09/2026) -> reconstruída como '4.9'
+      linha 409 Tau¹Hydrae: Alt(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 409 Tau¹Hydrae: [269 | 49 | 04/09/2026 | 8 | 29 | 19/01/2026] -> [269 | 49 | 4.9 | 8 | 29 | 19.1]
+      linha 410 Tau²Hydrae: Alt(sec): célula convertida pelo Excel em data (21/09/2026) -> reconstruída como '21.9'
+      linha 410 Tau²Hydrae: [271 | 33 | 52.5 | 8 | 39 | 21/09/2026] -> [271 | 33 | 52.5 | 8 | 39 | 21.9]
+      linha 411 ThetaHydrae: Az(sec): célula convertida pelo Excel em data (15/07/2026) -> reconstruída como '15.7'
+      linha 411 ThetaHydrae: [273 | 28 | 15/07/2026 | 3 | 21 | 44.8] -> [273 | 28 | 15.7 | 3 | 21 | 44.8]
+      linha 412 ZetaHydrae: [275 | 23 | 57.2 | -2 | 17 | 00.8] -> [275 | 23 | 57.2 | -2 | 17 | 00.8]
+      linha 413 RhoHydrae: [274 | 44 | 57.8 | -3 | 53 | 29.2] -> [274 | 44 | 57.8 | -3 | 53 | 29.2]
+      linha 414 EpsilonHydrae: Az(sec): célula convertida pelo Excel em data (20/01/2026) -> reconstruída como '20.1'
+      linha 414 EpsilonHydrae: [275 | 10 | 20/01/2026 | -4 | 27 | 59.4] -> [275 | 10 | 20.1 | -4 | 27 | 59.4]
+      linha 415 DeltaHydrae: [273 | 46 | 45.3 | -6 | 23 | 45.8] -> [273 | 46 | 45.3 | -6 | 23 | 45.8]
+      linha 416 SigmaHydrae: [271 | 36 | 38.1 | -5 | 23 | 39.1] -> [271 | 36 | 38.1 | -5 | 23 | 39.1]
+      linha 417 EtaHydrae: Az(sec): célula convertida pelo Excel em data (06/08/2026) -> reconstruída como '6.8'
+      linha 417 EtaHydrae: Alt(sec): célula convertida pelo Excel em data (15/07/2026) -> reconstruída como '15.7'
+      linha 417 EtaHydrae: [272 | 1 | 06/08/2026 | -4 | 21 | 15/07/2026] -> [272 | 1 | 6.8 | -4 | 21 | 15.7]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 157 GammaHydrae: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 157 GammaHydrae: [255 | 0 | 54.6 | 63 | 58 | 28/07/2026] -> [255 | 0 | 54.6 | 63 | 58 | 28.7]
+      linha 158 PsiHydrae: [255 | 29 | 44.5 | 61 | 42 | 59.0] -> [255 | 29 | 44.5 | 61 | 42 | 59.0]
+      linha 159 BetaHydrae: [240 | 20 | 35.5 | 43 | 58 | 49.1] -> [240 | 20 | 35.5 | 43 | 58 | 49.1]
+      linha 160 XiHydrae: [243 | 29 | 48.4 | 39 | 57 | 35.8] -> [243 | 29 | 48.4 | 39 | 57 | 35.8]
+      linha 161 NuHydrae: [261 | 7 | 51.9 | 28 | 28 | 52.9] -> [261 | 7 | 51.9 | 28 | 28 | 52.9]
+      linha 162 MuHydrae: Alt(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 162 MuHydrae: [259 | 0 | 45.4 | 23 | 8 | 21/08/2026] -> [259 | 0 | 45.4 | 23 | 8 | 21.8]
+      linha 163 LambdaHydrae: Az(sec): célula convertida pelo Excel em data (01/04/2026) -> reconstruída como '1.4'
+      linha 163 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (09/08/2026) -> reconstruída como '9.8'
+      linha 163 LambdaHydrae: [262 | 38 | 01/04/2026 | 18 | 23 | 09/08/2026] -> [262 | 38 | 1.4 | 18 | 23 | 9.8]
+      linha 164 Upsilon2Hydrae: Az(sec): célula convertida pelo Excel em data (08/07/2026) -> reconstruída como '8.7'
+      linha 164 Upsilon2Hydrae: Alt(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 164 Upsilon2Hydrae: [258 | 49 | 08/07/2026 | 14 | 36 | 25/07/2026] -> [258 | 49 | 8.7 | 14 | 36 | 25.7]
+      linha 165 Upsilon1Hydrae: Az(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 165 Upsilon1Hydrae: [260 | 24 | 10/07/2026 | 20 | 5 | 59.8] -> [260 | 24 | 10.7 | 20 | 5 | 59.8]
+      linha 166 Alphard: Az(sec): célula convertida pelo Excel em data (08/02/2026) -> reconstruída como '8.2'
+      linha 166 Alphard: Alt(sec): célula convertida pelo Excel em data (12/07/2026) -> reconstruída como '12.7'
+      linha 166 Alphard: [263 | 7 | 08/02/2026 | 7 | 16 | 12/07/2026] -> [263 | 7 | 8.2 | 7 | 16 | 12.7]
+      linha 167 TauHydrae: Az(sec): célula convertida pelo Excel em data (23/05/2026) -> reconstruída como '23.5'
+      linha 167 TauHydrae: [268 | 52 | 23/05/2026 | 5 | 49 | 47.1] -> [268 | 52 | 23.5 | 5 | 49 | 47.1]
+      linha 168 Tau2Hydrae: [270 | 36 | 32.4 | 5 | 59 | 39.4] -> [270 | 36 | 32.4 | 5 | 59 | 39.4]
+      linha 169 ThetaHydrae: Az(sec): célula convertida pelo Excel em data (01/09/2026) -> reconstruída como '1.9'
+      linha 169 ThetaHydrae: [272 | 31 | 01/09/2026 | 0 | 57 | 43.9] -> [272 | 31 | 1.9 | 0 | 57 | 43.9]
+      linha 170 ZetaHydrae: Alt(sec): célula convertida pelo Excel em data (25/08/2026) -> reconstruída como '25.8'
+      linha 170 ZetaHydrae: [274 | 27 | 57.2 | -5 | 4 | 25/08/2026] -> [274 | 27 | 57.2 | -5 | 4 | 25.8]
+      linha 171 RhoHydrae: Az(sec): célula convertida pelo Excel em data (11/08/2026) -> reconstruída como '11.8'
+      linha 171 RhoHydrae: Alt(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 171 RhoHydrae: [273 | 49 | 11/08/2026 | -6 | 41 | 03/04/2026] -> [273 | 49 | 11.8 | -6 | 41 | 3.4]
+      linha 172 EpsilonHydrae: Alt(sec): célula convertida pelo Excel em data (27/07/2026) -> reconstruída como '27.7'
+      linha 172 EpsilonHydrae: [274 | 14 | 49.3 | -7 | 15 | 27/07/2026] -> [274 | 14 | 49.3 | -7 | 15 | 27.7]
+      linha 173 DeltaHydrae: Az(sec): célula convertida pelo Excel em data (09/04/2026) -> reconstruída como '9.4'
+      linha 173 DeltaHydrae: Alt(sec): célula convertida pelo Excel em data (31/01/2026) -> reconstruída como '31.1'
+      linha 173 DeltaHydrae: [272 | 51 | 09/04/2026 | -9 | 11 | 31/01/2026] -> [272 | 51 | 9.4 | -9 | 11 | 31.1]
+      linha 174 SigmaHydrae: Az(sec): célula convertida pelo Excel em data (06/03/2026) -> reconstruída como '6.3'
+      linha 174 SigmaHydrae: [270 | 40 | 06/03/2026 | -8 | 11 | 39.4] -> [270 | 40 | 6.3 | -8 | 11 | 39.4]
+      linha 175 EtaHydrae: Alt(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 175 EtaHydrae: [271 | 4 | 38.5 | -7 | 9 | 14/03/2026] -> [271 | 4 | 38.5 | -7 | 9 | 14.3]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 157 GammaHydrae: [255 | 26 | 41.6 | 61 | 16 | 2.0] -> [255 | 26 | 41.6 | 61 | 16 | 2.0]
+      linha 158 PsiHydrae: Az(sec): célula convertida pelo Excel em data (05/03/2026) -> reconstruída como '5.3'
+      linha 158 PsiHydrae: Alt(sec): célula convertida pelo Excel em data (14/09/2026) -> reconstruída como '14.9'
+      linha 158 PsiHydrae: [255 | 46 | 05/03/2026 | 59 | 0 | 14/09/2026] -> [255 | 46 | 5.3 | 59 | 0 | 14.9]
+      linha 159 BetaHydrae: Az(sec): célula convertida pelo Excel em data (08/06/2026) -> reconstruída como '8.6'
+      linha 159 BetaHydrae: [240 | 40 | 08/06/2026 | 41 | 32 | 37.8] -> [240 | 40 | 8.6 | 41 | 32 | 37.8]
+      linha 160 XiHydrae: Alt(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 160 XiHydrae: [243 | 32 | 53.3 | 57 | 27 | 16/09/2026] -> [243 | 32 | 53.3 | 57 | 27 | 16.9]
+      linha 161 NuHydrae: Alt(sec): célula convertida pelo Excel em data (14/08/2026) -> reconstruída como '14.8'
+      linha 161 NuHydrae: [260 | 24 | 42.8 | 25 | 43 | 14/08/2026] -> [260 | 24 | 42.8 | 25 | 43 | 14.8]
+      linha 162 MuHydrae: [258 | 17 | 00.9 | 20 | 23 | 57.1] -> [258 | 17 | 00.9 | 20 | 23 | 57.1]
+      linha 163 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (12/08/2026) -> reconstruída como '12.8'
+      linha 163 LambdaHydrae: [261 | 48 | 2.0 | 15 | 37 | 12/08/2026] -> [261 | 48 | 2.0 | 15 | 37 | 12.8]
+      linha 164 Upsilon1Hydrae: Az(sec): célula convertida pelo Excel em data (07/03/2026) -> reconstruída como '7.3'
+      linha 164 Upsilon1Hydrae: [258 | 0 | 07/03/2026 | 11 | 52 | 39.5] -> [258 | 0 | 7.3 | 11 | 52 | 39.5]
+      linha 165 Alphard: Az(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 165 Alphard: [262 | 12 | 22/06/2026 | 4 | 32 | 54.5] -> [262 | 12 | 22.6 | 4 | 32 | 54.5]
+      linha 166 TauHydrae: [267 | 55 | 48.9 | 3 | 6 | 56.5] -> [267 | 55 | 48.9 | 3 | 6 | 56.5]
+      linha 167 Tau2Hydrae: Alt(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 167 Tau2Hydrae: [269 | 39 | 34.8 | 3 | 16 | 24/08/2026] -> [269 | 39 | 34.8 | 3 | 16 | 24.8]
+      linha 168 ThetaHydrae: Az(sec): célula convertida pelo Excel em data (11/04/2026) -> reconstruída como '11.4'
+      linha 168 ThetaHydrae: [271 | 34 | 11/04/2026 | -1 | 31 | 41.2] -> [271 | 34 | 11.4 | -1 | 31 | 41.2]
+      linha 169 ZetaHydrae: Az(sec): célula convertida pelo Excel em data (21/02/2026) -> reconstruída como '21.2'
+      linha 169 ZetaHydrae: Alt(sec): célula convertida pelo Excel em data (03/05/2026) -> reconstruída como '3.5'
+      linha 169 ZetaHydrae: [273 | 32 | 21/02/2026 | -7 | 52 | 03/05/2026] -> [273 | 32 | 21.2 | -7 | 52 | 3.5]
+      linha 170 RhoHydrae: [272 | 53 | 39.9 | -9 | 28 | 48.3] -> [272 | 53 | 39.9 | -9 | 28 | 48.3]
+      linha 171 EpsilonHydrae: [273 | 19 | 34.9 | -10 | 3 | 8.0] -> [273 | 19 | 34.9 | -10 | 3 | 8.0]
+      linha 172 DeltaHydrae: Alt(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 172 DeltaHydrae: [271 | 55 | 32.3 | -11 | 59 | 24/06/2026] -> [271 | 55 | 32.3 | -11 | 59 | 24.6]
+      linha 173 SigmaHydrae: Az(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 173 SigmaHydrae: [269 | 43 | 16/04/2026 | -10 | 59 | 41.6] -> [269 | 43 | 16.4 | -10 | 59 | 41.6]
+      linha 174 EtaHydrae: [270 | 7 | 58.8 | -9 | 57 | 16.0] -> [270 | 7 | 58.8 | -9 | 57 | 16.0]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 318 GammaHydrae: [255 | 42 | 0.6 | 58 | 32 | 44.0] -> [255 | 42 | 0.6 | 58 | 32 | 44.0]
+      linha 319 PsiHydrae: [255 | 54 | 3.7 | 56 | 16 | 42.5] -> [255 | 54 | 3.7 | 56 | 16 | 42.5]
+      linha 320 BetaHydrae: [240 | 52 | 48.9 | 39 | 4 | 50.6] -> [240 | 52 | 48.9 | 39 | 4 | 50.6]
+      linha 321 XiHydrae: [243 | 30 | 44.8 | 34 | 55 | 33.1] -> [243 | 30 | 44.8 | 34 | 55 | 33.1]
+      linha 322 NuHydrae: [259 | 40 | 54.2 | 22 | 55 | 41.5] -> [259 | 40 | 54.2 | 22 | 55 | 41.5]
+      linha 323 MuHydrae: Az(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 323 MuHydrae: [257 | 32 | 11/07/2026 | 17 | 37 | 0.5] -> [257 | 32 | 11.7 | 17 | 37 | 0.5]
+      linha 324 LambdaHydrae: [260 | 57 | 28.0 | 12 | 47 | 36.7] -> [260 | 57 | 28.0 | 12 | 47 | 36.7]
+      linha 325 Upsilon2Hydrae: [ |  |  |  |  | ] -> [-90 | -90 | -90 | -90 | -90 | -90]
+      linha 326 Upsilon1Hydrae: [257 | 9 | 50.8 | 9 | 4 | 1.3] -> [257 | 9 | 50.8 | 9 | 4 | 1.3]
+      linha 327 Alphard: Alt(sec): célula convertida pelo Excel em data (12/01/2026) -> reconstruída como '12.1'
+      linha 327 Alphard: [261 | 16 | 42.4 | 1 | 36 | 12/01/2026] -> [261 | 16 | 42.4 | 1 | 36 | 12.1]
+      linha 328 Tau¹Hydrae: Az(sec): célula convertida pelo Excel em data (04/06/2026) -> reconstruída como '4.6'
+      linha 328 Tau¹Hydrae: Alt(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 328 Tau¹Hydrae: [266 | 59 | 04/06/2026 | 0 | 5 | 26/04/2026] -> [266 | 59 | 4.6 | 0 | 5 | 26.4]
+      linha 329 Tau2Hydrae: Alt(sec): célula convertida pelo Excel em data (17/05/2026) -> reconstruída como '17.5'
+      linha 329 Tau2Hydrae: [268 | 42 | 43.0 | 0 | 15 | 17/05/2026] -> [268 | 42 | 43.0 | 0 | 15 | 17.5]
+      linha 330 ThetaHydrae: Az(sec): célula convertida pelo Excel em data (27/07/2026) -> reconstruída como '27.7'
+      linha 330 ThetaHydrae: [270 | 37 | 27/07/2026 | -5 | 2 | 0.2] -> [270 | 37 | 27.7 | -5 | 2 | 0.2]
+      linha 331 ZetaHydrae: [272 | 36 | 53.6 | -10 | 39 | 51.1] -> [272 | 36 | 53.6 | -10 | 39 | 51.1]
+      linha 332 RhoHydrae: [271 | 58 | 6.2 | -12 | 16 | 41.4] -> [271 | 58 | 6.2 | -12 | 16 | 41.4]
+      linha 333 EpsilonHydrae: Az(sec): célula convertida pelo Excel em data (21/01/2026) -> reconstruída como '21.1'
+      linha 333 EpsilonHydrae: [272 | 24 | 21/01/2026 | -12 | 50 | 57.5] -> [272 | 24 | 21.1 | -12 | 50 | 57.5]
+      linha 334 DeltaHydrae: Alt(sec): célula convertida pelo Excel em data (23/05/2026) -> reconstruída como '23.5'
+      linha 334 DeltaHydrae: [270 | 59 | 37.5 | -14 | 47 | 23/05/2026] -> [270 | 59 | 37.5 | -14 | 47 | 23.5]
+      linha 335 SigmaHydrae: [268 | 45 | 51.2 | -13 | 47 | 42.9] -> [268 | 45 | 51.2 | -13 | 47 | 42.9]
+      linha 336 EtaHydrae: [269 | 10 | 50.8 | -12 | 45 | 18.0] -> [269 | 10 | 50.8 | -12 | 45 | 18.0]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 219 DeltaHydrae: [270 | 03 | 08.3 | -17 | 35 | 25.1] -> [270 | 03 | 08.3 | -17 | 35 | 25.1]
+      linha 220 SigmaHydrae: [267 | 47 | 33.0 | -16 | 35 | 40.4] -> [267 | 47 | 33.0 | -16 | 35 | 40.4]
+      linha 221 EtaHydrae: [268 | 12 | 57.1 | -15 | 33 | 17.5] -> [268 | 12 | 57.1 | -15 | 33 | 17.5]
+      linha 222 EpsilonHydrae: [271 | 28 | 52.0 | -15 | 38 | 53.8] -> [271 | 28 | 52.0 | -15 | 38 | 53.8]
+      linha 223 RhoHydrae: [271 | 02 | 14.6 | -15 | 04 | 40.0] -> [271 | 02 | 14.6 | -15 | 04 | 40.0]
+      linha 224 ZetaHydrae: [271 | 41 | 18.5 | -13 | 27 | 46.1] -> [271 | 41 | 18.5 | -13 | 27 | 46.1]
+      linha 225 ThetaHydrae: [269 | 40 | 34.7 | -07 | 50 | 02.4] -> [269 | 40 | 34.7 | -07 | 50 | 02.4]
+      linha 226 Tau^2Hydrae: [267 | 45 | 40.9 | -01 | 57 | 45.5] -> [267 | 45 | 40.9 | -01 | 57 | 45.5]
+      linha 227 TauHydrae: [266 | 01 | 54.7 | -02 | 09 | 45.2] -> [266 | 01 | 54.7 | -02 | 09 | 45.2]
+      linha 228 Alphard: [260 | 19 | 52.7 | -00 | 34 | 12.7] -> [260 | 19 | 52.7 | -00 | 34 | 12.7]
+      linha 229 Upsilon^1Hydrae: [256 | 18 | 08.0 | 06 | 27 | 31.1] -> [256 | 18 | 08.0 | 06 | 27 | 31.1]
+      linha 230 LambdaHydrae: [260 | 06 | 07.0 | 10 | 06 | 35.9] -> [260 | 06 | 07.0 | 10 | 06 | 35.9]
+      linha 231 MuHydrae: [256 | 46 | 09.4 | 14 | 56 | 25.5] -> [256 | 46 | 09.4 | 14 | 56 | 25.5]
+      linha 232 NuHydrae: [258 | 56 | 17.1 | 20 | 12 | 57.1] -> [258 | 56 | 17.1 | 20 | 12 | 57.1]
+      linha 233 XiHydrae: [243 | 23 | 51.5 | 32 | 26 | 36.5] -> [243 | 23 | 51.5 | 32 | 26 | 36.5]
+      linha 234 BetaHydrae: [240 | 59 | 21.0 | 36 | 39 | 08.6] -> [240 | 59 | 21.0 | 36 | 39 | 08.6]
+      linha 235 PsiHydrae: [255 | 55 | 23.1 | 53 | 34 | 22.1] -> [255 | 55 | 23.1 | 53 | 34 | 22.1]
+      linha 236 GammaHydrae: [255 | 49 | 12.0 | 55 | 50 | 27.0] -> [255 | 49 | 12.0 | 55 | 50 | 27.0]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 153 GammaHydrae: [255 | 49 | 54.5 | 53 | 7 | 38.9] -> [255 | 49 | 54.5 | 53 | 7 | 38.9]
+      linha 154 PsiHydrae: Az(sec): célula convertida pelo Excel em data (17/01/2026) -> reconstruída como '17.1'
+      linha 154 PsiHydrae: [255 | 51 | 17/01/2026 | 50 | 51 | 32.1] -> [255 | 51 | 17.1 | 50 | 51 | 32.1]
+      linha 155 BetaHydrae: Alt(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 155 BetaHydrae: [241 | 0 | 21.0 | 34 | 12 | 24/08/2026] -> [241 | 0 | 21.0 | 34 | 12 | 24.8]
+      linha 156 XiHydrae: [243 | 12 | 36.2 | 29 | 56 | 46.7] -> [243 | 12 | 36.2 | 29 | 56 | 46.7]
+      linha 157 NuHydrae: [258 | 10 | 42.9 | 17 | 28 | 56.5] -> [258 | 10 | 42.9 | 17 | 28 | 56.5]
+      linha 158 MuHydrae: [255 | 58 | 45.2 | 12 | 14 | 15.0] -> [255 | 58 | 45.2 | 12 | 14 | 15.0]
+      linha 159 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (31/07/2026) -> reconstruída como '31.7'
+      linha 159 LambdaHydrae: [259 | 13 | 46.6 | 7 | 23 | 31/07/2026] -> [259 | 13 | 46.6 | 7 | 23 | 31.7]
+      linha 160 Upsilon1Hydrae: Alt(sec): célula convertida pelo Excel em data (21/02/2026) -> reconstruída como '21.2'
+      linha 160 Upsilon1Hydrae: [255 | 24 | 47.2 | 3 | 49 | 21/02/2026] -> [255 | 24 | 47.2 | 3 | 49 | 21.2]
+      linha 161 Alphard: Alt(sec): célula convertida pelo Excel em data (02/07/2026) -> reconstruída como '2.7'
+      linha 161 Alphard: [259 | 21 | 31.2 | -3 | 43 | 02/07/2026] -> [259 | 21 | 31.2 | -3 | 43 | 2.7]
+      linha 162 TauHydrae: Az(sec): célula convertida pelo Excel em data (02/08/2026) -> reconstruída como '2.8'
+      linha 162 TauHydrae: [265 | 4 | 02/08/2026 | -5 | 29 | 49.2] -> [265 | 4 | 2.8 | -5 | 29 | 49.2]
+      linha 163 Tau2Hydrae: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 163 Tau2Hydrae: [266 | 48 | 12/02/2026 | -5 | 20 | 31.0] -> [266 | 48 | 12.2 | -5 | 20 | 31.0]
+      linha 164 ThetaHydrae: Alt(sec): célula convertida pelo Excel em data (03/06/2026) -> reconstruída como '3.6'
+      linha 164 ThetaHydrae: [268 | 43 | 16.0 | -10 | 38 | 03/06/2026] -> [268 | 43 | 16.0 | -10 | 38 | 3.6]
+      linha 165 ZetaHydrae: Az(sec): célula convertida pelo Excel em data (19/08/2026) -> reconstruída como '19.8'
+      linha 165 ZetaHydrae: [270 | 45 | 19/08/2026 | -16 | 15 | 46.0] -> [270 | 45 | 19.8 | -16 | 15 | 46.0]
+      linha 166 RhoHydrae: [270 | 5 | 48.4 | -17 | 52 | 41.7] -> [270 | 5 | 48.4 | -17 | 52 | 41.7]
+      linha 167 EpsilonHydrae: [270 | 32 | 51.0 | -18 | 26 | 54.3] -> [270 | 32 | 51.0 | -18 | 26 | 54.3]
+      linha 168 DeltaHydrae: Alt(sec): célula convertida pelo Excel em data (26/09/2026) -> reconstruída como '26.9'
+      linha 168 DeltaHydrae: [269 | 5 | 46.8 | -20 | 23 | 26/09/2026] -> [269 | 5 | 46.8 | -20 | 23 | 26.9]
+      linha 169 SigmaHydrae: Az(sec): célula convertida pelo Excel em data (02/09/2026) -> reconstruída como '2.9'
+      linha 169 SigmaHydrae: Alt(sec): célula convertida pelo Excel em data (31/03/2026) -> reconstruída como '31.3'
+      linha 169 SigmaHydrae: [266 | 48 | 02/09/2026 | -19 | 23 | 31/03/2026] -> [266 | 48 | 2.9 | -19 | 23 | 31.3]
+      linha 170 EtaHydrae: Alt(sec): célula convertida pelo Excel em data (11/06/2026) -> reconstruída como '11.6'
+      linha 170 EtaHydrae: [267 | 13 | 59.3 | -18 | 21 | 11/06/2026] -> [267 | 13 | 59.3 | -18 | 21 | 11.6]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 153 GammaHydrae: Az(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 153 GammaHydrae: [255 | 45 | 19/01/2026 | 50 | 24 | 48.4] -> [255 | 45 | 19.1 | 50 | 24 | 48.4]
+      linha 154 PsiHydrae: [255 | 42 | 40.1 | 48 | 8 | 42.3] -> [255 | 42 | 40.1 | 48 | 8 | 42.3]
+      linha 155 BetaHydrae: Az(sec): célula convertida pelo Excel em data (18/01/2026) -> reconstruída como '18.1'
+      linha 155 BetaHydrae: [240 | 56 | 18/01/2026 | 31 | 45 | 35.8] -> [240 | 56 | 18.1 | 31 | 45 | 35.8]
+      linha 156 XiHydrae: Az(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 156 XiHydrae: Alt(sec): célula convertida pelo Excel em data (06/01/2026) -> reconstruída como '6.1'
+      linha 156 XiHydrae: [242 | 57 | 16/09/2026 | 27 | 27 | 06/01/2026] -> [242 | 57 | 16.9 | 27 | 27 | 6.1]
+      linha 157 NuHydrae: Alt(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 157 NuHydrae: [257 | 4 | 00.9 | 14 | 45 | 15/02/2026] -> [257 | 4 | 00.9 | 14 | 45 | 15.2]
+      linha 158 MuHydrae: [255 | 9 | 49.3 | 9 | 32 | 37.9] -> [255 | 9 | 49.3 | 9 | 32 | 37.9]
+      linha 159 LambdaHydrae: Az(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 159 LambdaHydrae: [258 | 20 | 13/08/2026 | 4 | 41 | 48.3] -> [258 | 20 | 13.8 | 4 | 41 | 48.3]
+      linha 160 Upsilon2Hydrae: Alt(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 160 Upsilon2Hydrae: [257 | 17 | 38.4 | 3 | 41 | 13/01/2026] -> [257 | 17 | 38.4 | 3 | 41 | 13.1]
+      linha 161 Upsilon1Hydrae: [254 | 29 | 35.6 | 1 | 16 | 46.8] -> [254 | 29 | 35.6 | 1 | 16 | 46.8]
+      linha 162 Alphard: [258 | 21 | 42.2 | -6 | 39 | 57.7] -> [258 | 21 | 42.2 | -6 | 39 | 57.7]
+      linha 163 TauHydrae: Alt(sec): célula convertida pelo Excel em data (06/03/2026) -> reconstruída como '6.3'
+      linha 163 TauHydrae: [264 | 5 | 12.0 | -8 | 17 | 06/03/2026] -> [264 | 5 | 12.0 | -8 | 17 | 6.3]
+      linha 164 Tau2Hydrae: Alt(sec): célula convertida pelo Excel em data (12/05/2026) -> reconstruída como '12.5'
+      linha 164 Tau2Hydrae: [265 | 50 | 00.0 | -8 | 8 | 12/05/2026] -> [265 | 50 | 00.0 | -8 | 8 | 12.5]
+      linha 165 ThetaHydrae: Az(sec): célula convertida pelo Excel em data (14/02/2026) -> reconstruída como '14.2'
+      linha 165 ThetaHydrae: Alt(sec): célula convertida pelo Excel em data (01/01/2026) -> reconstruída como '1.1'
+      linha 165 ThetaHydrae: [267 | 45 | 14/02/2026 | -13 | 26 | 01/01/2026] -> [267 | 45 | 14.2 | -13 | 26 | 1.1]
+      linha 166 ZetaHydrae: [269 | 48 | 40.0 | -19 | 3 | 48.0] -> [269 | 48 | 40.0 | -19 | 3 | 48.0]
+      linha 167 RhoHydrae: [269 | 8 | 29.2 | -20 | 40 | 43.5] -> [269 | 8 | 29.2 | -20 | 40 | 43.5]
+      linha 168 EpsilonHydrae: [269 | 36 | 00.0 | -21 | 14 | 56.4] -> [269 | 36 | 00.0 | -21 | 14 | 56.4]
+      linha 169 DeltaHydrae: Az(sec): célula convertida pelo Excel em data (13/02/2026) -> reconstruída como '13.2'
+      linha 169 DeltaHydrae: [268 | 7 | 13/02/2026 | -23 | 11 | 26.0] -> [268 | 7 | 13.2 | -23 | 11 | 26.0]
+      linha 170 SigmaHydrae: Alt(sec): célula convertida pelo Excel em data (12/03/2026) -> reconstruída como '12.3'
+      linha 170 SigmaHydrae: [265 | 46 | 59.6 | -22 | 11 | 12/03/2026] -> [265 | 46 | 59.6 | -22 | 11 | 12.3]
+      linha 171 EtaHydrae: [266 | 13 | 37.2 | -21 | 8 | 57.3] -> [266 | 13 | 37.2 | -21 | 8 | 57.3]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 219 DeltaHydrae: [267 | 07 | 05.7 | -25 | 59 | 19.2] -> [267 | 07 | 05.7 | -25 | 59 | 19.2]
+      linha 220 SigmaHydrae: [264 | 44 | 00.0 | -24 | 58 | 39.7] -> [264 | 44 | 00.0 | -24 | 58 | 39.7]
+      linha 221 EtaHydrae: [265 | 11 | 28.2 | -23 | 56 | 31.1] -> [265 | 11 | 28.2 | -23 | 56 | 31.1]
+      linha 222 EpsilonHydrae: [268 | 37 | 59.3 | -24 | 02 | 57.1] -> [268 | 37 | 59.3 | -24 | 02 | 57.1]
+      linha 223 RhoHydrae: [268 | 09 | 57.3 | -23 | 28 | 42.7] -> [268 | 09 | 57.3 | -23 | 28 | 42.7]
+      linha 224 ZetaHydrae: [268 | 51 | 00.2 | -21 | 51 | 49.3] -> [268 | 51 | 00.2 | -21 | 51 | 49.3]
+      linha 225 ThetaHydrae: [266 | 46 | 10.8 | -16 | 13 | 51.7] -> [266 | 46 | 10.8 | -16 | 13 | 51.7]
+      linha 226 Tau^2Hydrae: [264 | 50 | 46.6 | -10 | 55 | 41.4] -> [264 | 50 | 46.6 | -10 | 55 | 41.4]
+      linha 227 TauHydrae: [263 | 05 | 04.2 | -11 | 04 | 05.4] -> [263 | 05 | 04.2 | -11 | 04 | 05.4]
+      linha 228 Alphard: [257 | 19 | 46.8 | -09 | 24 | 14.1] -> [257 | 19 | 46.8 | -09 | 24 | 14.1]
+      linha 229 Upsilon^1Hydrae: [253 | 32 | 19.3 | -01 | 07 | 14.4] -> [253 | 32 | 19.3 | -01 | 07 | 14.4]
+      linha 230 LambdaHydrae: [257 | 25 | 14.9 | 02 | 03 | 57.7] -> [257 | 25 | 14.9 | 02 | 03 | 57.7]
+      linha 231 MuHydrae: [254 | 19 | 11.4 | 06 | 51 | 41.4] -> [254 | 19 | 11.4 | 06 | 51 | 41.4]
+      linha 232 NuHydrae: [256 | 36 | 02.7 | 12 | 01 | 53.9] -> [256 | 36 | 02.7 | 12 | 01 | 53.9]
+      linha 233 XiHydrae: [242 | 38 | 07.4 | 24 | 57 | 39.3] -> [242 | 38 | 07.4 | 24 | 57 | 39.3]
+      linha 234 BetaHydrae: [240 | 47 | 35.8 | 29 | 18 | 47.8] -> [240 | 47 | 35.8 | 29 | 18 | 47.8]
+      linha 235 PsiHydrae: [255 | 30 | 11.4 | 45 | 25 | 55.4] -> [255 | 30 | 11.4 | 45 | 25 | 55.4]
+      linha 236 GammaHydrae: [255 | 36 | 17.1 | 47 | 41 | 58.4] -> [255 | 36 | 17.1 | 47 | 41 | 58.4]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 153 GammaHydrae: Az(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 153 GammaHydrae: Alt(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 153 GammaHydrae: [225 | 23 | 26/07/2026 | 44 | 59 | 26/07/2026] -> [225 | 23 | 26.7 | 44 | 59 | 26.7]
+      linha 154 PsiHydrae: Az(sec): célula convertida pelo Excel em data (20/04/2026) -> reconstruída como '20.4'
+      linha 154 PsiHydrae: [255 | 14 | 20/04/2026 | 42 | 43 | 30.2] -> [255 | 14 | 20.4 | 42 | 43 | 30.2]
+      linha 155 BetaHydrae: [240 | 34 | 32.7 | 26 | 52 | 36.2] -> [240 | 34 | 32.7 | 26 | 52 | 36.2]
+      linha 156 XiHydrae: Az(sec): célula convertida pelo Excel em data (18/03/2026) -> reconstruída como '18.3'
+      linha 156 XiHydrae: Alt(sec): célula convertida pelo Excel em data (06/04/2026) -> reconstruída como '6.4'
+      linha 156 XiHydrae: [242 | 15 | 18/03/2026 | 22 | 29 | 06/04/2026] -> [242 | 15 | 18.3 | 22 | 29 | 6.4]
+      linha 157 NuHydrae: [255 | 46 | 37.6 | 9 | 20 | 18.0] -> [255 | 46 | 37.6 | 9 | 20 | 18.0]
+      linha 158 MuHydrae: Alt(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 158 MuHydrae: [253 | 26 | 40.4 | 4 | 14 | 24/06/2026] -> [253 | 26 | 40.4 | 4 | 14 | 24.6]
+      linha 159 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (26/05/2026) -> reconstruída como '26.5'
+      linha 159 LambdaHydrae: [256 | 28 | 36.1 | -0.0 | 19 | 26/05/2026] -> [256 | 28 | 36.1 | -0.0 | 19 | 26.5]
+      linha 160 Upsilon1Hydrae: Alt(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 160 Upsilon1Hydrae: [252 | 32 | 47.3 | -4 | 22 | 03/07/2026] -> [252 | 32 | 47.3 | -4 | 22 | 3.7]
+      linha 161 Alphard: [256 | 15 | 32.9 | -12 | 7 | 49.8] -> [256 | 15 | 32.9 | -12 | 7 | 49.8]
+      linha 162 TauHydrae: Az(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 162 TauHydrae: [262 | 3 | 20/03/2026 | -13 | 50 | 43.0] -> [262 | 3 | 20.3 | -13 | 50 | 43.0]
+      linha 163 Tau2Hydrae: Az(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 163 Tau2Hydrae: [263 | 50 | 13/06/2026 | -13 | 42 | 54.5] -> [263 | 50 | 13.6 | -13 | 42 | 54.5]
+      linha 164 ThetaHydrae: [265 | 45 | 46.3 | -19 | 1 | 32.3] -> [265 | 45 | 46.3 | -19 | 1 | 32.3]
+      linha 165 ZetaHydrae: [267 | 52 | 0.1 | -24 | 39 | 47.1] -> [267 | 52 | 0.1 | -24 | 39 | 47.1]
+      linha 166 RhoHydrae: [267 | 9 | 50.9 | -26 | 16 | 36.3] -> [267 | 9 | 50.9 | -26 | 16 | 36.3]
+      linha 167 EpsilonHydrae: Az(sec): célula convertida pelo Excel em data (27/04/2026) -> reconstruída como '27.4'
+      linha 167 EpsilonHydrae: [267 | 38 | 27/04/2026 | -26 | 50 | 53.7] -> [267 | 38 | 27.4 | -26 | 50 | 53.7]
+      linha 168 DeltaHydrae: Alt(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 168 DeltaHydrae: [266 | 5 | 0.1 | -28 | 47 | 03/04/2026] -> [266 | 5 | 0.1 | -28 | 47 | 3.4]
+      linha 169 SigmaHydrae: [263 | 38 | 38.0 | -27 | 45 | 49.9] -> [263 | 38 | 38.0 | -27 | 45 | 49.9]
+      linha 170 EtaHydrae: Az(sec): célula convertida pelo Excel em data (07/06/2026) -> reconstruída como '7.6'
+      linha 170 EtaHydrae: [264 | 7 | 07/06/2026 | -26 | 43 | 49.2] -> [264 | 7 | 7.6 | -26 | 43 | 49.2]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 440 GammaHydrae: Az(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 440 GammaHydrae: [255 | 7 | 16/04/2026 | 42 | 15 | 56.8] -> [255 | 7 | 16.4 | 42 | 15 | 56.8]
+      linha 441 PsiHydrae: Az(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 441 PsiHydrae: [254 | 55 | 29/04/2026 | 40 | 0 | 03.40] -> [254 | 55 | 29.4 | 40 | 0 | 03.40]
+      linha 442 BetaHydrae: Az(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 442 BetaHydrae: Alt(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 442 BetaHydrae: [240 | 17 | 23/09/2026 | 24 | 24 | 30/06/2026] -> [240 | 17 | 23.9 | 24 | 24 | 30.6]
+      linha 443 XiHydrae: Alt(sec): célula convertida pelo Excel em data (19/09/2026) -> reconstruída como '19.9'
+      linha 443 XiHydrae: [241 | 48 | 57.5 | 19 | 58 | 19/09/2026] -> [241 | 48 | 57.5 | 19 | 58 | 19.9]
+      linha 444 NuHydrae: [254 | 55 | 35.2 | 6 | 32 | 06.60] -> [254 | 55 | 35.2 | 6 | 32 | 06.60]
+      linha 445 MuHydrae: [252 | 32 | 04.90 | 1 | 22 | 51.6] -> [252 | 32 | 04.90 | 1 | 22 | 51.6]
+      linha 446 LambdaHydrae: Alt(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 446 LambdaHydrae: [255 | 30 | 02.40 | -3 | 39 | 19/07/2026] -> [255 | 30 | 02.40 | -3 | 39 | 19.7]
+      linha 447 Upsilon2Hydrae: Az(sec): célula convertida pelo Excel em data (18/08/2026) -> reconstruída como '18.8'
+      linha 447 Upsilon2Hydrae: [254 | 22 | 18/08/2026 | -4 | 39 | 35.7] -> [254 | 22 | 18.8 | -4 | 39 | 35.7]
+      linha 448 Upsilon1Hydrae: [251 | 30 | 32.9 | -7 | 6 | 53.4] -> [251 | 30 | 32.9 | -7 | 6 | 53.4]
+      linha 449 Alphard: [255 | 8 | 39.9 | -14 | 50 | 39.8] -> [255 | 8 | 39.9 | -14 | 50 | 39.8]
+      linha 450 TauHydrae: [260 | 59 | 39.9 | -16 | 36 | 55.0] -> [260 | 59 | 39.9 | -16 | 36 | 55.0]
+      linha 451 Tau2Hydrae: Az(sec): célula convertida pelo Excel em data (01/10/2026) -> reconstruída como '1.1'
+      linha 451 Tau2Hydrae: [262 | 48 | 01/10/2026 | -16 | 29 | 48.1] -> [262 | 48 | 1.1 | -16 | 29 | 48.1]
+      linha 452 ThetaHydrae: [264 | 43 | 39.3 | -21 | 48 | 59.7] -> [264 | 43 | 39.3 | -21 | 48 | 59.7]
+      linha 453 ZetaHydrae: Az(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 453 ZetaHydrae: [266 | 51 | 17/02/2026 | -27 | 27 | 38.3] -> [266 | 51 | 17.2 | -27 | 27 | 38.3]
+      linha 454 RhoHydrae: Alt(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 454 RhoHydrae: [266 | 7 | 45.8 | -29 | 4 | 20/09/2026] -> [266 | 7 | 45.8 | -29 | 4 | 20.9]
+      linha 455 EpsilonHydrae: [266 | 37 | 00.3 | -29 | 38 | 42.9] -> [266 | 37 | 00.3 | -29 | 38 | 42.9]
+      linha 456 DeltaHydrae: [265 | 0 | 29.0 | -31 | 34 | 34.8] -> [265 | 0 | 29.0 | -31 | 34 | 34.8]
+      linha 457 SigmaHydrae: Az(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 457 SigmaHydrae: Alt(sec): célula convertida pelo Excel em data (28/02/2026) -> reconstruída como '28.2'
+      linha 457 SigmaHydrae: [262 | 30 | 24/01/2026 | -30 | 32 | 28/02/2026] -> [262 | 30 | 24.1 | -30 | 32 | 28.2]
+      linha 458 EtaHydrae: [263 | 0 | 07.50 | -29 | 30 | 47.5] -> [263 | 0 | 07.50 | -29 | 30 | 47.5]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 219 DeltaHydrae: [263 | 53 | 00.3 | -34 | 21 | 49.3] -> [263 | 53 | 00.3 | -34 | 21 | 49.3]
+      linha 220 SigmaHydrae: [261 | 18 | 44.1 | -33 | 18 | 59.8] -> [261 | 18 | 44.1 | -33 | 18 | 59.8]
+      linha 221 EtaHydrae: [261 | 49 | 55.4 | -32 | 17 | 21.3] -> [261 | 49 | 55.4 | -32 | 17 | 21.3]
+      linha 222 EpsilonHydrae: [265 | 33 | 10.2 | -32 | 26 | 21.3] -> [265 | 33 | 10.2 | -32 | 26 | 21.3]
+      linha 223 RhoHydrae: [265 | 03 | 14.2 | -31 | 51 | 53.0] -> [265 | 03 | 14.2 | -31 | 51 | 53.0]
+      linha 224 ZetaHydrae: [265 | 48 | 25.9 | -30 | 15 | 19.6] -> [265 | 48 | 25.9 | -30 | 15 | 19.6]
+      linha 225 ThetaHydrae: [263 | 39 | 26.1 | -24 | 36 | 10.0] -> [263 | 39 | 26.1 | -24 | 36 | 10.0]
+      linha 226 Tau^2Hydrae: [261 | 43 | 47.5 | -19 | 16 | 18.6] -> [261 | 43 | 47.5 | -19 | 16 | 18.6]
+      linha 227 TauHydrae: [259 | 53 | 40.5 | -19 | 22 | 37.3] -> [259 | 53 | 40.5 | -19 | 22 | 37.3]
+      linha 228 Alphard: [253 | 58 | 44.8 | -17 | 32 | 38.3] -> [253 | 58 | 44.8 | -17 | 32 | 38.3]
+      linha 229 Upsilon^1Hydrae: [250 | 25 | 29.5 | -09 | 45 | 44.8] -> [250 | 25 | 29.5 | -09 | 45 | 44.8]
+      linha 230 LambdaHydrae: [254 | 29 | 18.0 | -06 | 21 | 38.3] -> [254 | 29 | 18.0 | -06 | 21 | 38.3]
+      linha 231 MuHydrae: [251 | 35 | 11.9 | -00 | 40 | 33.9] -> [251 | 35 | 11.9 | -00 | 40 | 33.9]
+      linha 232 NuHydrae: [254 | 02 | 44.3 | 04 | 00 | 27.4] -> [254 | 02 | 44.3 | 04 | 00 | 27.4]
+      linha 233 XiHydrae: [241 | 19 | 10.9 | 17 | 33 | 18.8] -> [241 | 19 | 10.9 | 17 | 33 | 18.8]
+      linha 234 BetaHydrae: [239 | 56 | 21.3 | 22 | 00 | 58.9] -> [239 | 56 | 21.3 | 22 | 00 | 58.9]
+      linha 235 PsiHydrae: [254 | 33 | 55.6 | 37 | 19 | 05.7] -> [254 | 33 | 55.6 | 37 | 19 | 05.7]
+      linha 236 GammaHydrae: [254 | 48 | 08.2 | 39 | 34 | 43.7] -> [254 | 48 | 08.2 | 39 | 34 | 43.7]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 218 DeltaHydrae: [262 | 41 | 56.5 | -37 | 08 | 42.1] -> [262 | 41 | 56.5 | -37 | 08 | 42.1]
+      linha 219 SigmaHydrae: [260 | 02 | 57.9 | -36 | 04 | 48.7] -> [260 | 02 | 57.9 | -36 | 04 | 48.7]
+      linha 220 EtaHydrae: [260 | 35 | 53.8 | -35 | 03 | 24.9] -> [260 | 35 | 53.8 | -35 | 03 | 24.9]
+      linha 221 EpsilonHydrae: [264 | 26 | 25.0 | -35 | 13 | 44.7] -> [264 | 26 | 25.0 | -35 | 13 | 44.7]
+      linha 222 RhoHydrae: [263 | 55 | 43.7 | -34 | 39 | 08.3] -> [263 | 55 | 43.7 | -34 | 39 | 08.3]
+      linha 223 ZetaHydrae: [264 | 42 | 56.8 | -33 | 02 | 47.0] -> [264 | 42 | 56.8 | -33 | 02 | 47.0]
+      linha 224 ThetaHydrae: [262 | 32 | 39.8 | -27 | 22 | 59.0] -> [262 | 32 | 39.8 | -27 | 22 | 59.0]
+      linha 225 Tau^2Hydrae: [260 | 37 | 08.6 | -22 | 02 | 21.3] -> [260 | 37 | 08.6 | -22 | 02 | 21.3]
+      linha 226 TauHydrae: [258 | 44 | 56.4 | -22 | 07 | 44.9] -> [258 | 44 | 56.4 | -22 | 07 | 44.9]
+      linha 227 Alphard: [252 | 45 | 21.9 | -20 | 13 | 38.8] -> [252 | 45 | 21.9 | -20 | 13 | 38.8]
+      linha 228 Upsilon^1Hydrae: [249 | 17 | 14.1 | -12 | 23 | 30.6] -> [249 | 17 | 14.1 | -12 | 23 | 30.6]
+      linha 229 LambdaHydrae: [253 | 23 | 05.4 | -09 | 03 | 08.4] -> [253 | 23 | 05.4 | -09 | 03 | 08.4]
+      linha 230 MuHydrae: [250 | 35 | 47.5 | -03 | 44 | 18.5] -> [250 | 35 | 47.5 | -03 | 44 | 18.5]
+      linha 231 NuHydrae: [253 | 07 | 52.8 | 01 | 29 | 09.5] -> [253 | 07 | 52.8 | 01 | 29 | 09.5]
+      linha 232 XiHydrae: [240 | 46 | 01.6 | 15 | 07 | 02.3] -> [240 | 46 | 01.6 | 15 | 07 | 02.3]
+      linha 233 BetaHydrae: [239 | 31 | 33.6 | 19 | 36 | 21.9] -> [239 | 31 | 33.6 | 19 | 36 | 21.9]
+      linha 234 PsiHydrae: [254 | 09 | 51.0 | 34 | 37 | 30.6] -> [254 | 09 | 51.0 | 34 | 37 | 30.6]
+      linha 235 GammaHydrae: [254 | 26 | 18.0 | 36 | 52 | 55.3] -> [254 | 26 | 18.0 | 36 | 52 | 55.3]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 215 DeltaHydrae: [261 | 26 | 32.9 | -39 | 55 | 07.5] -> [261 | 26 | 32.9 | -39 | 55 | 07.5]
+      linha 216 SigmaHydrae: [258 | 42 | 18.1 | -38 | 49 | 57.8] -> [258 | 42 | 18.1 | -38 | 49 | 57.8]
+      linha 217 EtaHydrae: [259 | 17 | 18.1 | -37 | 48 | 51.9] -> [259 | 17 | 18.1 | -37 | 48 | 51.9]
+      linha 218 EpsilonHydrae: [263 | 16 | 06.8 | -38 | 00 | 48.6] -> [263 | 16 | 06.8 | -38 | 00 | 48.6]
+      linha 219 RhoHydrae: [262 | 44 | 36.3 | -37 | 26 | 02.0] -> [262 | 44 | 36.3 | -37 | 26 | 02.0]
+      linha 220 ZetaHydrae: [263 | 34 | 15.3 | -35 | 49 | 56.2] -> [263 | 34 | 15.3 | -35 | 49 | 56.2]
+      linha 221 ThetaHydrae: [261 | 22 | 49.9 | -30 | 09 | 21.9] -> [261 | 22 | 49.9 | -30 | 09 | 21.9]
+      linha 222 Tau^2Hydrae: [259 | 27 | 37.4 | -24 | 47 | 51.4] -> [259 | 27 | 37.4 | -24 | 47 | 51.4]
+      linha 223 TauHydrae: [257 | 33 | 00.7 | -24 | 52 | 12.1] -> [257 | 33 | 00.7 | -24 | 52 | 12.1]
+      linha 224 Alphard: [251 | 28 | 02.4 | -22 | 53 | 33.7] -> [251 | 28 | 02.4 | -22 | 53 | 33.7]
+      linha 225 Upsilon^1Hydrae: [248 | 05 | 25.3 | -15 | 00 | 03.6] -> [248 | 05 | 25.3 | -15 | 00 | 03.6]
+      linha 226 LambdaHydrae: [252 | 20 | 05.6 | -11 | 43 | 44.2] -> [252 | 20 | 05.6 | -11 | 43 | 44.2]
+      linha 227 MuHydrae: [249 | 33 | 36.1 | -06 | 33 | 58.5] -> [249 | 33 | 36.1 | -06 | 33 | 58.5]
+      linha 228 NuHydrae: Alt(sec): vírgula -> ponto ('23,1' -> '23.1')
+      linha 228 NuHydrae: [252 | 10 | 47.3 | -00 | 49 | 23,1] -> [252 | 10 | 47.3 | -00 | 49 | 23.1]
+      linha 229 XiHydrae: [240 | 09 | 30.8 | 12 | 41 | 30.6] -> [240 | 09 | 30.8 | 12 | 41 | 30.6]
+      linha 230 BetaHydrae: [239 | 03 | 06.9 | 17 | 12 | 17.2] -> [239 | 03 | 06.9 | 17 | 12 | 17.2]
+      linha 231 PsiHydrae: [253 | 43 | 24.3 | 31 | 56 | 10.5] -> [253 | 43 | 24.3 | 31 | 56 | 10.5]
+      linha 232 GammaHydrae: [254 | 01 | 57.4 | 34 | 11 | 20.2] -> [254 | 01 | 57.4 | 34 | 11 | 20.2]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 216 DeltaHydrae: [260 | 05 | 56.2 | -42 | 40 | 58.7] -> [260 | 05 | 56.2 | -42 | 40 | 58.7]
+      linha 217 SigmaHydrae: [257 | 15 | 48.1 | -41 | 34 | 18.7] -> [257 | 15 | 48.1 | -41 | 34 | 18.7]
+      linha 218 EtaHydrae: [257 | 53 | 15.8 | -40 | 33 | 34.4] -> [257 | 53 | 15.8 | -40 | 33 | 34.4]
+      linha 219 EpsilonHydrae: [262 | 01 | 30.7 | -40 | 47 | 27.4] -> [262 | 01 | 30.7 | -40 | 47 | 27.4]
+      linha 220 RhoHydrae: [261 | 29 | 07.2 | -40 | 12 | 28.4] -> [261 | 29 | 07.2 | -40 | 12 | 28.4]
+      linha 221 ZetaHydrae: [262 | 21 | 41.4 | -38 | 36 | 42.1] -> [262 | 21 | 41.4 | -38 | 36 | 42.1]
+      linha 222 ThetaHydrae: [260 | 09 | 21.1 | -32 | 55 | 13.1] -> [260 | 09 | 21.1 | -32 | 55 | 13.1]
+      linha 223 Tau^2Hydrae: [258 | 14 | 43.4 | -27 | 32 | 43.2] -> [258 | 14 | 43.4 | -27 | 32 | 43.2]
+      linha 224 TauHydrae: [256 | 17 | 20.2 | -27 | 35 | 52.5] -> [256 | 17 | 20.2 | -27 | 35 | 52.5]
+      linha 225 Alphard: [250 | 06 | 14.1 | -25 | 32 | 14.3] -> [250 | 06 | 14.1 | -25 | 32 | 14.3]
+      linha 226 Upsilon^1Hydrae: [246 | 49 | 39.6 | -17 | 35 | 15.8] -> [246 | 49 | 39.6 | -17 | 35 | 15.8]
+      linha 227 LambdaHydrae: [251 | 10 | 57.6 | -14 | 23 | 19.9] -> [251 | 10 | 57.6 | -14 | 23 | 19.9]
+      linha 228 MuHydrae: [248 | 28 | 20.9 | -09 | 10 | 52.4] -> [248 | 28 | 20.9 | -09 | 10 | 52.4]
+      linha 229 NuHydrae: [251 | 11 | 13.5 | -04 | 03 | 33.2] -> [251 | 11 | 13.5 | -04 | 03 | 33.2]
+      linha 230 XiHydrae: [239 | 29 | 38.1 | 10 | 16 | 40.6] -> [239 | 29 | 38.1 | 10 | 16 | 40.6]
+      linha 231 BetaHydrae: [238 | 31 | 05.6 | 14 | 48 | 43.7] -> [238 | 31 | 05.6 | 14 | 48 | 43.7]
+      linha 232 PsiHydrae: [253 | 14 | 41.6 | 29 | 15 | 04.3] -> [253 | 14 | 41.6 | 29 | 15 | 04.3]
+      linha 233 GammaHydrae: [253 | 35 | 14.9 | 31 | 29 | 57.4] -> [253 | 35 | 14.9 | 31 | 29 | 57.4]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 216 DeltaHydrae: [258 | 39 | 01.4 | -45 | 26 | 07.7] -> [258 | 39 | 01.4 | -45 | 26 | 07.7]
+      linha 217 SigmaHydrae: [255 | 42 | 20.0 | -44 | 17 | 41.4] -> [255 | 42 | 20.0 | -44 | 17 | 41.4]
+      linha 218 EtaHydrae: [256 | 22 | 43.7 | -43 | 17 | 23.1] -> [256 | 22 | 43.7 | -43 | 17 | 23.1]
+      linha 219 EpsilonHydrae: [260 | 41 | 42.8 | -43 | 33 | 34.7] -> [260 | 41 | 42.8 | -43 | 33 | 34.7]
+      linha 220 RhoHydrae: [260 | 08 | 22.7 | -42 | 58 | 20.8] -> [260 | 08 | 22.7 | -42 | 58 | 20.8]
+      linha 221 ZetaHydrae: [261 | 04 | 27.0 | -41 | 22 | 58.7] -> [261 | 04 | 27.0 | -41 | 22 | 58.7]
+      linha 222 ThetaHydrae: [258 | 51 | 32.9 | -35 | 40 | 26.5] -> [258 | 51 | 32.9 | -35 | 40 | 26.5]
+      linha 223 Tau^2Hydrae: [256 | 57 | 52.2 | -30 | 16 | 50.2] -> [256 | 57 | 52.2 | -30 | 16 | 50.2]
+      linha 224 TauHydrae: [254 | 57 | 19.2 | -30 | 18 | 38.9] -> [254 | 57 | 19.2 | -30 | 18 | 38.9]
+      linha 225 Alphard: [248 | 39 | 20.9 | -28 | 09 | 30.7] -> [248 | 39 | 20.9 | -28 | 09 | 30.7]
+      linha 226 Upsilon^1Hydrae: [245 | 29 | 31.1 | -20 | 08 | 58.1] -> [245 | 29 | 31.1 | -20 | 08 | 58.1]
+      linha 227 LambdaHydrae: [249 | 58 | 18.8 | -17 | 01 | 48.6] -> [249 | 58 | 18.8 | -17 | 01 | 48.6]
+      linha 228 MuHydrae: [247 | 19 | 43.6 | -11 | 46 | 34.2] -> [247 | 19 | 43.6 | -11 | 46 | 34.2]
+      linha 229 NuHydrae: [250 | 08 | 56.2 | -06 | 49 | 30.3] -> [250 | 08 | 56.2 | -06 | 49 | 30.3]
+      linha 230 XiHydrae: [238 | 46 | 21.6 | 07 | 54 | 16.6] -> [238 | 46 | 21.6 | 07 | 54 | 16.6]
+      linha 231 BetaHydrae: [237 | 55 | 31.2 | 12 | 26 | 51.6] -> [237 | 55 | 31.2 | 12 | 26 | 51.6]
+      linha 232 PsiHydrae: [252 | 43 | 46.9 | 26 | 34 | 44.2] -> [252 | 43 | 46.9 | 26 | 34 | 44.2]
+      linha 233 GammaHydrae: [253 | 06 | 16.5 | 28 | 49 | 16.6] -> [253 | 06 | 16.5 | 28 | 49 | 16.6]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 425 DeltaHydrae: Az(sec): célula convertida pelo Excel em data (27/08/2026) -> reconstruída como '27.8'
+      linha 425 DeltaHydrae: Alt(sec): célula convertida pelo Excel em data (24/02/2026) -> reconstruída como '24.2'
+      linha 425 DeltaHydrae: [257 | 4 | 27/08/2026 | -48 | 10 | 24/02/2026] -> [257 | 4 | 27.8 | -48 | 10 | 24.2]
+      linha 426 SigmaHydrae: Az(sec): célula convertida pelo Excel em data (30/04/2026) -> reconstruída como '30.4'
+      linha 426 SigmaHydrae: [254 | 0 | 30/04/2026 | -46 | 59 | 53.4] -> [254 | 0 | 30.4 | -46 | 59 | 53.4]
+      linha 427 EtaHydrae: Az(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 427 EtaHydrae: [254 | 44 | 24/06/2026 | -46 | 0 | 06.60] -> [254 | 44 | 24.6 | -46 | 0 | 06.60]
+      linha 428 EpsilonHydrae: [259 | 15 | 36.2 | -46 | 19 | 02.70] -> [259 | 15 | 36.2 | -46 | 19 | 02.70]
+      linha 429 RhoHydrae: Az(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 429 RhoHydrae: [258 | 41 | 16/03/2026 | -45 | 43 | 31.0] -> [258 | 41 | 16.3 | -45 | 43 | 31.0]
+      linha 430 ZetaHydrae: [259 | 41 | 33.6 | -44 | 8 | 38.8] -> [259 | 41 | 33.6 | -44 | 8 | 38.8]
+      linha 431 ThetaHydrae: [257 | 28 | 36.9 | -38 | 24 | 54.2] -> [257 | 28 | 36.9 | -38 | 24 | 54.2]
+      linha 432 Tau²Hydrae: Az(sec): célula convertida pelo Excel em data (23/06/2026) -> reconstruída como '23.6'
+      linha 432 Tau²Hydrae: [255 | 36 | 23/06/2026 | -33 | 0 | 04.90] -> [255 | 36 | 23.6 | -33 | 0 | 04.90]
+      linha 433 TauHydrae: Az(sec): célula convertida pelo Excel em data (15/06/2026) -> reconstruída como '15.6'
+      linha 433 TauHydrae: Alt(sec): célula convertida pelo Excel em data (22/03/2026) -> reconstruída como '22.3'
+      linha 433 TauHydrae: [253 | 32 | 15/06/2026 | -33 | 0 | 22/03/2026] -> [253 | 32 | 15.6 | -33 | 0 | 22.3]
+      linha 434 Alphard: Alt(sec): célula convertida pelo Excel em data (11/03/2026) -> reconstruída como '11.3'
+      linha 434 Alphard: [247 | 6 | 41.5 | -30 | 45 | 11/03/2026] -> [247 | 6 | 41.5 | -30 | 45 | 11.3]
+      linha 435 Upsilon1Hydrae: Az(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 435 Upsilon1Hydrae: [244 | 4 | 30/06/2026 | -22 | 40 | 59.9] -> [244 | 4 | 30.6 | -22 | 40 | 59.9]
+      linha 436 LambdaHydrae: [248 | 41 | 43.5 | -19 | 39 | 02.30] -> [248 | 41 | 43.5 | -19 | 39 | 02.30]
+      linha 437 MuHydrae: Az(sec): célula convertida pelo Excel em data (23/07/2026) -> reconstruída como '23.7'
+      linha 437 MuHydrae: [246 | 7 | 23/07/2026 | -14 | 20 | 56.4] -> [246 | 7 | 23.7 | -14 | 20 | 56.4]
+      linha 438 NuHydrae: [249 | 3 | 38.1 | -9 | 27 | 00.8] -> [249 | 3 | 38.1 | -9 | 27 | 00.8]
+      linha 439 XiHydrae: [237 | 59 | 38.1 | 5 | 24 | 38.9] -> [237 | 59 | 38.1 | 5 | 24 | 38.9]
+      linha 440 BetaHydrae: [237 | 16 | 25.0 | 10 | 0 | 41.3] -> [237 | 16 | 25.0 | 10 | 0 | 41.3]
+      linha 441 PsiHydrae: [252 | 10 | 42.4 | 23 | 52 | 33.6] -> [252 | 10 | 42.4 | 23 | 52 | 33.6]
+      linha 442 GammaHydrae: Az(sec): célula convertida pelo Excel em data (06/10/2026) -> reconstruída como '6.1'
+      linha 442 GammaHydrae: [252 | 35 | 06/10/2026 | 26 | 6 | 56.0] -> [252 | 35 | 6.1 | 26 | 6 | 56.0]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 206 DeltaHydrae: [253 | 25 | 13.2 | -53 | 35 | 25.0] -> [253 | 25 | 13.2 | -53 | 35 | 25.0]
+      linha 207 SigmaHydrae: [250 | 04 | 27.8 | -52 | 19 | 37.8] -> [250 | 04 | 27.8 | -52 | 19 | 37.8]
+      linha 208 EtaHydrae: [250 | 57 | 41.3 | -51 | 21 | 16.4] -> [250 | 57 | 41.3 | -51 | 21 | 16.4]
+      linha 209 EpsilonHydrae: [255 | 58 | 33.5 | -51 | 47 | 18.1] -> [255 | 58 | 33.5 | -51 | 47 | 18.1]
+      linha 210 RhoHydrae: [255 | 22 | 09.0 | -51 | 11 | 01.1] -> [255 | 22 | 09.0 | -51 | 11 | 01.1]
+      linha 211 ZetaHydrae: [256 | 33 | 43.8 | -49 | 37 | 31.7] -> [256 | 33 | 43.8 | -49 | 37 | 31.7]
+      linha 212 ThetaHydrae: [254 | 23 | 17.6 | -43 | 50 | 54.1] -> [254 | 23 | 17.6 | -43 | 50 | 54.1]
+      linha 213 Tau^2Hydrae: [252 | 36 | 17.6 | -38 | 23 | 18.9] -> [252 | 36 | 17.6 | -38 | 23 | 18.9]
+      linha 214 TauHydrae: [250 | 23 | 36.0 | -38 | 19 | 57.1] -> [250 | 23 | 36.0 | -38 | 19 | 57.1]
+      linha 215 Alphard: [243 | 40 | 47.3 | -35 | 50 | 47.6] -> [243 | 40 | 47.3 | -35 | 50 | 47.6]
+      linha 216 Upsilon^1Hydrae: [240 | 57 | 39.7 | -27 | 39 | 11.8] -> [240 | 57 | 39.7 | -27 | 39 | 11.8]
+      linha 217 LambdaHydrae: [245 | 54 | 45.2 | -24 | 49 | 07.0] -> [245 | 54 | 45.2 | -24 | 49 | 07.0]
+      linha 218 MuHydrae: [243 | 30 | 01.8 | -19 | 25 | 05.6] -> [243 | 30 | 01.8 | -19 | 25 | 05.6]
+      linha 219 NuHydrae: [246 | 42 | 41.8 | -14 | 38 | 23.4] -> [246 | 42 | 41.8 | -14 | 38 | 23.4]
+      linha 220 XiHydrae: [236 | 15 | 28.2 | 01 | 05 | 05.7] -> [236 | 15 | 28.2 | 01 | 05 | 05.7]
+      linha 221 BetaHydrae: [235 | 47 | 29.4 | 05 | 29 | 09.3] -> [235 | 47 | 29.4 | 05 | 29 | 09.3]
+      linha 222 PsiHydrae: [250 | 58 | 03.5 | 18 | 36 | 32.8] -> [250 | 58 | 03.5 | 18 | 36 | 32.8]
+      linha 223 GammaHydrae: [251 | 26 | 14.2 | 20 | 49 | 47.8] -> [251 | 26 | 14.2 | 20 | 49 | 47.8]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 203 DeltaHydrae: [251 | 15 | 41.3 | -56 | 15 | 32.1] -> [251 | 15 | 41.3 | -56 | 15 | 32.1]
+      linha 204 SigmaHydrae: [247 | 45 | 26.0 | -54 | 56 | 25.2] -> [247 | 45 | 26.0 | -54 | 56 | 25.2]
+      linha 205 EtaHydrae: [248 | 44 | 52.1 | -53 | 59 | 01.9] -> [248 | 44 | 52.1 | -53 | 59 | 01.9]
+      linha 206 EpsilonHydrae: [254 | 03 | 40.9 | -54 | 29 | 37.4] -> [254 | 03 | 40.9 | -54 | 29 | 37.4]
+      linha 207 RhoHydrae: [253 | 26 | 16.1 | -53 | 52 | 51.9] -> [253 | 26 | 16.1 | -53 | 52 | 51.9]
+      linha 208 ZetaHydrae: [254 | 45 | 25.9 | -52 | 20 | 19.4] -> [254 | 45 | 25.9 | -52 | 20 | 19.4]
+      linha 209 ThetaHydrae: [252 | 38 | 21.2 | -46 | 32 | 01.6] -> [252 | 38 | 21.2 | -46 | 32 | 01.6]
+      linha 210 Tau^2Hydrae: [250 | 55 | 40.8 | -41 | 02 | 54.7] -> [250 | 55 | 40.8 | -41 | 02 | 54.7]
+      linha 211 TauHydrae: [248 | 37 | 56.1 | -40 | 57 | 21.6] -> [248 | 37 | 56.1 | -40 | 57 | 21.6]
+      linha 212 Alphard: [241 | 45 | 37.4 | -38 | 20 | 08.8] -> [241 | 45 | 37.4 | -38 | 20 | 08.8]
+      linha 213 Upsilon^1Hydrae: [239 | 14 | 33.2 | -30 | 04 | 52.6] -> [239 | 14 | 33.2 | -30 | 04 | 52.6]
+      linha 214 LambdaHydrae: [244 | 23 | 14.6 | -27 | 21 | 35.9] -> [244 | 23 | 14.6 | -27 | 21 | 35.9]
+      linha 215 MuHydrae: [242 | 04 | 06.8 | -21 | 54 | 32.1] -> [242 | 04 | 06.8 | -21 | 54 | 32.1]
+      linha 216 NuHydrae: [245 | 26 | 19.7 | -17 | 11 | 59.7] -> [245 | 26 | 19.7 | -17 | 11 | 59.7]
+      linha 217 XiHydrae: [235 | 17 | 47.8 | -01 | 36 | 37.6] -> [235 | 17 | 47.8 | -01 | 36 | 37.6]
+      linha 218 BetaHydrae: [234 | 57 | 33.1 | 03 | 01 | 58.7] -> [234 | 57 | 33.1 | 03 | 01 | 58.7]
+      linha 219 PsiHydrae: [250 | 18 | 25.1 | 15 | 55 | 08.6] -> [250 | 18 | 25.1 | 15 | 55 | 08.6]
+      linha 220 GammaHydrae: [250 | 48 | 31.2 | 18 | 08 | 14.7] -> [250 | 48 | 31.2 | 18 | 08 | 14.7]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 255 DeltaHydrae: [248 | 48 | 25.3 | -58 | 53 | 28.6] -> [248 | 48 | 25.3 | -58 | 53 | 28.6]
+      linha 256 SigmaHydrae: [245 | 08 | 05.6 | -57 | 30 | 28.0] -> [245 | 08 | 05.6 | -57 | 30 | 28.0]
+      linha 257 EtaHydrae: [246 | 15 | 08.2 | -56 | 34 | 17.0] -> [246 | 15 | 08.2 | -56 | 34 | 17.0]
+      linha 258 EpsilonHydrae: [251 | 54 | 17.7 | -57 | 10 | 18.1] -> [251 | 54 | 17.7 | -57 | 10 | 18.1]
+      linha 259 RhoHydrae: [251 | 15 | 59.5 | -56 | 32 | 59.6] -> [251 | 15 | 59.5 | -56 | 32 | 59.6]
+      linha 260 ZetaHydrae: [252 | 44 | 31.2 | -55 | 01 | 38.6] -> [252 | 44 | 31.2 | -55 | 01 | 38.6]
+      linha 261 ThetaHydrae: [250 | 43 | 02.0 | -49 | 11 | 32.6] -> [250 | 43 | 02.0 | -49 | 11 | 32.6]
+      linha 262 Tau^2Hydrae: [249 | 06 | 22.5 | -43 | 40 | 49.9] -> [249 | 06 | 22.5 | -43 | 40 | 49.9]
+      linha 263 TauHydrae: [246 | 43 | 01.0 | -43 | 32 | 48.2] -> [246 | 43 | 01.0 | -43 | 32 | 48.2]
+      linha 264 Alphard: [239 | 40 | 48.3 | -40 | 46 | 43.4] -> [239 | 40 | 48.3 | -40 | 46 | 43.4]
+      linha 265 Upsilon^1Hydrae: [237 | 24 | 01.3 | -32 | 27 | 53.2] -> [237 | 24 | 01.3 | -32 | 27 | 53.2]
+      linha 266 LambdaHydrae: [242 | 45 | 30.7 | -29 | 52 | 04.8] -> [242 | 45 | 30.7 | -29 | 52 | 04.8]
+      linha 267 MuHydrae: [240 | 32 | 42.5 | -24 | 21 | 56.6] -> [240 | 32 | 42.5 | -24 | 21 | 56.6]
+      linha 268 NuHydrae: [244 | 05 | 28.4 | -19 | 44 | 00.0] -> [244 | 05 | 28.4 | -19 | 44 | 00.0]
+      linha 269 XiHydrae: [234 | 16 | 12.4 | -03 | 42 | 47.6] -> [234 | 16 | 12.4 | -03 | 42 | 47.6]
+      linha 270 BetaHydrae: [234 | 03 | 51.0 | 01 | 05 | 35.3] -> [234 | 03 | 51.0 | 01 | 05 | 35.3]
+      linha 271 PsiHydrae: [249 | 36 | 29.7 | 13 | 20 | 54.5] -> [249 | 36 | 29.7 | 13 | 20 | 54.5]
+      linha 272 GammaHydrae: [250 | 08 | 34.1 | 15 | 32 | 59.2] -> [250 | 08 | 34.1 | 15 | 32 | 59.2]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 259 DeltaHydrae: [245 | 58 | 45.8 | -61 | 28 | 36.9] -> [245 | 58 | 45.8 | -61 | 28 | 36.9]
+      linha 260 SigmaHydrae: [242 | 08 | 06.8 | -60 | 01 | 02.6] -> [242 | 08 | 06.8 | -60 | 01 | 02.6]
+      linha 261 EtaHydrae: [243 | 24 | 32.3 | -59 | 06 | 22.9] -> [243 | 24 | 32.3 | -59 | 06 | 22.9]
+      linha 262 EpsilonHydrae: [249 | 26 | 38.0 | -59 | 48 | 52.5] -> [249 | 26 | 38.0 | -59 | 48 | 52.5]
+      linha 263 RhoHydrae: [248 | 47 | 41.0 | -59 | 10 | 55.9] -> [248 | 47 | 41.0 | -59 | 10 | 55.9]
+      linha 264 ZetaHydrae: [250 | 27 | 53.8 | -57 | 41 | 05.7] -> [250 | 27 | 53.8 | -57 | 41 | 05.7]
+      linha 265 ThetaHydrae: [248 | 35 | 12.1 | -51 | 49 | 05.7] -> [248 | 35 | 12.1 | -51 | 49 | 05.7]
+      linha 266 Tau^2Hydrae: [247 | 06 | 50.1 | -46 | 16 | 45.3] -> [247 | 06 | 50.1 | -46 | 16 | 45.3]
+      linha 267 TauHydrae: [244 | 37 | 16.5 | -46 | 05 | 55.2] -> [244 | 37 | 16.5 | -46 | 05 | 55.2]
+      linha 268 Alphard: [237 | 24 | 59.8 | -43 | 10 | 05.0] -> [237 | 24 | 59.8 | -43 | 10 | 05.0]
+      linha 269 Upsilon^1Hydrae: [235 | 25 | 15.0 | -34 | 47 | 52.5] -> [235 | 25 | 15.0 | -34 | 47 | 52.5]
+      linha 270 LambdaHydrae: [241 | 00 | 48.4 | -32 | 20 | 17.8] -> [241 | 00 | 48.4 | -32 | 20 | 17.8]
+      linha 271 MuHydrae: [238 | 55 | 14.6 | -26 | 47 | 04.9] -> [238 | 55 | 14.6 | -26 | 47 | 04.9]
+      linha 272 NuHydrae: [242 | 39 | 39.6 | -22 | 14 | 13.5] -> [242 | 39 | 39.6 | -22 | 14 | 13.5]
+      linha 273 XiHydrae: [233 | 10 | 32.1 | -06 | 09 | 24.0] -> [233 | 10 | 32.1 | -06 | 09 | 24.0]
+      linha 274 BetaHydrae: [233 | 06 | 16.4 | -00 | 48 | 24.2] -> [233 | 06 | 16.4 | -00 | 48 | 24.2]
+      linha 275 PsiHydrae: [248 | 52 | 12.5 | 10 | 45 | 03.3] -> [248 | 52 | 12.5 | 10 | 45 | 03.3]
+      linha 276 GammaHydrae: [249 | 26 | 18.8 | 12 | 56 | 16.7] -> [249 | 26 | 18.8 | 12 | 56 | 16.7]
