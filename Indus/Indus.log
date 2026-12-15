@@ -1,0 +1,181 @@
+LOG DA CONSTELAÇÃO: Indus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Indus   |   Arquivos gerados: 31  (29 com dados da planilha, 2 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Indus ' (27 linhas), 'Indus' (60 linhas)  -> padronizado como 'Indus' / pasta 'Indus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Indus. Lista de estrelas copiada do dia 01/06/2026: BetaIndi, AlphaIndi, ThetaIndiA
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Indus. Lista de estrelas copiada do dia 15/08/2026: BetaIndi, ThetaIndiA, AlphaIndi
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'ThetaIndi' (6 dia(s)) e 'ThetaIndiA' (23 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'ThetaIndi': 13/06/2026, 01/07/2026, 10/07/2026, 19/07/2026, 28/07/2026, 06/08/2026
+        'ThetaIndiA': 01/06/2026, 07/06/2026, 10/06/2026, 16/06/2026, 19/06/2026, 22/06/2026, 25/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 13/07/2026, 16/07/2026, 22/07/2026, 25/07/2026, 31/07/2026, 03/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'ThetaIndi' aparece só em 6 de 29 dias: 13/06/2026, 01/07/2026, 10/07/2026, 19/07/2026, 28/07/2026, 06/08/2026
+   'ThetaIndiA' ausente em 6 de 29 dias: 13/06/2026, 01/07/2026, 10/07/2026, 19/07/2026, 28/07/2026, 06/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   07/06/2026 e 22/06/2026: 3 de 3 estrela(s) com Az/Alt EXATAMENTE iguais — as posições deveriam mudar de um dia para outro. Estrelas: BetaIndi, ThetaIndiA, AlphaIndi
+
+2.4 Problemas por dia
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 286 ThetaIndi: Alt(sec): segundos com 2 casas decimais ('03.30') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 271 ThetaIndiA: Alt(sec): segundos com 2 casas decimais ('04.30') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 274 BetaIndi: [152° | 42' | 46.4" | 2 | 03' | 49.8"] -> [152 | 42 | 46.4 | 2 | 03 | 49.8]
+      linha 275 AlphaIndi: [141° | 53' | 15.0" | -1 | 15' | 19.1"] -> [141 | 53 | 15.0 | -1 | 15 | 19.1]
+      linha 276 ThetaIndiA: [150° | 47' | 07.1" | -3 | 50' | 43.8"] -> [150 | 47 | 07.1 | -3 | 50 | 43.8]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 224 BetaIndi: [151° | 04' | 53.7'' | 04° | 24' | 46.8''] -> [151 | 04 | 53.7 | 04 | 24 | 46.8]
+      linha 225 ThetaIndiA: [148° | 39' | 58.7'' | -01° | 11' | 42.9''] -> [148 | 39 | 58.7 | -01 | 11 | 42.9]
+      linha 226 AlphaIndi: [139° | 58' | 21.5'' | 01° | 33' | 04.0''] -> [139 | 58 | 21.5 | 01 | 33 | 04.0]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 274 BetaIndi: [150° | 21' | 02.6" | 05° | 55' | 24.4"] -> [150 | 21 | 02.6 | 05 | 55 | 24.4]
+      linha 275 AlphaIndi: [139° | 06' | 55.4" | 03° | 34' | 31.0"] -> [139 | 06 | 55.4 | 03 | 34 | 31.0]
+      linha 276 ThetaIndiA: [147° | 41' | 54.9" | 00° | 42' | 52.4"] -> [147 | 41 | 54.9 | 00 | 42 | 52.4]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 205 BetaIndi: [149° | 40' | 39.5'' | 07° | 17' | 58.3''] -> [149 | 40 | 39.5 | 07 | 17 | 58.3]
+      linha 206 ThetaIndi: [146° | 47' | 33.1'' | 02° | 05' | 00.2''] -> [146 | 47 | 33.1 | 02 | 05 | 00.2]
+      linha 207 AlphaIndi: [138° | 19' | 28.5'' | 05° | 22' | 02.7''] -> [138 | 19 | 28.5 | 05 | 22 | 02.7]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 219 BetaIndi: [149° | 03' | 47.4'' | 08° | 36' | 33.4''] -> [149 | 03 | 47.4 | 08 | 36 | 33.4]
+      linha 220 ThetaIndiA: [145° | 56' | 54.7'' | 03° | 20' | 50.3''] -> [145 | 56 | 54.7 | 03 | 20 | 50.3]
+      linha 221 AlphaIndi: [137° | 36' | 00.3'' | 07° | 05' | 28.3''] -> [137 | 36 | 00.3 | 07 | 05 | 28.3]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 243 BetaIndi: [148° | 30' | 29.7" | 10° | 08' | 53.0"] -> [148 | 30 | 29.7 | 10 | 08 | 53.0]
+      linha 244 AlphaIndi: [136° | 56' | 31.3" | 09° | 05' | 17.6"] -> [136 | 56 | 31.3 | 09 | 05 | 17.6]
+      linha 245 ThetaIndiA: [145° | 10' | 01.2" | 05° | 05' | 24.5"] -> [145 | 10 | 01.2 | 05 | 05 | 24.5]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 222 BetaIndi: [151° | 04' | 53.7'' | 04° | 24' | 46.8''] -> [151 | 04 | 53.7 | 04 | 24 | 46.8]
+      linha 223 ThetaIndiA: [148° | 39' | 58.7'' | -01° | 11' | 42.9''] -> [148 | 39 | 58.7 | -01 | 11 | 42.9]
+      linha 224 AlphaIndi: [139° | 58' | 21.5'' | 01° | 33' | 04.0''] -> [139 | 58 | 21.5 | 01 | 33 | 04.0]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 224 BetaIndi: [147 | 34 | 51.7 | 13 | 01 | 34.8] -> [147 | 34 | 51.7 | 13 | 01 | 34.8]
+      linha 225 ThetaIndiA: [143 | 47 | 34.5 | 08 | 11 | 11.6] -> [143 | 47 | 34.5 | 08 | 11 | 11.6]
+      linha 226 AlphaIndi: [135 | 49 | 35.7 | 12 | 51 | 22.7] -> [135 | 49 | 35.7 | 12 | 51 | 22.7]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 231 BetaIndi: [147 | 12 | 39.6 | 14 | 35 | 49.3] -> [147 | 12 | 39.6 | 14 | 35 | 49.3]
+      linha 232 AlphaIndi: Az(sec): célula convertida pelo Excel em data (14/04/2026) -> reconstruída como '14.4'
+      linha 232 AlphaIndi: [135 | 22 | 14/04/2026 | 14 | 52 | 34.7] -> [135 | 22 | 14.4 | 14 | 52 | 34.7]
+      linha 233 ThetaIndiA: Az(sec): célula convertida pelo Excel em data (05/05/2026) -> reconstruída como '5.5'
+      linha 233 ThetaIndiA: Alt(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 233 ThetaIndiA: [143 | 12 | 05/05/2026 | 9 | 56 | 29/09/2026] -> [143 | 12 | 5.5 | 9 | 56 | 29.9]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 177 BetaIndi: Az(sec): célula convertida pelo Excel em data (18/08/2026) -> reconstruída como '18.8'
+      linha 177 BetaIndi: Alt(sec): célula convertida pelo Excel em data (29/08/2026) -> reconstruída como '29.8'
+      linha 177 BetaIndi: [146 | 54 | 18/08/2026 | 16 | 3 | 29/08/2026] -> [146 | 54 | 18.8 | 16 | 3 | 29.8]
+      linha 178 ThetaIndi: [142 | 40 | 30.0 | 11 | 32 | 25.0] -> [142 | 40 | 30.0 | 11 | 32 | 25.0]
+      linha 179 AlphaIndi: Az(sec): célula convertida pelo Excel em data (03/02/2026) -> reconstruída como '3.2'
+      linha 179 AlphaIndi: Alt(sec): célula convertida pelo Excel em data (23/08/2026) -> reconstruída como '23.8'
+      linha 179 AlphaIndi: [134 | 59 | 03/02/2026 | 16 | 47 | 23/08/2026] -> [134 | 59 | 3.2 | 16 | 47 | 23.8]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 229 BetaIndi: [146 | 39 | 54.6 | 17 | 38 | 34.9] -> [146 | 39 | 54.6 | 17 | 38 | 34.9]
+      linha 230 AlphaIndi: Az(sec): célula convertida pelo Excel em data (07/08/2026) -> reconstruída como '7.8'
+      linha 230 AlphaIndi: Alt(sec): célula convertida pelo Excel em data (24/09/2026) -> reconstruída como '24.9'
+      linha 230 AlphaIndi: [134 | 40 | 07/08/2026 | 18 | 49 | 24/09/2026] -> [134 | 40 | 7.8 | 18 | 49 | 24.9]
+      linha 231 ThetaIndiA: [142 | 12 | 51.3 | 13 | 18 | 51.9] -> [142 | 12 | 51.3 | 13 | 18 | 51.9]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 216 BetaIndi: [146 | 29 | 33.1 | 19 | 10 | 54.1] -> [146 | 29 | 33.1 | 19 | 10 | 54.1]
+      linha 217 AlphaIndi: [134 | 25 | 35.5 | 20 | 48 | 54.1] -> [134 | 25 | 35.5 | 20 | 48 | 54.1]
+      linha 218 ThetaIndiA: Az(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 218 ThetaIndiA: [141 | 49 | 13/06/2026 | 15 | 1 | 50.8] -> [141 | 49 | 13.6 | 15 | 1 | 50.8]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 18 BetaIndi: [146 | 23 | 21.0 | 20 | 40 | 59.6] -> [146 | 23 | 21.0 | 20 | 40 | 59.6]
+      linha 19 ThetaIndi: Alt(sec): célula convertida pelo Excel em data (29/07/2026) -> reconstruída como '29.7'
+      linha 19 ThetaIndi: [141 | 29 | 41.9 | 16 | 42 | 29/07/2026] -> [141 | 29 | 41.9 | 16 | 42 | 29.7]
+      linha 20 AlphaIndi: Alt(sec): célula convertida pelo Excel em data (30/04/2026) -> reconstruída como '30.4'
+      linha 20 AlphaIndi: [134 | 15 | 35.1 | 22 | 46 | 30/04/2026] -> [134 | 15 | 35.1 | 22 | 46 | 30.4]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 244 BetaIndi: [146 | 21 | 25.8 | 22 | 16 | 12.2] -> [146 | 21 | 25.8 | 22 | 16 | 12.2]
+      linha 245 ThetaIndiA: [141 | 14 | 22.4 | 18 | 30 | 01.5] -> [141 | 14 | 22.4 | 18 | 30 | 01.5]
+      linha 246 AlphaIndi: [134 | 10 | 17.8 | 24 | 48 | 51.4] -> [134 | 10 | 17.8 | 24 | 48 | 51.4]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 212 BetaIndi: Alt(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 212 BetaIndi: [146 | 23 | 56.5 | 23 | 49 | 19/01/2026] -> [146 | 23 | 56.5 | 23 | 49 | 19.1]
+      linha 213 AlphaIndi: Alt(sec): célula convertida pelo Excel em data (25/03/2026) -> reconstruída como '25.3'
+      linha 213 AlphaIndi: [134 | 9 | 57.0 | 26 | 49 | 25/03/2026] -> [134 | 9 | 57.0 | 26 | 49 | 25.3]
+      linha 214 ThetaIndiA: Az(sec): célula convertida pelo Excel em data (22/05/2026) -> reconstruída como '22.5'
+      linha 214 ThetaIndiA: Alt(sec): célula convertida pelo Excel em data (27/08/2026) -> reconstruída como '27.8'
+      linha 214 ThetaIndiA: [141 | 3 | 22/05/2026 | 20 | 15 | 27/08/2026] -> [141 | 3 | 22.5 | 20 | 15 | 27.8]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 213 BetaIndi: Az(sec): célula convertida pelo Excel em data (01/09/2026) -> reconstruída como '1.9'
+      linha 213 BetaIndi: [146 | 31 | 01/09/2026 | 25 | 22 | 00.6] -> [146 | 31 | 1.9 | 25 | 22 | 00.6]
+      linha 214 AlphaIndi: [134 | 14 | 47.8 | 28 | 49 | 43.0] -> [134 | 14 | 47.8 | 28 | 49 | 43.0]
+      linha 215 ThetaIndi: [140 | 56 | 50.3 | 22 | 0 | 58.4] -> [140 | 56 | 50.3 | 22 | 0 | 58.4]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 244 BetaIndi: [146 | 42 | 52.0 | 26 | 54 | 10.0] -> [146 | 42 | 52.0 | 26 | 54 | 10.0]
+      linha 245 ThetaIndiA: [140 | 54 | 55.3 | 23 | 46 | 28.9] -> [140 | 54 | 55.3 | 23 | 46 | 28.9]
+      linha 246 AlphaIndi: [134 | 25 | 08.2 | 30 | 49 | 37.8] -> [134 | 25 | 08.2 | 30 | 49 | 37.8]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 212 BetaIndi: Alt(sec): célula convertida pelo Excel em data (06/04/2026) -> reconstruída como '6.4'
+      linha 212 BetaIndi: [146 | 59 | 37.9 | 28 | 26 | 06/04/2026] -> [146 | 59 | 37.9 | 28 | 26 | 6.4]
+      linha 213 AlphaIndi: Az(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 213 AlphaIndi: Alt(sec): célula convertida pelo Excel em data (24/04/2026) -> reconstruída como '24.4'
+      linha 213 AlphaIndi: [134 | 41 | 19/01/2026 | 32 | 39 | 24/04/2026] -> [134 | 41 | 19.1 | 32 | 39 | 24.4]
+      linha 214 ThetaIndiA: Alt(sec): célula convertida pelo Excel em data (24/03/2026) -> reconstruída como '24.3'
+      linha 214 ThetaIndiA: [140 | 57 | 48.5 | 25 | 32 | 24/03/2026] -> [140 | 57 | 48.5 | 25 | 32 | 24.3]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 284 BetaIndi: Alt(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 284 BetaIndi: [147 | 21 | 31.6 | 29 | 55 | 23/09/2026] -> [147 | 21 | 31.6 | 29 | 55 | 23.9]
+      linha 285 AlphaIndi: [135 | 3 | 45.0 | 34 | 46 | 58.7] -> [135 | 3 | 45.0 | 34 | 46 | 58.7]
+      linha 286 ThetaIndi: [141 | 5 | 42.6 | 27 | 16 | 03.30] -> [141 | 5 | 42.6 | 27 | 16 | 03.30]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 244 BetaIndi: [147 | 48 | 45.7 | 31 | 26 | 56.0] -> [147 | 48 | 45.7 | 31 | 26 | 56.0]
+      linha 245 ThetaIndiA: [141 | 18 | 51.7 | 29 | 02 | 56.5] -> [141 | 18 | 51.7 | 29 | 02 | 56.5]
+      linha 246 AlphaIndi: [135 | 32 | 53.6 | 36 | 46 | 22.0] -> [135 | 32 | 53.6 | 36 | 46 | 22.0]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 243 BetaIndi: [148 | 21 | 33.6 | 32 | 55 | 49.9] -> [148 | 21 | 33.6 | 32 | 55 | 49.9]
+      linha 244 ThetaIndiA: [141 | 37 | 31.6 | 30 | 47 | 39.9] -> [141 | 37 | 31.6 | 30 | 47 | 39.9]
+      linha 245 AlphaIndi: [136 | 09 | 16.5 | 38 | 43 | 27.2] -> [136 | 09 | 16.5 | 38 | 43 | 27.2]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 240 BetaIndi: [149 | 00 | 09.1 | 34 | 23 | 07.2] -> [149 | 00 | 09.1 | 34 | 23 | 07.2]
+      linha 241 ThetaIndi: [142 | 01 | 59.6 | 32 | 31 | 25.6] -> [142 | 01 | 59.6 | 32 | 31 | 25.6]
+      linha 242 AlphaIndi: [136 | 53 | 29.2 | 40 | 39 | 01.0] -> [136 | 53 | 29.2 | 40 | 39 | 01.0]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 241 BetaIndi: [149 | 44 | 46.7 | 35 | 48 | 32.0] -> [149 | 44 | 46.7 | 35 | 48 | 32.0]
+      linha 242 ThetaIndiA: [142 | 32 | 35.2 | 34 | 13 | 59.6] -> [142 | 32 | 35.2 | 34 | 13 | 59.6]
+      linha 243 AlphaIndi: [137 | 46 | 12.2 | 42 | 32 | 45.1] -> [137 | 46 | 12.2 | 42 | 32 | 45.1]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 241 BetaIndi: [150 | 35 | 41.2 | 37 | 12 | 11.1] -> [150 | 35 | 41.2 | 37 | 12 | 11.1]
+      linha 242 ThetaIndiA: [143 | 09 | 40.1 | 35 | 55 | 31.2] -> [143 | 09 | 40.1 | 35 | 55 | 31.2]
+      linha 243 AlphaIndi: [138 | 48 | 11.0 | 44 | 24 | 36.8] -> [138 | 48 | 11.0 | 44 | 24 | 36.8]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 270 BetaIndi: Az(sec): célula convertida pelo Excel em data (07/10/2026) -> reconstruída como '7.1'
+      linha 270 BetaIndi: Alt(sec): célula convertida pelo Excel em data (11/03/2026) -> reconstruída como '11.3'
+      linha 270 BetaIndi: [151 | 33 | 07/10/2026 | 38 | 32 | 11/03/2026] -> [151 | 33 | 7.1 | 38 | 32 | 11.3]
+      linha 271 ThetaIndiA: [143 | 53 | 37.1 | 37 | 34 | 04.30] -> [143 | 53 | 37.1 | 37 | 34 | 04.30]
+      linha 272 AlphaIndi: Az(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 272 AlphaIndi: [140 | 0 | 15/02/2026 | 46 | 12 | 59.0] -> [140 | 0 | 15.2 | 46 | 12 | 59.0]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 231 BetaIndi: [153 | 48 | 25.5 | 41 | 07 | 44.3] -> [153 | 48 | 25.5 | 41 | 07 | 44.3]
+      linha 232 ThetaIndiA: [145 | 43 | 47.1 | 40 | 49 | 03.7] -> [145 | 43 | 47.1 | 40 | 49 | 03.7]
+      linha 233 AlphaIndi: [142 | 58 | 19.1 | 49 | 43 | 21.4] -> [142 | 58 | 19.1 | 49 | 43 | 21.4]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 228 BetaIndi: [155 | 06 | 41.3 | 42 | 20 | 09.9] -> [155 | 06 | 41.3 | 42 | 20 | 09.9]
+      linha 229 ThetaIndiA: [146 | 50 | 53.4 | 42 | 22 | 17.3] -> [146 | 50 | 53.4 | 42 | 22 | 17.3]
+      linha 230 AlphaIndi: [144 | 46 | 17.4 | 51 | 22 | 25.3] -> [144 | 46 | 17.4 | 51 | 22 | 25.3]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 280 BetaIndi: [156 | 32 | 13.0 | 43 | 28 | 51.5] -> [156 | 32 | 13.0 | 43 | 28 | 51.5]
+      linha 281 ThetaIndiA: [148 | 06 | 37.3 | 43 | 52 | 29.7] -> [148 | 06 | 37.3 | 43 | 52 | 29.7]
+      linha 282 AlphaIndi: [146 | 48 | 14.2 | 52 | 56 | 49.6] -> [146 | 48 | 14.2 | 52 | 56 | 49.6]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 284 BetaIndi: [158 | 05 | 04.9 | 44 | 33 | 45.0] -> [158 | 05 | 04.9 | 44 | 33 | 45.0]
+      linha 285 ThetaIndiA: [149 | 31 | 25.7 | 45 | 19 | 33.9] -> [149 | 31 | 25.7 | 45 | 19 | 33.9]
+      linha 286 AlphaIndi: [149 | 05 | 06.8 | 54 | 26 | 04.9] -> [149 | 05 | 06.8 | 54 | 26 | 04.9]

@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+BetaIndi	22/07/2026	146	42	52.0	26	54	10.0
+ThetaIndiA	22/07/2026	140	54	55.3	23	46	28.9
+AlphaIndi	22/07/2026	134	25	08.2	30	49	37.8

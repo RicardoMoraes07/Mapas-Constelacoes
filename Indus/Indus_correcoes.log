@@ -1,0 +1,22 @@
+CORREÇÕES DE COORDENADAS — Indus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-22-26.txt | BetaIndi | 151 04 53.7 / 04 24 46.8 -> 148 00 49.9 / 11 36 42.1 | desvio de 7.8° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ThetaIndiA | 148 39 58.7 / -01 11 42.9 -> 144 26 53.8 / 6 40 25.5 | desvio de 8.9° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | AlphaIndi | 139 58 21.5 / 01 33 04.0 -> 136 21 02.5 / 10 59 45.5 | desvio de 10.1° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+
+Total: 3 linha(s) corrigida(s) em 1 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-04-26.txt | BetaIndi | -90 -90 -90 / -90 -90 -90 -> 151 52 08.8 / 3 17 48.5 | constelação ausente da aba 04/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-04-26.txt | AlphaIndi | -90 -90 -90 / -90 -90 -90 -> 140 53 47.0 / 0 16 41.5 | constelação ausente da aba 04/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-04-26.txt | ThetaIndiA | -90 -90 -90 / -90 -90 -90 -> 149 41 43.1 / -1 59 58.9 | constelação ausente da aba 04/06 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | BetaIndi | -90 -90 -90 / -90 -90 -90 -> 152 37 17.8 / 39 52 04.1 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ThetaIndiA | -90 -90 -90 / -90 -90 -90 -> 144 44 50.6 / 39 13 19.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | AlphaIndi | -90 -90 -90 / -90 -90 -90 -> 141 23 18.6 / 48 00 21.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+
+Total: 6 linha(s) preenchida(s) em 2 arquivo(s).
