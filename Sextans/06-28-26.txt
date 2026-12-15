@@ -1,0 +1,3 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaSextantis	28/06/2026	276	23	37.1	19	40	54.7
+BetaSextantis	28/06/2026	278	11	29.5	25	0	49.0
