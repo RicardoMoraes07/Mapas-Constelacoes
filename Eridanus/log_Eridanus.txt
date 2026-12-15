@@ -1,0 +1,239 @@
+LOG DA CONSTELAÇÃO: Eridanus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Eridanus   |   Arquivos gerados: 31  (5 com dados da planilha, 26 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Eridanus' (140 linhas)  -> padronizado como 'Eridanus' / pasta 'Eridanus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Eridanus. Lista de estrelas copiada do dia 12/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Eridanus. Lista de estrelas copiada do dia 21/08/2026: Achernar, ChiEridani, PhiEridani, KappaEridani, sEridani, IotaEridani, Theta¹Eridani, 82Eridani, fEridani, gEridani, Upsilon4Eridani, Upsilon³Eridani, Upsilon²Eridani, Tau6Eridani, Tau5Eridani, Tau4eridani, Tau³Eridani, Tau¹Eridani, Azha, Zibal, EpsilonEridani, DeltaEridani, NuEridani, MuEridani, OmegaEridani, Cursa, LambdaEridani, 53Eridani
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'Tau4Eridani' (1 dia(s)) e 'Tau4eridani' (4 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Tau4Eridani': 24/08/2026
+        'Tau4eridani': 12/08/2026, 21/08/2026, 27/08/2026, 30/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'Acamar' aparece só em 1 de 5 dias: 24/08/2026
+   'Tau4Eridani' aparece só em 1 de 5 dias: 24/08/2026
+   'Tau4eridani' ausente em 1 de 5 dias: 24/08/2026
+   'Theta¹Eridani' aparece só em 2 de 5 dias: 12/08/2026, 21/08/2026
+   'Theta¹Eridani/Acamar' aparece só em 2 de 5 dias: 27/08/2026, 30/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [24/08/2026] aba '24082026 - Concluído'
+      - linha 440 PhiEridani: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [27/08/2026] aba '27082026 - concluído'
+      - linha 204 fEridani: Azimute (3.83°) destoa da trajetória da estrela nos dias vizinhos em ~141° — possível erro de digitação
+      - linha 219 MuEridani: Azimute (124.42°) destoa da trajetória da estrela nos dias vizinhos em ~46° — possível erro de digitação
+      - linha 204 fEridani: Altitude (-37.53°) destoa da trajetória da estrela nos dias vizinhos em ~17° — possível erro de digitação
+   [30/08/2026] aba '30082026 - concluído'
+      - linha 198 KappaEridani: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 482 Achernar: [151 | 31 | 16.2 | 01 | 37 | 14.2] -> [151 | 31 | 16.2 | 01 | 37 | 14.2]
+      linha 483 ChiEridani: [148 | 30 | 10.5 | -04 | 00 | 07.5] -> [148 | 30 | 10.5 | -04 | 00 | 07.5]
+      linha 484 PhiEridani: [150 | 28 | 20.7 | -06 | 39 | 44.9] -> [150 | 28 | 20.7 | -06 | 39 | 44.9]
+      linha 485 KappaEridani: [148 | 47 | 57.5 | -10 | 29 | 19.2] -> [148 | 47 | 57.5 | -10 | 29 | 19.2]
+      linha 486 sEridani: [146 | 53 | 27.2 | -15 | 27 | 54.3] -> [146 | 53 | 27.2 | -15 | 27 | 54.3]
+      linha 487 IotaEridani: [144 | 46 | 28.9 | -17 | 43 | 50.0] -> [144 | 46 | 28.9 | -17 | 43 | 50.0]
+      linha 488 Theta¹Eridani: [147 | 41 | 07.9 | -19 | 42 | 34.0] -> [147 | 41 | 07.9 | -19 | 42 | 34.0]
+      linha 489 82Eridani: [152 | 53 | 45.1 | -20 | 05 | 58.7] -> [152 | 53 | 45.1 | -20 | 05 | 58.7]
+      linha 490 fEridani: [154 | 36 | 04.2 | -27 | 36 | 56.1] -> [154 | 36 | 04.2 | -27 | 36 | 56.1]
+      linha 491 gEridani: [153 | 56 | 34.9 | -28 | 56 | 15.0] -> [153 | 56 | 34.9 | -28 | 56 | 15.0]
+      linha 492 Upsilon4Eridani: [158 | 41 | 15.8 | -33 | 45 | 43.1] -> [158 | 41 | 15.8 | -33 | 45 | 43.1]
+      linha 493 Upsilon³Eridani: [160 | 12 | 04.6 | -34 | 04 | 08.2] -> [160 | 12 | 04.6 | -34 | 04 | 08.2]
+      linha 494 Upsilon²Eridani: [161 | 26 | 25.9 | -38 | 10 | 21.2] -> [161 | 26 | 25.9 | -38 | 10 | 21.2]
+      linha 495 Tau6Eridani: [144 | 43 | 05.7 | -39 | 25 | 52.2] -> [144 | 43 | 05.7 | -39 | 25 | 52.2]
+      linha 496 Tau5Eridani: [140 | 22 | 23.8 | -38 | 49 | 42.2] -> [140 | 22 | 23.8 | -38 | 49 | 42.2]
+      linha 497 Tau4eridani: [137 | 21 | 49.8 | -36 | 31 | 10.0] -> [137 | 21 | 49.8 | -36 | 31 | 10.0]
+      linha 498 Tau³Eridani: [135 | 33 | 51.5 | -32 | 24 | 32.8] -> [135 | 33 | 51.5 | -32 | 24 | 32.8]
+      linha 499 Tau¹Eridani: [127 | 54 | 19.6 | -32 | 40 | 35.7] -> [127 | 54 | 19.6 | -32 | 40 | 35.7]
+      linha 500 Azha: [120 | 12 | 01.5 | -40 | 36 | 58.3] -> [120 | 12 | 01.5 | -40 | 36 | 58.3]
+      linha 501 Zibal: [123 | 55 | 12.8 | -44 | 33 | 05.2] -> [123 | 55 | 12.8 | -44 | 33 | 05.2]
+      linha 502 EpsilonEridani: [128 | 28 | 45.5 | -47 | 24 | 07.0] -> [128 | 28 | 45.5 | -47 | 24 | 07.0]
+      linha 503 DeltaEridani: [131 | 24 | 22.9 | -49 | 04 | 20.8] -> [131 | 24 | 22.9 | -49 | 04 | 20.8]
+      linha 504 NuEridani: [141 | 41 | 27.6 | -62 | 34 | 40.4] -> [141 | 41 | 27.6 | -62 | 34 | 40.4]
+      linha 505 MuEridani: [145 | 47 | 38.5 | -63 | 56 | 27.2] -> [145 | 47 | 38.5 | -63 | 56 | 27.2]
+      linha 506 OmegaEridani: [151 | 47 | 39.6 | -62 | 55 | 35.3] -> [151 | 47 | 39.6 | -62 | 55 | 35.3]
+      linha 507 Cursa: [159 | 14 | 15.1 | -64 | 43 | 28.0] -> [159 | 14 | 15.1 | -64 | 43 | 28.0]
+      linha 508 LambdaEridani: [162 | 25 | 36.2 | -61 | 20 | 18.0] -> [162 | 25 | 36.2 | -61 | 20 | 18.0]
+      linha 509 53Eridani: [153 | 04 | 31.1 | -53 | 23 | 10.5] -> [153 | 04 | 31.1 | -53 | 23 | 10.5]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 450 Achernar: [149 | 06 | 08.5 | 05 | 36 | 30.7] -> [149 | 06 | 08.5 | 05 | 36 | 30.7]
+      linha 451 ChiEridani: [145 | 25 | 26.6 | 00 | 50 | 56.6] -> [145 | 25 | 26.6 | 00 | 50 | 56.6]
+      linha 452 PhiEridani: [147 | 03 | 28.0 | -01 | 36 | 46.1] -> [147 | 03 | 28.0 | -01 | 36 | 46.1]
+      linha 453 KappaEridani: [144 | 56 | 03.7 | -05 | 53 | 29.6] -> [144 | 56 | 03.7 | -05 | 53 | 29.6]
+      linha 454 sEridani: [142 | 27 | 03.2 | -10 | 36 | 05.5] -> [142 | 27 | 03.2 | -10 | 36 | 05.5]
+      linha 455 IotaEridani: [140 | 06 | 55.4 | -12 | 36 | 15.6] -> [140 | 06 | 55.4 | -12 | 36 | 15.6]
+      linha 456 Theta¹Eridani: [142 | 40 | 54.1 | -14 | 54 | 25.4] -> [142 | 40 | 54.1 | -14 | 54 | 25.4]
+      linha 457 82Eridani: [147 | 40 | 05.9 | -15 | 55 | 45.3] -> [147 | 40 | 05.9 | -15 | 55 | 45.3]
+      linha 458 fEridani: [148 | 12 | 25.6 | -23 | 36 | 10.6] -> [148 | 12 | 25.6 | -23 | 36 | 10.6]
+      linha 459 gEridani: [147 | 22 | 26.1 | -24 | 48 | 50.0] -> [147 | 22 | 26.1 | -24 | 48 | 50.0]
+      linha 460 Upsilon4Eridani: [151 | 04 | 44.2 | -30 | 11 | 18.5] -> [151 | 04 | 44.2 | -30 | 11 | 18.5]
+      linha 461 Upsilon³Eridani: [152 | 27 | 42.3 | -30 | 41 | 20.4] -> [152 | 27 | 42.3 | -30 | 41 | 20.4]
+      linha 462 Upsilon²Eridani: [152 | 50 | 30.3 | -34 | 54 | 02.5] -> [152 | 50 | 30.3 | -34 | 54 | 02.5]
+      linha 463 Tau6Eridani: [136 | 59 | 17.4 | -34 | 07 | 04.4] -> [136 | 59 | 17.4 | -34 | 07 | 04.4]
+      linha 464 Tau5Eridani: [133 | 04 | 43.8 | -33 | 03 | 38.7] -> [133 | 04 | 43.8 | -33 | 03 | 38.7]
+      linha 465 Tau4eridani: [130 | 38 | 37.0 | -30 | 28 | 08.2] -> [130 | 38 | 37.0 | -30 | 28 | 08.2]
+      linha 466 Tau³Eridani: [129 | 31 | 07.1 | -26 | 12 | 46.2] -> [129 | 31 | 07.1 | -26 | 12 | 46.2]
+      linha 467 Tau¹Eridani: [122 | 20 | 38.5 | -25 | 48 | 01.4] -> [122 | 20 | 38.5 | -25 | 48 | 01.4]
+      linha 468 Azha: [114 | 27 | 02.0 | -33 | 08 | 54.6] -> [114 | 27 | 02.0 | -33 | 08 | 54.6]
+      linha 469 Zibal: [117 | 20 | 58.6 | -37 | 19 | 00.7] -> [117 | 20 | 58.6 | -37 | 19 | 00.7]
+      linha 470 EpsilonEridani: [121 | 00 | 16.8 | -40 | 29 | 24.1] -> [121 | 00 | 16.8 | -40 | 29 | 24.1]
+      linha 471 DeltaEridani: [123 | 18 | 55.4 | -42 | 23 | 05.0] -> [123 | 18 | 55.4 | -42 | 23 | 05.0]
+      linha 472 NuEridani: [128 | 39 | 10.4 | -56 | 37 | 38.9] -> [128 | 39 | 10.4 | -56 | 37 | 38.9]
+      linha 473 MuEridani: [131 | 27 | 41.3 | -58 | 21 | 20.1] -> [131 | 27 | 41.3 | -58 | 21 | 20.1]
+      linha 474 OmegaEridani: [136 | 51 | 27.6 | -57 | 59 | 41.6] -> [136 | 51 | 27.6 | -57 | 59 | 41.6]
+      linha 475 Cursa: [142 | 09 | 43.3 | -60 | 34 | 34.8] -> [142 | 09 | 43.3 | -60 | 34 | 34.8]
+      linha 476 LambdaEridani: [146 | 38 | 27.2 | -57 | 41 | 54.0] -> [146 | 38 | 27.2 | -57 | 41 | 54.0]
+      linha 477 53Eridani: [141 | 26 | 31.5 | -48 | 49 | 27.4] -> [141 | 26 | 31.5 | -48 | 49 | 27.4]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 438 Achernar: [148 | 24 | 48.1 | 07 | 02 | 11.1] -> [148 | 24 | 48.1 | 07 | 02 | 11.1]
+      linha 439 ChiEridani: nome da estrela 'Chi Eridani' -> 'ChiEridani' (espaços removidos)
+      linha 439 ChiEridani: [144 | 31 | 30.4 | 02 | 19 | 03.5] -> [144 | 31 | 30.4 | 02 | 19 | 03.5]
+      linha 440 PhiEridani: nome da estrela 'Phi Eridani' -> 'PhiEridani' (espaços removidos)
+      linha 440 PhiEridani: [146 | 02 | 47.9 | -00 | 10 | 46.1] -> [146 | 02 | 47.9 | -00 | 10 | 46.1]
+      linha 441 KappaEridani: nome da estrela 'Kappa Eridani' -> 'KappaEridani' (espaços removidos)
+      linha 441 KappaEridani: [143 | 47 | 00.4 | -04 | 08 | 24.5] -> [143 | 47 | 00.4 | -04 | 08 | 24.5]
+      linha 442 sEridani: nome da estrela 's Eridani' -> 'sEridani' (espaços removidos)
+      linha 442 sEridani: [141 | 07 | 28.4 | -08 | 52 | 09.2] -> [141 | 07 | 28.4 | -08 | 52 | 09.2]
+      linha 443 IotaEridani: nome da estrela 'Iota Eridani' -> 'IotaEridani' (espaços removidos)
+      linha 443 IotaEridani: [138 | 43 | 34.8 | -10 | 46 | 57.5] -> [138 | 43 | 34.8 | -10 | 46 | 57.5]
+      linha 444 Acamar: [141 | 10 | 52.9 | -13 | 10 | 48.9] -> [141 | 10 | 52.9 | -13 | 10 | 48.9]
+      linha 445 82Eridani: nome da estrela '82 Eridani' -> '82Eridani' (espaços removidos)
+      linha 445 82Eridani: [146 | 05 | 01.7 | -14 | 23 | 56.1] -> [146 | 05 | 01.7 | -14 | 23 | 56.1]
+      linha 446 fEridani: nome da estrela 'f Eridani' -> 'fEridani' (espaços removidos)
+      linha 446 fEridani: [146 | 15 | 57.8 | -22 | 05 | 14.5] -> [146 | 15 | 57.8 | -22 | 05 | 14.5]
+      linha 447 gEridani: nome da estrela 'g Eridani' -> 'gEridani' (espaços removidos)
+      linha 447 gEridani: [145 | 23 | 05.4 | -23 | 15 | 47.6] -> [145 | 23 | 05.4 | -23 | 15 | 47.6]
+      linha 448 Upsilon4Eridani: nome da estrela 'Upsilon4 Eridani' -> 'Upsilon4Eridani' (espaços removidos)
+      linha 448 Upsilon4Eridani: [148 | 45 | 34.8 | -28 | 47 | 05.0] -> [148 | 45 | 34.8 | -28 | 47 | 05.0]
+      linha 449 Upsilon³Eridani: nome da estrela 'Upsilon³ Eridani' -> 'Upsilon³Eridani' (espaços removidos)
+      linha 449 Upsilon³Eridani: [150 | 05 | 38.1 | -29 | 20 | 35.1] -> [150 | 05 | 38.1 | -29 | 20 | 35.1]
+      linha 450 Upsilon²Eridani: nome da estrela 'Upsilon² Eridani' -> 'Upsilon²Eridani' (espaços removidos)
+      linha 450 Upsilon²Eridani: [150 | 13 | 03.2 | -33 | 33 | 56.1] -> [150 | 13 | 03.2 | -33 | 33 | 56.1]
+      linha 451 Tau6Eridani: nome da estrela 'Tau6 Eridani' -> 'Tau6Eridani' (espaços removidos)
+      linha 451 Tau6Eridani: [134 | 43 | 37.0 | -32 | 10 | 02.8] -> [134 | 43 | 37.0 | -32 | 10 | 02.8]
+      linha 452 Tau5Eridani: nome da estrela 'Tau5 Eridani' -> 'Tau5Eridani' (espaços removidos)
+      linha 452 Tau5Eridani: [130 | 57 | 27.2 | -30 | 58 | 48.5] -> [130 | 57 | 27.2 | -30 | 58 | 48.5]
+      linha 453 Tau4Eridani: nome da estrela 'Tau4 Eridani' -> 'Tau4Eridani' (espaços removidos)
+      linha 453 Tau4Eridani: [128 | 41 | 16.0 | -28 | 18 | 47.4] -> [128 | 41 | 16.0 | -28 | 18 | 47.4]
+      linha 454 Tau³Eridani: nome da estrela 'Tau³ Eridani' -> 'Tau³Eridani' (espaços removidos)
+      linha 454 Tau³Eridani: [127 | 44 | 59.9 | -24 | 01 | 31.0] -> [127 | 44 | 59.9 | -24 | 01 | 31.0]
+      linha 455 Tau¹Eridani: nome da estrela 'Tau¹ Eridani' -> 'Tau¹Eridani' (espaços removidos)
+      linha 455 Tau¹Eridani: [120 | 43 | 27.5 | -23 | 24 | 48.8] -> [120 | 43 | 27.5 | -23 | 24 | 48.8]
+      linha 456 Azha: [112 | 48 | 14.1 | -30 | 34 | 58.5] -> [112 | 48 | 14.1 | -30 | 34 | 58.5]
+      linha 457 Zibal: [115 | 29 | 35.4 | -34 | 48 | 32.5] -> [115 | 29 | 35.4 | -34 | 48 | 32.5]
+      linha 458 EpsilonEridani: nome da estrela 'Epsilon Eridani' -> 'EpsilonEridani' (espaços removidos)
+      linha 458 EpsilonEridani: [118 | 54 | 43.0 | -38 | 03 | 49.5] -> [118 | 54 | 43.0 | -38 | 03 | 49.5]
+      linha 459 DeltaEridani: nome da estrela 'Delta Eridani' -> 'DeltaEridani' (espaços removidos)
+      linha 459 DeltaEridani: [121 | 03 | 37.4 | -40 | 00 | 52.7] -> [121 | 03 | 37.4 | -40 | 00 | 52.7]
+      linha 460 NuEridani: nome da estrela 'Nu Eridani' -> 'NuEridani' (espaços removidos)
+      linha 460 NuEridani: [125 | 15 | 11.6 | -54 | 13 | 20.8] -> [125 | 15 | 11.6 | -54 | 13 | 20.8]
+      linha 461 MuEridani: nome da estrela 'Mu Eridani' -> 'MuEridani' (espaços removidos)
+      linha 461 MuEridani: [127 | 44 | 02.7 | -56 | 11 | 49.8] -> [127 | 44 | 02.7 | -56 | 11 | 49.8]
+      linha 462 OmegaEridani: nome da estrela 'Omega Eridani' -> 'OmegaEridani' (espaços removidos)
+      linha 462 OmegaEridani: [132 | 51 | 57.2 | -56 | 00 | 33.2] -> [132 | 51 | 57.2 | -56 | 00 | 33.2]
+      linha 463 Cursa: [137 | 33 | 09.0 | -58 | 46 | 11.9] -> [137 | 33 | 09.0 | -58 | 46 | 11.9]
+      linha 464 LambdaEridani: nome da estrela 'Lambda Eridani' -> 'LambdaEridani' (espaços removidos)
+      linha 464 LambdaEridani: [142 | 11 | 57.9 | -56 | 04 | 05.4] -> [142 | 11 | 57.9 | -56 | 04 | 05.4]
+      linha 465 53Eridani: nome da estrela '53 Eridani' -> '53Eridani' (espaços removidos)
+      linha 465 53Eridani: [138 | 07 | 28.0 | -47 | 00 | 56.5] -> [138 | 07 | 28.0 | -47 | 00 | 56.5]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 196 Achernar: [147 | 47 | 03.5 | 08 | 29 | 17.5] -> [147 | 47 | 03.5 | 08 | 29 | 17.5]
+      linha 197 ChiEridani: [143 | 41 | 24.3 | 03 | 51 | 52.3] -> [143 | 41 | 24.3 | 03 | 51 | 52.3]
+      linha 198 PhiEridani: [145 | 05 | 57.5 | 01 | 09 | 34.8] -> [145 | 05 | 57.5 | 01 | 09 | 34.8]
+      linha 199 KappaEridani: [142 | 42 | 02.0 | -02 | 00 | 39.5] -> [142 | 42 | 02.0 | -02 | 00 | 39.5]
+      linha 200 sEridani: [139 | 52 | 22.4 | -07 | 05 | 16.2] -> [139 | 52 | 22.4 | -07 | 05 | 16.2]
+      linha 201 IotaEridani: [137 | 24 | 57.2 | -08 | 54 | 40.8] -> [137 | 24 | 57.2 | -08 | 54 | 40.8]
+      linha 202 Theta¹Eridani/Acamar: [139 | 45 | 43.3 | -11 | 23 | 52.3] -> [139 | 45 | 43.3 | -11 | 23 | 52.3]
+      linha 203 82Eridani: [144 | 34 | 39.7 | -12 | 48 | 21.2] -> [144 | 34 | 39.7 | -12 | 48 | 21.2]
+      linha 204 fEridani: [03 | 49 | 35.8 | -37 | 31 | 57.4] -> [03 | 49 | 35.8 | -37 | 31 | 57.4]
+      linha 205 gEridani: [143 | 29 | 40.7 | -21 | 38 | 04.4] -> [143 | 29 | 40.7 | -21 | 38 | 04.4]
+      linha 206 Upsilon4Eridani: [146 | 33 | 02.9 | -27 | 17 | 11.0] -> [146 | 33 | 02.9 | -27 | 17 | 11.0]
+      linha 207 Upsilon³Eridani: [147 | 50 | 07.8 | -27 | 53 | 57.1] -> [147 | 50 | 07.8 | -27 | 53 | 57.1]
+      linha 208 Upsilon²Eridani: [147 | 43 | 10.0 | -32 | 07 | 18.5] -> [147 | 43 | 10.0 | -32 | 07 | 18.5]
+      linha 209 Tau6Eridani: [132 | 36 | 32.4 | -30 | 08 | 30.0] -> [132 | 36 | 32.4 | -30 | 08 | 30.0]
+      linha 210 Tau5Eridani: [128 | 58 | 26.1 | -28 | 50 | 01.6] -> [128 | 58 | 26.1 | -28 | 50 | 01.6]
+      linha 211 Tau4eridani: [126 | 51 | 25.3 | -26 | 05 | 58.4] -> [126 | 51 | 25.3 | -26 | 05 | 58.4]
+      linha 212 Tau³Eridani: [126 | 05 | 24.9 | -21 | 47 | 11.1] -> [126 | 05 | 24.9 | -21 | 47 | 11.1]
+      linha 213 Tau¹Eridani: [119 | 12 | 16.4 | -20 | 59 | 15.0] -> [119 | 12 | 16.4 | -20 | 59 | 15.0]
+      linha 214 Azha: [111 | 15 | 56.6 | -27 | 59 | 13.8] -> [111 | 15 | 56.6 | -27 | 59 | 13.8]
+      linha 215 Zibal: [113 | 46 | 14.1 | -32 | 15 | 48.6] -> [113 | 46 | 14.1 | -32 | 15 | 48.6]
+      linha 216 EpsilonEridani: [116 | 58 | 48.7 | -35 | 35 | 23.7] -> [116 | 58 | 48.7 | -35 | 35 | 23.7]
+      linha 217 DeltaEridani: [118 | 59 | 04.8 | -37 | 35 | 23.8] -> [118 | 59 | 04.8 | -37 | 35 | 23.8]
+      linha 218 NuEridani: [122 | 13 | 22.8 | -52 | 03 | 36.1] -> [122 | 13 | 22.8 | -52 | 03 | 36.1]
+      linha 219 MuEridani: [124 | 25 | 25.4 | -53 | 56 | 00.3] -> [124 | 25 | 25.4 | -53 | 56 | 00.3]
+      linha 220 OmegaEridani: [129 | 17 | 34.5 | -53 | 53 | 51.9] -> [129 | 17 | 34.5 | -53 | 53 | 51.9]
+      linha 221 Cursa: [133 | 25 | 58.2 | -56 | 48 | 22.1] -> [133 | 25 | 58.2 | -56 | 48 | 22.1]
+      linha 222 LambdaEridani: [138 | 09 | 30.2 | -54 | 16 | 26.9] -> [138 | 09 | 30.2 | -54 | 16 | 26.9]
+      linha 223 53Eridani: [135 | 03 | 51.9 | -45 | 05 | 27.8] -> [135 | 03 | 51.9 | -45 | 05 | 27.8]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 195 Achernar: [147 | 12 | 57.8 | 09 | 59 | 17.3] -> [147 | 12 | 57.8 | 09 | 59 | 17.3]
+      linha 196 ChiEridani: [142 | 55 | 09.1 | 05 | 30 | 35.8] -> [142 | 55 | 09.1 | 05 | 30 | 35.8]
+      linha 197 PhiEridani: [144 | 12 | 57.2 | 02 | 41 | 32.2] -> [144 | 12 | 57.2 | 02 | 41 | 32.2]
+      linha 198 KappaEridani: [141 | 41 | 06.8 | -00 | 15 | 52.8] -> [141 | 41 | 06.8 | -00 | 15 | 52.8]
+      linha 199 sEridani: [138 | 41 | 40.4 | -05 | 15 | 39.7] -> [138 | 41 | 40.4 | -05 | 15 | 39.7]
+      linha 200 IotaEridani: [136 | 10 | 55.0 | -06 | 59 | 39.2] -> [136 | 10 | 55.0 | -06 | 59 | 39.2]
+      linha 201 Theta¹Eridani/Acamar: [138 | 25 | 18.2 | -09 | 33 | 50.2] -> [138 | 25 | 18.2 | -09 | 33 | 50.2]
+      linha 202 82Eridani: [143 | 08 | 56.4 | -11 | 09 | 15.8] -> [143 | 08 | 56.4 | -11 | 09 | 15.8]
+      linha 203 fEridani: [142 | 39 | 56.9 | -18 | 49 | 50.3] -> [142 | 39 | 56.9 | -18 | 49 | 50.3]
+      linha 204 gEridani: [141 | 42 | 05.2 | -19 | 56 | 00.6] -> [141 | 42 | 05.2 | -19 | 56 | 00.6]
+      linha 205 Upsilon4Eridani: [144 | 27 | 05.5 | -25 | 42 | 00.5] -> [144 | 27 | 05.5 | -25 | 42 | 00.5]
+      linha 206 Upsilon³Eridani: [145 | 41 | 10.8 | -26 | 21 | 50.7] -> [145 | 41 | 10.8 | -26 | 21 | 50.7]
+      linha 207 Upsilon²Eridani: [145 | 20 | 50.3 | -30 | 34 | 38.5] -> [145 | 20 | 50.3 | -30 | 34 | 38.5]
+      linha 208 Tau6Eridani: [130 | 37 | 30.3 | -28 | 02 | 52.7] -> [130 | 37 | 30.3 | -28 | 02 | 52.7]
+      linha 209 Tau5Eridani: [127 | 07 | 03.8 | -26 | 37 | 42.0] -> [127 | 07 | 03.8 | -26 | 37 | 42.0]
+      linha 210 Tau4eridani: [125 | 08 | 30.3 | -23 | 50 | 02.2] -> [125 | 08 | 30.3 | -23 | 50 | 02.2]
+      linha 211 Tau³Eridani: [124 | 31 | 53.6 | -19 | 30 | 04.2] -> [124 | 31 | 53.6 | -19 | 30 | 04.2]
+      linha 212 Tau¹Eridani: [117 | 46 | 33.3 | -18 | 31 | 32.5] -> [117 | 46 | 33.3 | -18 | 31 | 32.5]
+      linha 213 Azha: [109 | 49 | 23.1 | -25 | 21 | 53.8] -> [109 | 49 | 23.1 | -25 | 21 | 53.8]
+      linha 214 Zibal: [112 | 09 | 56.7 | -29 | 41 | 06.6] -> [112 | 09 | 56.7 | -29 | 41 | 06.6]
+      linha 215 EpsilonEridani: [115 | 11 | 24.9 | -33 | 04 | 29.2] -> [115 | 11 | 24.9 | -33 | 04 | 29.2]
+      linha 216 DeltaEridani: [117 | 04 | 02.0 | -35 | 07 | 04.6] -> [117 | 04 | 02.0 | -35 | 07 | 04.6]
+      linha 217 NuEridani: [119 | 30 | 31.1 | -49 | 39 | 21.7] -> [119 | 30 | 31.1 | -49 | 39 | 21.7]
+      linha 218 MuEridani: [212 | 28 | 15.5 | -51 | 34 | 59.2] -> [212 | 28 | 15.5 | -51 | 34 | 59.2]
+      linha 219 OmegaEridani: [126 | 05 | 19.6 | -51 | 40 | 52.8] -> [126 | 05 | 19.6 | -51 | 40 | 52.8]
+      linha 220 Cursa: [129 | 45 | 07.8 | -54 | 42 | 40.2] -> [129 | 45 | 07.8 | -54 | 42 | 40.2]
+      linha 221 LambdaEridani: [134 | 29 | 27.3 | -52 | 20 | 22.9] -> [134 | 29 | 27.3 | -52 | 20 | 22.9]
+      linha 222 53Eridani: [132 | 14 | 36.2 | -43 | 03 | 52.6] -> [132 | 14 | 36.2 | -43 | 03 | 52.6]
