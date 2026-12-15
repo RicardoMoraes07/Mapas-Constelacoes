@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Fomalhaut	13/06/2026	-90	-90	-90	-90	-90	-90
+EpsilonPiscisAustrini	13/06/2026	-90	-90	-90	-90	-90	-90
+EtaPiscisAustrini	13/06/2026	-90	-90	-90	-90	-90	-90
+ThetaPiscisAustrini	13/06/2026	-90	-90	-90	-90	-90	-90
+TauPiscisAustrini	13/06/2026	-90	-90	-90	-90	-90	-90
+BetaPiscisAustrini	13/06/2026	-90	-90	-90	-90	-90	-90
+DeltaPiscisAustrini	13/06/2026	-90	-90	-90	-90	-90	-90

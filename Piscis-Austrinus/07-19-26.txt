@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Fomalhaut	19/07/2026	121	44	56.3	-0	27	11.1
+EpsilonPiscisAustrini	19/07/2026	117	59	23.4	1	45	31.2
+EtaPiscisAustrini	19/07/2026	116	36	00.4	10	20	32.3
+ThetaPiscisAustrini	19/07/2026	118	16	26.3	13	41	50.3
+TauPiscisAustrini	19/07/2026	121	9	19.4	9	32	31.1
+BetaPiscisAustrini	19/07/2026	122	19	35.5	5	14	57.1
+DeltaPiscisAustrini	19/07/2026	124	18	39.8	0	45	21.5

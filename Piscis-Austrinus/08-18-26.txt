@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Farmalhaut	18/08/2026	114	45	43.2	23	41	00.2
+EpsilonPiscisAustrini	18/08/2026	111	19	28.2	26	59	41.6
+EtaPiscisAustrini	18/08/2026	111	54	52.2	35	53	25.1
+ThetaPiscisAustrini	18/08/2026	114	53	01.0	38	48	14.4
+TauPiscisAustrini	18/08/2026	117	00	40.3	34	03	40.3
+BetaPiscisAustrini	18/08/2026	117	03	16.9	29	33	31.3
+DeltaPiscisAustrini	18/08/2026	117	51	57.6	24	27	25.6

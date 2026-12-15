@@ -1,0 +1,21 @@
+CORREÇÕES DE COORDENADAS — Piscis-Austrinus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+07-19-26.txt | Fomalhaut | 121 44 56.3 / 0 27 49.6 -> 121 44 56.3 / -0 27 11.1 | sinal da altitude invertido
+
+Total: 1 linha(s) corrigida(s) em 1 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+08-18-26.txt | Farmalhaut | -90 -90 -90 / -90 -90 -90 -> 114 45 43.2 / 23 41 00.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EpsilonPiscisAustrini | -90 -90 -90 / -90 -90 -90 -> 111 19 28.2 / 26 59 41.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EtaPiscisAustrini | -90 -90 -90 / -90 -90 -90 -> 111 54 52.2 / 35 53 25.1 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ThetaPiscisAustrini | -90 -90 -90 / -90 -90 -90 -> 114 53 01.0 / 38 48 14.4 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | TauPiscisAustrini | -90 -90 -90 / -90 -90 -90 -> 117 00 40.3 / 34 03 40.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | BetaPiscisAustrini | -90 -90 -90 / -90 -90 -90 -> 117 03 16.9 / 29 33 31.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | DeltaPiscisAustrini | -90 -90 -90 / -90 -90 -90 -> 117 51 57.6 / 24 27 25.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+
+Total: 7 linha(s) preenchida(s) em 1 arquivo(s).
