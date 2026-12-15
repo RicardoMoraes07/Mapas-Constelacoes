@@ -1,0 +1,142 @@
+LOG DA CONSTELAÇÃO: Lynx
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Lynx   |   Arquivos gerados: 31  (8 com dados da planilha, 23 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'LYNX' (24 linhas), 'Lynx' (36 linhas)  -> padronizado como 'Lynx' / pasta 'Lynx'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   12/08/2026  (08-12-26.txt) — aba '12082026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   21/08/2026  (08-21-26.txt) — aba '21082026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+   30/08/2026  (08-30-26.txt) — aba '30082026 - concluído' não contém Lynx. Lista de estrelas copiada do dia 22/06/2026: 2Lyncis, 15Lyncis, 21Lyncis, 31Lyncis, 10UrsaeMajoris, HD3612, 38Lyncis, AlphaLyncis
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   '10UrsaeMajoris' (2 dia(s)) e '10UrsaeMarjoris' (6 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        '10UrsaeMajoris': 04/06/2026, 22/06/2026
+        '10UrsaeMarjoris': 01/06/2026, 07/06/2026, 10/06/2026, 13/06/2026, 16/06/2026, 19/06/2026
+   '10UrsaeMajoris' tem nome de estrela de Ursa Major (…ursaemajoris) mas está registrada em Lynx (04/06/2026, 22/06/2026) — verificar.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   '10UrsaeMajoris' aparece só em 2 de 8 dias: 04/06/2026, 22/06/2026
+   '10UrsaeMarjoris' ausente em 2 de 8 dias: 04/06/2026, 22/06/2026
+   '15Lyncis' ausente em 1 de 8 dias: 04/06/2026
+   '21Lyncis' ausente em 1 de 8 dias: 04/06/2026
+   '2Lyncis' ausente em 1 de 8 dias: 04/06/2026
+   '31Lyncis' ausente em 1 de 8 dias: 04/06/2026
+   'HD3612' aparece só em 1 de 8 dias: 22/06/2026
+   'HR3612' ausente em 1 de 8 dias: 22/06/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [07/06/2026] aba '07062026 - Concluído'
+      - linha 255 31Lyncis: Alt(min) fora do intervalo 0–59 (-15)
+   [19/06/2026] aba '19062026 - concluído'
+      - linha 336 HR3612: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 370 AlphaLyncis: [315° | 39' | 41.1" | 15 | 57' | 01.7"] -> [315 | 39 | 41.1 | 15 | 57 | 01.7]
+      linha 371 38Lyncis: [317° | 22' | 57.8" | 14 | 09' | 26.5"] -> [317 | 22 | 57.8 | 14 | 09 | 26.5]
+      linha 372 HR3612: [317° | 17' | 28.2" | 11 | 13' | 53.6"] -> [317 | 17 | 28.2 | 11 | 13 | 53.6]
+      linha 373 10UrsaeMarjoris: [319° | 25' | 15.0" | 8 | 26' | 05.2"] -> [319 | 25 | 15.0 | 8 | 26 | 05.2]
+      linha 374 31Lyncis: [317° | 01' | 41.2" | 1 | 56' | 15.9"] -> [317 | 01 | 41.2 | 1 | 56 | 15.9]
+      linha 375 21Lyncis: [318° | 50' | 06.4" | -9 | 37' | 05.7"] -> [318 | 50 | 06.4 | -9 | 37 | 05.7]
+      linha 376 15Lyncis: [326° | 57' | 19.7" | -16 | 00' | 25.8"] -> [326 | 57 | 19.7 | -16 | 00 | 25.8]
+      linha 377 2Lyncis: [327° | 04' | 08.5" | -20 | 55' | 32.2"] -> [327 | 04 | 08.5 | -20 | 55 | 32.2]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 353 AlphaLyncis: [314° | 11' | 47.9" | 14° | 02' | 07.0"] -> [314 | 11 | 47.9 | 14 | 02 | 07.0]
+      linha 354 38Lyncis: [315° | 58' | 10.5" | 12° | 18' | 18.5"] -> [315 | 58 | 10.5 | 12 | 18 | 18.5]
+      linha 355 HR3612: [315° | 59' | 11.7" | 09° | 22' | 54.8"] -> [315 | 59 | 11.7 | 09 | 22 | 54.8]
+      linha 356 10UrsaeMajoris: [318° | 12' | 30.9" | 06° | 40' | 22.2"] -> [318 | 12 | 30.9 | 06 | 40 | 22.2]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 251 AlphaLyncis: [312 | 53 | 42.8 | 12 | 13 | 56.2] -> [312 | 53 | 42.8 | 12 | 13 | 56.2]
+      linha 252 38Lyncis: [314 | 42 | 52.4 | 10 | 33 | 46.9] -> [314 | 42 | 52.4 | 10 | 33 | 46.9]
+      linha 253 HR3612: [314 | 49 | 54.8 | 7 | 38 | 58.2] -> [314 | 49 | 54.8 | 7 | 38 | 58.2]
+      linha 254 10UrsaeMarjoris: Az(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 254 10UrsaeMarjoris: [317 | 8 | 17/08/2026 | 5 | 1 | 52.0] -> [317 | 8 | 17.8 | 5 | 1 | 52.0]
+      linha 255 31Lyncis: Alt(sec): célula convertida pelo Excel em data (04/08/2026) -> reconstruída como '4.8'
+      linha 255 31Lyncis: [315 | 13 | 45.6 | -1 | -15 | 04/08/2026] -> [315 | 13 | 45.6 | -1 | -15 | 4.8]
+      linha 256 21Lyncis: Alt(sec): célula convertida pelo Excel em data (25/06/2026) -> reconstruída como '25.6'
+      linha 256 21Lyncis: [317 | 50 | 40.9 | -13 | 4 | 25/06/2026] -> [317 | 50 | 40.9 | -13 | 4 | 25.6]
+      linha 257 15Lyncis: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 257 15Lyncis: [326 | 34 | 18/09/2026 | -18 | 49 | 39.1] -> [326 | 34 | 18.9 | -18 | 49 | 39.1]
+      linha 258 2Lyncis: Alt(sec): célula convertida pelo Excel em data (09/03/2026) -> reconstruída como '9.3'
+      linha 258 2Lyncis: [327 | 7 | 58.1 | -23 | 43 | 09/03/2026] -> [327 | 7 | 58.1 | -23 | 43 | 9.3]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 365 AlphaLyncis: [311° | 28' | 52.9" | 09° | 53' | 37.3"] -> [311 | 28 | 52.9 | 09 | 53 | 37.3]
+      linha 366 38Lyncis: [313° | 20' | 47.2" | 08° | 17' | 35.2"] -> [313 | 20 | 47.2 | 08 | 17 | 35.2]
+      linha 367 HR3612: [313° | 34' | 08.9" | 05° | 24' | 11.4"] -> [313 | 34 | 08.9 | 05 | 24 | 11.4]
+      linha 368 10UrsaeMarjoris: [315° | 57' | 48.2" | 02° | 54' | 30.3"] -> [315 | 57 | 48.2 | 02 | 54 | 30.3]
+      linha 369 31Lyncis: [314° | 18' | 23.0" | -04° | 06' | 37.2"] -> [314 | 18 | 23.0 | -04 | 06 | 37.2]
+      linha 370 21Lyncis: [317° | 21' | 24.7" | -15° | 14' | 01.5"] -> [317 | 21 | 24.7 | -15 | 14 | 01.5]
+      linha 371 15Lyncis: [326° | 25' | 30.6" | -20° | 37' | 34.6] -> [326 | 25 | 30.6 | -20 | 37 | 34.6]
+      linha 372 2Lyncis: [327° | 14' | 30.6" | -25° | 29' | 17.4"] -> [327 | 14 | 30.6 | -25 | 29 | 17.4]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 398 AlphaLyncis: [310° | 15' | 36.5" | 07° | 51' | 18.2"] -> [310 | 15 | 36.5 | 07 | 51 | 18.2]
+      linha 399 38Lyncis: [312° | 10' | 07.5" | 06° | 19' | 23.8"] -> [312 | 10 | 07.5 | 06 | 19 | 23.8]
+      linha 400 HR3612: [312° | 29' | 21.6" | 03° | 28' | 27.5"] -> [312 | 29 | 21.6 | 03 | 28 | 27.5]
+      linha 401 10UrsaeMarjoris: [314° | 57' | 58.7" | 01° | 08' | 30.9"] -> [314 | 57 | 58.7 | 01 | 08 | 30.9]
+      linha 402 31Lyncis: [313° | 32' | 49.6" | -06° | 11' | 35.6"] -> [313 | 32 | 49.6 | -06 | 11 | 35.6]
+      linha 403 21Lyncis: [317° | 00' | 55.9" | -17° | 04' | 41.4"] -> [317 | 00 | 55.9 | -17 | 04 | 41.4]
+      linha 404 15Lyncis: [326° | 23' | 53.3" | -22° | 07' | 02.1''] -> [326 | 23 | 53.3 | -22 | 07 | 02.1]
+      linha 405 2Lyncis: [327° | 27' | 42.1" | -26° | 56' | 26.8"] -> [327 | 27 | 42.1 | -26 | 56 | 26.8]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 246 AlphaLyncis: [309 | 06 | 07.4 | 05 | 35 | 23.1] -> [309 | 06 | 07.4 | 05 | 35 | 23.1]
+      linha 247 38Lyncis: [311 | 03 | 08.2 | 04 | 05 | 48.4] -> [311 | 03 | 08.2 | 04 | 05 | 48.4]
+      linha 248 HR3612: [311 | 28 | 03.3 | 01 | 10 | 54.7] -> [311 | 28 | 03.3 | 01 | 10 | 54.7]
+      linha 249 10UrsaeMarjoris: [314 | 01 | 30.8 | -01 | 13 | 50.2] -> [314 | 01 | 30.8 | -01 | 13 | 50.2]
+      linha 250 31Lyncis: [312 | 50 | 26.9 | -08 | 14 | 06.6] -> [312 | 50 | 26.9 | -08 | 14 | 06.6]
+      linha 251 21Lyncis: [316 | 43 | 55.8 | -18 | 59 | 34.3] -> [316 | 43 | 55.8 | -18 | 59 | 34.3]
+      linha 252 15Lyncis: [326 | 26 | 03.9 | -23 | 39 | 59.9] -> [326 | 26 | 03.9 | -23 | 39 | 59.9]
+      linha 253 2Lyncis: [327 | 45 | 14.2 | -28 | 26 | 28.8] -> [327 | 45 | 14.2 | -28 | 26 | 28.8]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 334 AlphaLyncis: [308° | 01' | 14.5" | 03° | 37' | 10.9"] -> [308 | 01 | 14.5 | 03 | 37 | 10.9]
+      linha 335 38Lyncis: [310° | 00' | 42.1" | 02° | 15' | 31.0"] -> [310 | 00 | 42.1 | 02 | 15 | 31.0]
+      linha 336 HR3612: [310° | 31' | 09.6" | -00° | 18' | 12.1"] -> [310 | 31 | 09.6 | -00 | 18 | 12.1]
+      linha 337 10UrsaeMarjoris: [313° | 09' | 23.5" | -02° | 49' | 41.8"] -> [313 | 09 | 23.5 | -02 | 49 | 41.8]
+      linha 338 31Lyncis: [312° | 12' | 18.0" | -10° | 16' | 59.0"] -> [312 | 12 | 18.0 | -10 | 16 | 59.0]
+      linha 339 21Lyncis: [316° | 31' | 32.5" | -20° | 54' | 00.7"] -> [316 | 31 | 32.5 | -20 | 54 | 00.7]
+      linha 340 15Lyncis: [326° | 32' | 54.3" | -25° | 11' | 52.0"] -> [326 | 32 | 54.3 | -25 | 11 | 52.0]
+      linha 341 2Lyncis: [328° | 07' | 53.5" | -29° | 54' | 46.8"] -> [328 | 07 | 53.5 | -29 | 54 | 46.8]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 345 2Lyncis: [328 | 35 | 44.8 | -31 | 23 | 50.6] -> [328 | 35 | 44.8 | -31 | 23 | 50.6]
+      linha 346 15Lyncis: Alt(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 346 15Lyncis: [326 | 44 | 17.0 | -26 | 45 | 11/07/2026] -> [326 | 44 | 17.0 | -26 | 45 | 11.7]
+      linha 347 21Lyncis: [316 | 23 | 20.0 | -22 | 50 | 45.6] -> [316 | 23 | 20.0 | -22 | 50 | 45.6]
+      linha 348 31Lyncis: [311 | 37 | 37.5 | -12 | 23 | 1.6] -> [311 | 37 | 37.5 | -12 | 23 | 1.6]
+      linha 349 10UrsaeMajoris: [312 | 20 | 43.9 | -5 | 18 | 58.2] -> [312 | 20 | 43.9 | -5 | 18 | 58.2]
+      linha 350 HD3612: [309 | 37 | 43.6 | -3 | 4 | 32.4] -> [309 | 37 | 43.6 | -3 | 4 | 32.4]
+      linha 351 38Lyncis: [309 | 1 | 49.2 | 0 | 11 | 34.1] -> [309 | 1 | 49.2 | 0 | 11 | 34.1]
+      linha 352 AlphaLyncis: [306 | 59 | 55.5 | 1 | 10 | 39.5] -> [306 | 59 | 55.5 | 1 | 10 | 39.5]
