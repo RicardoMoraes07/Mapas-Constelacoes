@@ -1,0 +1,353 @@
+LOG DA CONSTELAÇÃO: Ophiuchus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Ophiuchus   |   Arquivos gerados: 31  (31 com dados da planilha, 0 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Ophiuchus' (216 linhas)  -> padronizado como 'Ophiuchus' / pasta 'Ophiuchus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   Nenhum — a constelação aparece em todos os dias.
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'KappaOphiuch' (29 dia(s)) e 'KappaOphiuchi' (2 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'KappaOphiuch': 01/06/2026, 07/06/2026, 10/06/2026, 13/06/2026, 16/06/2026, 19/06/2026, 22/06/2026, 25/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'KappaOphiuchi': 04/06/2026, 18/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   '51Ophiuchi' ausente em 1 de 31 dias: 18/08/2026
+   'KappaOphiuch' ausente em 2 de 31 dias: 04/06/2026, 18/08/2026
+   'KappaOphiuchi' aparece só em 2 de 31 dias: 04/06/2026, 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [06/08/2026] aba '06082026 - concluído'
+      - linha 302 Sabik: Azimute (325.08°) destoa da trajetória da estrela nos dias vizinhos em ~12° — possível erro de digitação
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 50 Sabik: Alt(sec): segundos com 2 casas decimais ('03.20') — esperado 1
+      - linha 55 Cebalrai: Alt(sec): segundos com 2 casas decimais ('02.40') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 171 51Ophiuchi: [108° | 00' | 04.1" | 26 | 56' | 15.8"] -> [108 | 00 | 04.1 | 26 | 56 | 15.8]
+      linha 172 Sabik: [97° | 42' | 57.8" | 30 | 12' | 43.1"] -> [97 | 42 | 57.8 | 30 | 12 | 43.1]
+      linha 173 ZetaOphiuchi: [89° | 22' | 26.6" | 36 | 48' | 56.6"] -> [89 | 22 | 26.6 | 36 | 48 | 56.6]
+      linha 174 YedPosterior: [80° | 26' | 50.4" | 39 | 27' | 45.6"] -> [80 | 26 | 50.4 | 39 | 27 | 45.6]
+      linha 175 KappaOphiuch: [69° | 45' | 27.7" | 24 | 52' | 52.2"] -> [69 | 45 | 27.7 | 24 | 52 | 52.2]
+      linha 176 Rasalhague: [70° | 44' | 12.9" | 15 | 15' | 45.0"] -> [70 | 44 | 12.9 | 15 | 15 | 45.0]
+      linha 177 Cebalrai: [79° | 15' | 01.5" | 16 | 19' | 41.8"] -> [79 | 15 | 01.5 | 16 | 19 | 41.8]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 110 Rasalhague: [69° | 32' | 03.3" | 17° | 51' | 57.7"] -> [69 | 32 | 03.3 | 17 | 51 | 57.7]
+      linha 111 KappaOphiuchi: [68° | 21' | 24.2" | 27° | 28' | 20.1"] -> [68 | 21 | 24.2 | 27 | 28 | 20.1]
+      linha 112 YedPosterior: [79° | 07' | 32.0" | 42° | 11' | 10.9"] -> [79 | 07 | 32.0 | 42 | 11 | 10.9]
+      linha 113 ZetaOphiuchi: [88° | 25' | 50.2" | 39° | 34' | 32.1"] -> [88 | 25 | 50.2 | 39 | 34 | 32.1]
+      linha 114 Sabik: [97° | 01' | 29.6" | 32° | 56' | 33.8"] -> [97 | 01 | 29.6 | 32 | 56 | 33.8]
+      linha 115 51Ophiuchi: [107° | 32' | 21.7" | 29° | 33' | 02.3"] -> [107 | 32 | 21.7 | 29 | 33 | 02.3]
+      linha 116 Cebalrai: [78° | 09' | 19.6" | 19° | 02' | 12.8"] -> [78 | 09 | 19.6 | 19 | 02 | 12.8]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 298 51Ophiuchi: Az(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 298 51Ophiuchi: Alt(sec): célula convertida pelo Excel em data (15/08/2026) -> reconstruída como '15.8'
+      linha 298 51Ophiuchi: [107 | 10 | 30/05/2026 | 31 | 59 | 15/08/2026] -> [107 | 10 | 30.5 | 31 | 59 | 15.8]
+      linha 299 Sabik: Az(sec): célula convertida pelo Excel em data (01/06/2026) -> reconstruída como '1.6'
+      linha 299 Sabik: [96 | 25 | 01/06/2026 | 35 | 29 | 46.0] -> [96 | 25 | 1.6 | 35 | 29 | 46.0]
+      linha 300 ZetaOphiuchi: [87 | 33 | 21 | 42 | 9 | 33.3] -> [87 | 33 | 21 | 42 | 9 | 33.3]
+      linha 301 YedPosterior: Alt(sec): célula convertida pelo Excel em data (03/09/2026) -> reconstruída como '3.9'
+      linha 301 YedPosterior: [77 | 50 | 45.9 | 44 | 44 | 03/09/2026] -> [77 | 50 | 45.9 | 44 | 44 | 3.9]
+      linha 302 KappaOphiuch: Az(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 302 KappaOphiuch: [66 | 59 | 30/07/2026 | 29 | 53 | 35.4] -> [66 | 59 | 30.7 | 29 | 53 | 35.4]
+      linha 303 Rasalhague: Az(sec): célula convertida pelo Excel em data (09/03/2026) -> reconstruída como '9.3'
+      linha 303 Rasalhague: [68 | 22 | 09/03/2026 | 20 | 18 | 11.0] -> [68 | 22 | 9.3 | 20 | 18 | 11.0]
+      linha 304 Cebalrai: [77 | 6 | 35.4 | 21 | 34 | 26.0] -> [77 | 6 | 35.4 | 21 | 34 | 26.0]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 171 51Ophiuchi: [106° | 38' | 37.8" | 34° | 56' | 54.2"] -> [106 | 38 | 37.8 | 34 | 56 | 54.2]
+      linha 172 Sabik: [95° | 31' | 20.5" | 38° | 32' | 52.0"] -> [95 | 31 | 20.5 | 38 | 32 | 52.0]
+      linha 173 ZetaOphiuchi: [86° | 14' | 10.6" | 45° | 12' | 09.2"] -> [86 | 14 | 10.6 | 45 | 12 | 09.2]
+      linha 174 YedPosterior: [75° | 57' | 13.5" | 47° | 40° | 48.0"] -> [75 | 57 | 13.5 | 47 | 40 | 48.0]
+      linha 175 KappaOphiuch: [65° | 07' | 51.6" | 32° | 37' | 48.9"] -> [65 | 07 | 51.6 | 32 | 37 | 48.9]
+      linha 176 Rasalhague: [66° | 49' | 23.8" | 23° | 04' | 22.1"] -> [66 | 49 | 23.8 | 23 | 04 | 22.1]
+      linha 177 Cebalrai: [75° | 42' | 55.3" | 24° | 30' | 30.6"] -> [75 | 42 | 55.3 | 24 | 30 | 30.6]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 371 51Ophiuchi: [106° | 18' | 45.2" | 37° | 34' | 54.6"] -> [106 | 18 | 45.2 | 37 | 34 | 54.6]
+      linha 372 Sabik: [94° | 49' | 51.2" | 41° | 17' | 31.8"] -> [94 | 49 | 51.2 | 41 | 17 | 31.8]
+      linha 373 ZetaOphiuchi: [85° | 07' | 35.5" | 47° | 57' | 29.3"] -> [85 | 07 | 35.5 | 47 | 57 | 29.3]
+      linha 374 YedPosterior: [74° | 14' | 56.8" | 50° | 21° | 32.2"] -> [74 | 14 | 56.8 | 50 | 21 | 32.2]
+      linha 375 KappaOphiuch: [63° | 24' | 59.2" | 35° | 08' | 06.8"] -> [63 | 24 | 59.2 | 35 | 08 | 06.8]
+      linha 376 Rasalhague: [65° | 23' | 57.9" | 25° | 36' | 42.1"] -> [65 | 23 | 57.9 | 25 | 36 | 42.1]
+      linha 377 Cebalrai: [74° | 27' | 19.0" | 27° | 11' | 04.3"] -> [74 | 27 | 19.0 | 27 | 11 | 04.3]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 292 51Ophiuchi: [105 | 59 | 33.4 | 40 | 15 | 01.9] -> [105 | 59 | 33.4 | 40 | 15 | 01.9]
+      linha 293 Sabik: [94 | 04 | 57.5 | 44 | 03 | 55.9] -> [94 | 04 | 57.5 | 44 | 03 | 55.9]
+      linha 294 ZetaOphiuchi: [83 | 51 | 53.4 | 50 | 43 | 51.5] -> [83 | 51 | 53.4 | 50 | 43 | 51.5]
+      linha 295 YedPosterior: [72 | 16 | 45.6 | 53 | 01 | 38.6] -> [72 | 16 | 45.6 | 53 | 01 | 38.6]
+      linha 296 KappaOphiuch: [61 | 30 | 51.7 | 37 | 35 | 43.5] -> [61 | 30 | 51.7 | 37 | 35 | 43.5]
+      linha 297 Rasalhague: [63 | 50 | 34.2 | 28 | 06 | 28.9] -> [63 | 50 | 34.2 | 28 | 06 | 28.9]
+      linha 298 Cebalrai: [73 | 04 | 52.4 | 29 | 50 | 30.0] -> [73 | 04 | 52.4 | 29 | 50 | 30.0]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 416 51Ophiuchi: [105° | 40' | 48.2" | 43° | 00' | 40.5"] -> [105 | 40 | 48.2 | 43 | 00 | 40.5]
+      linha 417 Sabik: [93° | 15' | 33.6" | 46° | 54' | 59.7"] -> [93 | 15 | 33.6 | 46 | 54 | 59.7]
+      linha 418 ZetaOphiuchi: [82° | 24' | 30.5" | 53° | 33' | 22.3"] -> [82 | 24 | 30.5 | 53 | 33 | 22.3]
+      linha 419 YedPosterior: [69° | 58' | 34.8" | 55° | 42' | 38.1"] -> [69 | 58 | 34.8 | 55 | 42 | 38.1]
+      linha 420 KappaOphiuch: [59° | 23' | 36.6" | 40° | 03' | 45.8"] -> [59 | 23 | 36.6 | 40 | 03 | 45.8]
+      linha 421 Rasalhague: [62° | 07' | 54.6" | 30° | 38' | 40.1"] -> [62 | 07 | 54.6 | 30 | 38 | 40.1]
+      linha 422 Cebalrai: [71° | 34' | 14.3" | 32° | 33' | 30.5"] -> [71 | 34 | 14.3 | 32 | 33 | 30.5]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 382 51Ophiuchi: [105 | 30 | 36.6 | 45 | 38 | 30.2] -> [105 | 30 | 36.6 | 45 | 38 | 30.2]
+      linha 383 Sabik: Alt(sec): célula convertida pelo Excel em data (25/05/2026) -> reconstruída como '25.5'
+      linha 383 Sabik: [92 | 31 | 43.3 | 49 | 39 | 25/05/2026] -> [92 | 31 | 43.3 | 49 | 39 | 25.5]
+      linha 384 ZetaOphiuchi: [80 | 57 | 56.5 | 56 | 16 | 59.4] -> [80 | 57 | 56.5 | 56 | 16 | 59.4]
+      linha 385 YedPosterior: [67 | 33 | 47.7 | 58 | 17 | 24.0] -> [67 | 33 | 47.7 | 58 | 17 | 24.0]
+      linha 386 KappaOphiuch: [57 | 13 | 4.3 | 42 | 24 | 59.8] -> [57 | 13 | 4.3 | 42 | 24 | 59.8]
+      linha 387 Rasalhague: [60 | 23 | 39.9 | 33 | 3 | 35.6] -> [60 | 23 | 39.9 | 33 | 3 | 35.6]
+      linha 388 Cebalrai: Az(sec): célula convertida pelo Excel em data (11/01/2026) -> reconstruída como '11.1'
+      linha 388 Cebalrai: Alt(sec): célula convertida pelo Excel em data (20/05/2026) -> reconstruída como '20.5'
+      linha 388 Cebalrai: [70 | 3 | 11/01/2026 | 35 | 9 | 20/05/2026] -> [70 | 3 | 11.1 | 35 | 9 | 20.5]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 294 51Ophiuchi: [105 | 21 | 37.8 | 48 | 21 | 16.4] -> [105 | 21 | 37.8 | 48 | 21 | 16.4]
+      linha 295 Sabik: [91 | 42 | 28.2 | 52 | 28 | 01.7] -> [91 | 42 | 28.2 | 52 | 28 | 01.7]
+      linha 296 ZetaOphiuchi: [79 | 15 | 24.5 | 59 | 03 | 04.0] -> [79 | 15 | 24.5 | 59 | 03 | 04.0]
+      linha 297 YedPosterior: [64 | 41 | 01.7 | 60 | 51 | 34.6] -> [64 | 41 | 01.7 | 60 | 51 | 34.6]
+      linha 298 KappaOphiuch: [54 | 46 | 41.6 | 44 | 45 | 12.8] -> [54 | 46 | 41.6 | 44 | 45 | 12.8]
+      linha 299 Rasalhague: [58 | 28 | 29.7 | 35 | 29 | 31.8] -> [58 | 28 | 29.7 | 35 | 29 | 31.8]
+      linha 300 Cebalrai: [68 | 22 | 09.5 | 37 | 47 | 35.0] -> [68 | 22 | 09.5 | 37 | 47 | 35.0]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 415 51Ophiuchi: Alt(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 415 51Ophiuchi: [105 | 13 | 49.7 | 51 | 6 | 16/05/2026] -> [105 | 13 | 49.7 | 51 | 6 | 16.5]
+      linha 416 Sabik: [90 | 46 | 04.0 | 55 | 18 | 22.0] -> [90 | 46 | 04.0 | 55 | 18 | 22.0]
+      linha 417 ZetaOphiuchi: [77 | 11 | 44.9 | 61 | 49 | 16.0] -> [77 | 11 | 44.9 | 61 | 49 | 16.0]
+      linha 418 YedPosterior: Az(sec): célula convertida pelo Excel em data (20/05/2026) -> reconstruída como '20.5'
+      linha 418 YedPosterior: Alt(sec): célula convertida pelo Excel em data (05/03/2026) -> reconstruída como '5.3'
+      linha 418 YedPosterior: [61 | 12 | 20/05/2026 | 63 | 22 | 05/03/2026] -> [61 | 12 | 20.5 | 63 | 22 | 5.3]
+      linha 419 KappaOphiuch: Alt(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 419 KappaOphiuch: [52 | 2 | 00.5 | 47 | 0 | 24/08/2026] -> [52 | 2 | 00.5 | 47 | 0 | 24.8]
+      linha 420 Rasalhague: [56 | 20 | 44.4 | 37 | 51 | 37.6] -> [56 | 20 | 44.4 | 37 | 51 | 37.6]
+      linha 421 Cebalrai: [66 | 26 | 16.0 | 40 | 23 | 51.0] -> [66 | 26 | 16.0 | 40 | 23 | 51.0]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 195 51Ophiuchi: [105 | 17 | 39.2 | 53 | 44 | 38.2] -> [105 | 17 | 39.2 | 53 | 44 | 38.2]
+      linha 196 Sabik: Az(sec): célula convertida pelo Excel em data (26/02/2026) -> reconstruída como '26.2'
+      linha 196 Sabik: Alt(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 196 Sabik: [89 | 55 | 26/02/2026 | 58 | 3 | 21/08/2026] -> [89 | 55 | 26.2 | 58 | 3 | 21.8]
+      linha 197 ZetaOphiuchi: Az(sec): célula convertida pelo Excel em data (03/09/2026) -> reconstruída como '3.9'
+      linha 197 ZetaOphiuchi: Alt(sec): célula convertida pelo Excel em data (14/08/2026) -> reconstruída como '14.8'
+      linha 197 ZetaOphiuchi: [75 | 2 | 03/09/2026 | 64 | 30 | 14/08/2026] -> [75 | 2 | 3.9 | 64 | 30 | 14.8]
+      linha 198 YedPosterior: Az(sec): célula convertida pelo Excel em data (02/03/2026) -> reconstruída como '2.3'
+      linha 198 YedPosterior: Alt(sec): célula convertida pelo Excel em data (28/08/2026) -> reconstruída como '28.8'
+      linha 198 YedPosterior: [57 | 23 | 02/03/2026 | 65 | 45 | 28/08/2026] -> [57 | 23 | 2.3 | 65 | 45 | 28.8]
+      linha 199 KappaOphiuch: Alt(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 199 KappaOphiuch: [49 | 10 | 58.3 | 49 | 9 | 16/02/2026] -> [49 | 10 | 58.3 | 49 | 9 | 16.2]
+      linha 200 Rasalhague: [54 | 9 | 50.6 | 40 | 8 | 3.0] -> [54 | 9 | 50.6 | 40 | 8 | 3.0]
+      linha 201 Cebalrai: Az(sec): célula convertida pelo Excel em data (09/07/2026) -> reconstruída como '9.7'
+      linha 201 Cebalrai: [64 | 34 | 09/07/2026 | 42 | 54 | 37.2] -> [64 | 34 | 9.7 | 42 | 54 | 37.2]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 397 51Ophiuchi: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 397 51Ophiuchi: Alt(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 397 51Ophiuchi: [105 | 24 | 29/06/2026 | 56 | 27 | 20/03/2026] -> [105 | 24 | 29.6 | 56 | 27 | 20.3]
+      linha 398 Sabik: [88 | 55 | 39.0 | 60 | 51 | 56.4] -> [88 | 55 | 39.0 | 60 | 51 | 56.4]
+      linha 399 ZetaOphiuchi: [72 | 19 | 48.9 | 67 | 11 | 57.1] -> [72 | 19 | 48.9 | 67 | 11 | 57.1]
+      linha 400 YedPosterior: Az(sec): célula convertida pelo Excel em data (07/08/2026) -> reconstruída como '7.8'
+      linha 400 YedPosterior: [52 | 40 | 07/08/2026 | 68 | 3 | 39.2] -> [52 | 40 | 7.8 | 68 | 3 | 39.2]
+      linha 401 KappaOphiuch: Alt(sec): célula convertida pelo Excel em data (07/08/2026) -> reconstruída como '7.8'
+      linha 401 KappaOphiuch: [45 | 57 | 59.4 | 51 | 14 | 07/08/2026] -> [45 | 57 | 59.4 | 51 | 14 | 7.8]
+      linha 402 Rasalhague: Az(sec): célula convertida pelo Excel em data (05/03/2026) -> reconstruída como '5.3'
+      linha 402 Rasalhague: Alt(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 402 Rasalhague: [51 | 44 | 05/03/2026 | 42 | 23 | 15/02/2026] -> [51 | 44 | 5.3 | 42 | 23 | 15.2]
+      linha 403 Cebalrai: Az(sec): célula convertida pelo Excel em data (21/04/2026) -> reconstruída como '21.4'
+      linha 403 Cebalrai: [62 | 24 | 21/04/2026 | 45 | 25 | 57.9] -> [62 | 24 | 21.4 | 45 | 25 | 57.9]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 422 51Ophiuchi: [105 | 34 | 56.9 | 59 | 12 | 07.9"] -> [105 | 34 | 56.9 | 59 | 12 | 07.9]
+      linha 423 Sabik: Az(sec): célula convertida pelo Excel em data (18/03/2026) -> reconstruída como '18.3'
+      linha 423 Sabik: [87 | 43 | 18/03/2026 | 63 | 42 | 03.3"] -> [87 | 43 | 18.3 | 63 | 42 | 03.3]
+      linha 424 ZetaOphiuchi: [68 | 51 | 44.7 | 69 | 51 | 42.5] -> [68 | 51 | 44.7 | 69 | 51 | 42.5]
+      linha 425 YedPosterior: Az(sec): célula convertida pelo Excel em data (11/04/2026) -> reconstruída como '11.4'
+      linha 425 YedPosterior: [46 | 48 | 11/04/2026 | 70 | 11 | 59.1] -> [46 | 48 | 11.4 | 70 | 11 | 59.1]
+      linha 426 KappaOphiuch: Az(sec): célula convertida pelo Excel em data (13/04/2026) -> reconstruída como '13.4'
+      linha 426 KappaOphiuch: [42 | 20 | 13/04/2026 | 53 | 10 | 50.6] -> [42 | 20 | 13.4 | 53 | 10 | 50.6]
+      linha 427 Rasalhague: Az(sec): célula convertida pelo Excel em data (25/08/2026) -> reconstruída como '25.8'
+      linha 427 Rasalhague: [49 | 1 | 25/08/2026 | 44 | 32 | 41.5] -> [49 | 1 | 25.8 | 44 | 32 | 41.5]
+      linha 428 Cebalrai: [59 | 57 | 05.1" | 47 | 53 | 50.4] -> [59 | 57 | 05.1 | 47 | 53 | 50.4]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 152 51Ophiuchi: Az(sec): célula convertida pelo Excel em data (10/05/2026) -> reconstruída como '10.5'
+      linha 152 51Ophiuchi: Alt(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 152 51Ophiuchi: [106 | 3 | 10/05/2026 | 61 | 50 | 15/03/2026] -> [106 | 3 | 10.5 | 61 | 50 | 15.3]
+      linha 153 Sabik: Alt(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 153 Sabik: [86 | 35 | 7 | 66 | 27 | 11/07/2026] -> [86 | 35 | 7 | 66 | 27 | 11.7]
+      linha 154 ZetaOphiuchi: [64 | 52 | 7.4 | 72 | 24 | 49.8] -> [64 | 52 | 7.4 | 72 | 24 | 49.8]
+      linha 155 YedPosterior: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 155 YedPosterior: [40 | 4 | 29/06/2026 | 72 | 7 | 39.6] -> [40 | 4 | 29.6 | 72 | 7 | 39.6]
+      linha 156 KappaOphiuch: [38 | 32 | 14.0 | 54 | 59 | 39.3] -> [38 | 32 | 14.0 | 54 | 59 | 39.3]
+      linha 157 Rasalhague: Az(sec): célula convertida pelo Excel em data (17/03/2026) -> reconstruída como '17.3'
+      linha 157 Rasalhague: [46 | 13 | 17/03/2026 | 46 | 35 | 55.1] -> [46 | 13 | 17.3 | 46 | 35 | 55.1]
+      linha 158 Cebalrai: [57 | 24 | 7.1 | 50 | 15 | 54.2] -> [57 | 24 | 7.1 | 50 | 15 | 54.2]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 312 51Ophiuchi: [106 | 39 | 52.6 | 64 | 31 | 55.8] -> [106 | 39 | 52.6 | 64 | 31 | 55.8]
+      linha 313 Sabik: [85 | 08 | 23.2 | 69 | 15 | 08.0] -> [85 | 08 | 23.2 | 69 | 15 | 08.0]
+      linha 314 ZetaOphiuchi: [59 | 27 | 32.6 | 74 | 53 | 46.9] -> [59 | 27 | 32.6 | 74 | 53 | 46.9]
+      linha 315 YedPosterior: [31 | 43 | 17.2 | 73 | 46 | 39.9] -> [31 | 43 | 17.2 | 73 | 46 | 39.9]
+      linha 316 KappaOphiuch: [34 | 16 | 01.0 | 56 | 40 | 00.8] -> [34 | 16 | 01.0 | 56 | 40 | 00.8]
+      linha 317 Rasalhague: [43 | 05 | 29.1 | 48 | 34 | 50.3] -> [43 | 05 | 29.1 | 48 | 34 | 50.3]
+      linha 318 Cebalrai: [54 | 29 | 09.5 | 52 | 35 | 49.6] -> [54 | 29 | 09.5 | 52 | 35 | 49.6]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 415 51Ophiuchi: [107 | 34 | 34.0 | 67 | 11 | 05.1"] -> [107 | 34 | 34.0 | 67 | 11 | 05.1]
+      linha 416 Sabik: [83 | 26 | 55.4 | 72 | 1 | 07.8"] -> [83 | 26 | 55.4 | 72 | 1 | 07.8]
+      linha 417 ZetaOphiuchi: Alt(sec): célula convertida pelo Excel em data (26/09/2026) -> reconstruída como '26.9'
+      linha 417 ZetaOphiuchi: [52 | 16 | 45.1 | 77 | 12 | 26/09/2026] -> [52 | 16 | 45.1 | 77 | 12 | 26.9]
+      linha 418 YedPosterior: [21 | 54 | 03.8" | 75 | 2 | 48.9] -> [21 | 54 | 03.8 | 75 | 2 | 48.9]
+      linha 419 KappaOphiuch: [29 | 38 | 51.7 | 58 | 9 | 00.7] -> [29 | 38 | 51.7 | 58 | 9 | 00.7]
+      linha 420 Rasalhague: [39 | 43 | 09.1" | 50 | 25 | 46.1] -> [39 | 43 | 09.1 | 50 | 25 | 46.1]
+      linha 421 Cebalrai: Alt(sec): célula convertida pelo Excel em data (18/04/2026) -> reconstruída como '18.4'
+      linha 421 Cebalrai: [51 | 16 | 29.0 | 54 | 49 | 18/04/2026] -> [51 | 16 | 29.0 | 54 | 49 | 18.4]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 381 51Ophiuchi: Alt(sec): célula convertida pelo Excel em data (09/06/2026) -> reconstruída como '9.6'
+      linha 381 51Ophiuchi: [108 | 49 | 49.5 | 69 | 52 | 09/06/2026] -> [108 | 49 | 49.5 | 69 | 52 | 9.6]
+      linha 382 Sabik: [81 | 10 | 59.3 | 74 | 48 | 47.7] -> [81 | 10 | 59.3 | 74 | 48 | 47.7]
+      linha 383 ZetaOphiuchi: Az(sec): célula convertida pelo Excel em data (03/07/2026) -> reconstruída como '3.7'
+      linha 383 ZetaOphiuchi: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 383 ZetaOphiuchi: [42 | 3 | 03/07/2026 | 79 | 16 | 28/07/2026] -> [42 | 3 | 3.7 | 79 | 16 | 28.7]
+      linha 384 YedPosterior: Az(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 384 YedPosterior: [10 | 29 | 10/09/2026 | 75 | 49 | 29.0] -> [10 | 29 | 10.9 | 75 | 49 | 29.0]
+      linha 385 KappaOphiuch: Az(sec): célula convertida pelo Excel em data (07/03/2026) -> reconstruída como '7.3'
+      linha 385 KappaOphiuch: Alt(sec): célula convertida pelo Excel em data (28/01/2026) -> reconstruída como '28.1'
+      linha 385 KappaOphiuch: [24 | 32 | 07/03/2026 | 59 | 25 | 28/01/2026] -> [24 | 32 | 7.3 | 59 | 25 | 28.1]
+      linha 386 Rasalhague: Az(sec): célula convertida pelo Excel em data (23/05/2026) -> reconstruída como '23.5'
+      linha 386 Rasalhague: Alt(sec): célula convertida pelo Excel em data (02/04/2026) -> reconstruída como '2.4'
+      linha 386 Rasalhague: [35 | 58 | 23/05/2026 | 52 | 9 | 02/04/2026] -> [35 | 58 | 23.5 | 52 | 9 | 2.4]
+      linha 387 Cebalrai: Alt(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 387 Cebalrai: [47 | 35 | 42.4 | 56 | 57 | 25/07/2026] -> [47 | 35 | 42.4 | 56 | 57 | 25.7]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 309 51Ophiuchi: [110 | 39 | 31.0 | 72 | 30 | 17.4] -> [110 | 39 | 31.0 | 72 | 30 | 17.4]
+      linha 310 Sabik: [78 | 11 | 40.5 | 77 | 34 | 04.6] -> [78 | 11 | 40.5 | 77 | 34 | 04.6]
+      linha 311 ZetaOphiuchi: [27 | 57 | 08.7 | 80 | 53 | 28.2] -> [27 | 57 | 08.7 | 80 | 53 | 28.2]
+      linha 312 YedPosterior: [358 | 22 | 36.3 | 76 | 02 | 30.0] -> [358 | 22 | 36.3 | 76 | 02 | 30.0]
+      linha 313 KappaOphiuch: [19 | 05 | 32.6 | 60 | 27 | 53.2] -> [19 | 05 | 32.6 | 60 | 27 | 53.2]
+      linha 314 Rasalhague: [31 | 56 | 57.9 | 53 | 42 | 50.4] -> [31 | 56 | 57.9 | 53 | 42 | 50.4]
+      linha 315 Cebalrai: [43 | 30 | 47.1 | 58 | 57 | 20.4] -> [43 | 30 | 47.1 | 58 | 57 | 20.4]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 415 51Ophiuchi: [113 | 19 | 45.3 | 75 | 4 | 44.5] -> [113 | 19 | 45.3 | 75 | 4 | 44.5]
+      linha 416 Sabik: [73 | 52 | 39.1 | 80 | 16 | 04.8"] -> [73 | 52 | 39.1 | 80 | 16 | 04.8]
+      linha 417 ZetaOphiuchi: Alt(sec): célula convertida pelo Excel em data (26/03/2026) -> reconstruída como '26.3'
+      linha 417 ZetaOphiuchi: [9 | 40 | 35.8 | 81 | 48 | 26/03/2026] -> [9 | 40 | 35.8 | 81 | 48 | 26.3]
+      linha 418 YedPosterior: [346 | 28 | 37.4 | 75 | 41 | 01.9"] -> [346 | 28 | 37.4 | 75 | 41 | 01.9]
+      linha 419 KappaOphiuch: [13 | 22 | 09.6" | 61 | 15 | 08.3"] -> [13 | 22 | 09.6 | 61 | 15 | 08.3]
+      linha 420 Rasalhague: Alt(sec): célula convertida pelo Excel em data (17/03/2026) -> reconstruída como '17.3'
+      linha 420 Rasalhague: [27 | 38 | 43.0 | 55 | 6 | 17/03/2026] -> [27 | 38 | 43.0 | 55 | 6 | 17.3]
+      linha 421 Cebalrai: [38 | 58 | 53.9 | 60 | 47 | 47.7] -> [38 | 58 | 53.9 | 60 | 47 | 47.7]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 77 51Ophiuchi: [117 | 18 | 40.8 | 77 | 37 | 57.0] -> [117 | 18 | 40.8 | 77 | 37 | 57.0]
+      linha 78 Sabik: Alt(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 78 Sabik: [66 | 21 | 36.7 | 82 | 55 | 13/06/2026] -> [66 | 21 | 36.7 | 82 | 55 | 13.6]
+      linha 79 ZetaOphiuchi: Az(sec): célula convertida pelo Excel em data (26/03/2026) -> reconstruída como '26.3'
+      linha 79 ZetaOphiuchi: [349 | 4 | 26/03/2026 | 81 | 45 | 49.5] -> [349 | 4 | 26.3 | 81 | 45 | 49.5]
+      linha 80 YedPosterior: [335 | 24 | 43.2 | 74 | 44 | 42.3] -> [335 | 24 | 43.2 | 74 | 44 | 42.3]
+      linha 81 KappaOphiuch: Alt(sec): célula convertida pelo Excel em data (25/03/2026) -> reconstruída como '25.3'
+      linha 81 KappaOphiuch: [7 | 17 | 42.2 | 61 | 44 | 25/03/2026] -> [7 | 17 | 42.2 | 61 | 44 | 25.3]
+      linha 82 Rasalhague: Az(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 82 Rasalhague: [22 | 56 | 30/07/2026 | 56 | 17 | 28.0] -> [22 | 56 | 30.7 | 56 | 17 | 28.0]
+      linha 83 Cebalrai: Az(sec): célula convertida pelo Excel em data (26/09/2026) -> reconstruída como '26.9'
+      linha 83 Cebalrai: Alt(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 83 Cebalrai: [33 | 48 | 26/09/2026 | 62 | 27 | 19/05/2026] -> [33 | 48 | 26.9 | 62 | 27 | 19.5]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 306 51Ophiuchi: [123 | 33 | 43.0 | 80 | 03 | 17.0] -> [123 | 33 | 43.0 | 80 | 03 | 17.0]
+      linha 307 Sabik: [51 | 16 | 23.5 | 85 | 20 | 10.2] -> [51 | 16 | 23.5 | 85 | 20 | 10.2]
+      linha 308 ZetaOphiuchi: [330 | 54 | 05.2 | 80 | 47 | 47.7] -> [330 | 54 | 05.2 | 80 | 47 | 47.7]
+      linha 309 YedPosterior: [325 | 54 | 25.6 | 73 | 22 | 23.2] -> [325 | 54 | 25.6 | 73 | 22 | 23.2]
+      linha 310 KappaOphiuch: [01 | 07 | 28.6 | 61 | 57 | 14.7] -> [01 | 07 | 28.6 | 61 | 57 | 14.7]
+      linha 311 Rasalhague: [17 | 59 | 03.7 | 57 | 16 | 49.7] -> [17 | 59 | 03.7 | 57 | 16 | 49.7]
+      linha 312 Cebalrai: [28 | 06 | 23.0 | 63 | 54 | 17.1] -> [28 | 06 | 23.0 | 63 | 54 | 17.1]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 308 51Ophiuchi: [133 | 49 | 59.2 | 82 | 18 | 31.7] -> [133 | 49 | 59.2 | 82 | 18 | 31.7]
+      linha 309 Sabik: [14 | 06 | 10.2 | 86 | 54 | 34.8] -> [14 | 06 | 10.2 | 86 | 54 | 34.8]
+      linha 310 ZetaOphiuchi: [317 | 06 | 49.8 | 79 | 04 | 55.0] -> [317 | 06 | 49.8 | 79 | 04 | 55.0]
+      linha 311 YedPosterior: [317 | 56 | 53.8 | 71 | 35 | 05.4] -> [317 | 56 | 53.8 | 71 | 35 | 05.4]
+      linha 312 KappaOphiuch: [354 | 51 | 13.4 | 61 | 48 | 38.0] -> [354 | 51 | 13.4 | 61 | 48 | 38.0]
+      linha 313 Rasalhague: [12 | 40 | 56.6 | 57 | 59 | 22.1] -> [12 | 40 | 56.6 | 57 | 59 | 22.1]
+      linha 314 Cebalrai: [21 | 42 | 30.3 | 65 | 03 | 42.2] -> [21 | 42 | 30.3 | 65 | 03 | 42.2]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 301 51Ophiuchi: [151 | 26 | 44.3 | 83 | 58 | 14.9] -> [151 | 26 | 44.3 | 83 | 58 | 14.9]
+      linha 302 Sabik: [325 | 04 | 57.6 | 86 | 24 | 40.8] -> [325 | 04 | 57.6 | 86 | 24 | 40.8]
+      linha 303 ZetaOphiuchi: [307 | 14 | 09.8 | 77 | 03 | 33.5] -> [307 | 14 | 09.8 | 77 | 03 | 33.5]
+      linha 304 YedPosterior: [311 | 24 | 02.4 | 69 | 39 | 00.9] -> [311 | 24 | 02.4 | 69 | 39 | 00.9]
+      linha 305 KappaOphiuch: [348 | 50 | 25.6 | 61 | 27 | 45.3] -> [348 | 50 | 25.6 | 61 | 27 | 45.3]
+      linha 306 Rasalhague: [07 | 21 | 45.3 | 58 | 30 | 50.8] -> [07 | 21 | 45.3 | 58 | 30 | 50.8]
+      linha 307 Cebalrai: [15 | 02 | 40.9 | 65 | 58 | 31.9] -> [15 | 02 | 40.9 | 65 | 58 | 31.9]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 300 51Ophiuchi: [178 | 04 | 19.9 | 84 | 43 | 43.2] -> [178 | 04 | 19.9 | 84 | 43 | 43.2]
+      linha 301 Sabik: [300 | 30 | 52.0 | 84 | 18 | 43.7] -> [300 | 30 | 52.0 | 84 | 18 | 43.7]
+      linha 302 ZetaOphiuchi: [300 | 06 | 23.0 | 74 | 43 | 30.7] -> [300 | 06 | 23.0 | 74 | 43 | 30.7]
+      linha 303 YedPosterior: [305 | 59 | 35.1 | 67 | 27 | 45.4] -> [305 | 59 | 35.1 | 67 | 27 | 45.4]
+      linha 304 KappaOphiuch: [342 | 57 | 57.0 | 60 | 46 | 44.3] -> [342 | 57 | 57.0 | 60 | 46 | 44.3]
+      linha 305 Rasalhague: [01 | 50 | 06.0 | 58 | 44 | 15.9] -> [01 | 50 | 06.0 | 58 | 44 | 15.9]
+      linha 306 Cebalrai: [07 | 51 | 14.3 | 66 | 31 | 53.2] -> [07 | 51 | 14.3 | 66 | 31 | 53.2]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 306 51Ophiuchi: [205 | 18 | 52.5 | 84 | 08 | 17.3] -> [205 | 18 | 52.5 | 84 | 08 | 17.3]
+      linha 307 Sabik: [289 | 47 | 40.3 | 81 | 47 | 32.6] -> [289 | 47 | 40.3 | 81 | 47 | 32.6]
+      linha 308 ZetaOphiuchi: [294 | 48 | 36.9 | 72 | 15 | 46.7] -> [294 | 48 | 36.9 | 72 | 15 | 46.7]
+      linha 309 YedPosterior: [301 | 30 | 48.7 | 65 | 09 | 27.4] -> [301 | 30 | 48.7 | 65 | 09 | 27.4]
+      linha 310 KappaOphiuch: [337 | 25 | 53.0 | 59 | 50 | 49.6] -> [337 | 25 | 53.0 | 59 | 50 | 49.6]
+      linha 311 Rasalhague: [356 | 19 | 08.1 | 58 | 42 | 13.6] -> [356 | 19 | 08.1 | 58 | 42 | 13.6]
+      linha 312 Cebalrai: [00 | 29 | 41.5 | 66 | 44 | 40.5] -> [00 | 29 | 41.5 | 66 | 44 | 40.5]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 49 51Ophiuchi: Az(sec): célula convertida pelo Excel em data (17/05/2026) -> reconstruída como '17.5'
+      linha 49 51Ophiuchi: Alt(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 49 51Ophiuchi: [224 | 18 | 17/05/2026 | 82 | 30 | 30/05/2026] -> [224 | 18 | 17.5 | 82 | 30 | 30.5]
+      linha 50 Sabik: Az(sec): célula convertida pelo Excel em data (10/09/2026) -> reconstruída como '10.9'
+      linha 50 Sabik: [284 | 1 | 10/09/2026 | 79 | 5 | 03.20] -> [284 | 1 | 10.9 | 79 | 5 | 03.20]
+      linha 51 ZetaOphiuchi: [290 | 42 | 58.1 | 69 | 39 | 00.7] -> [290 | 42 | 58.1 | 69 | 39 | 00.7]
+      linha 52 YedPosterior: Alt(sec): célula convertida pelo Excel em data (25/09/2026) -> reconstruída como '25.9'
+      linha 52 YedPosterior: [297 | 43 | 27.0 | 62 | 41 | 25/09/2026] -> [297 | 43 | 27.0 | 62 | 41 | 25.9]
+      linha 53 KappaOphiuch: Az(sec): célula convertida pelo Excel em data (26/02/2026) -> reconstruída como '26.2'
+      linha 53 KappaOphiuch: [332 | 11 | 26/02/2026 | 58 | 37 | 34.5] -> [332 | 11 | 26.2 | 58 | 37 | 34.5]
+      linha 54 Rasalhague: [350 | 46 | 49.7 | 58 | 21 | 59.3] -> [350 | 46 | 49.7 | 58 | 21 | 59.3]
+      linha 55 Cebalrai: Az(sec): célula convertida pelo Excel em data (25/06/2026) -> reconstruída como '25.6'
+      linha 55 Cebalrai: [353 | 0 | 25/06/2026 | 66 | 34 | 02.40] -> [353 | 0 | 25.6 | 66 | 34 | 02.40]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 262 Sabik: Alt(sec): célula convertida pelo Excel em data (02/03/2026) -> reconstruída como '2.3'
+      linha 262 Sabik: [280 | 21 | 56.7 | 76 | 22 | 02/03/2026] -> [280 | 21 | 56.7 | 76 | 22 | 2.3]
+      linha 263 ZetaOphiuchi: Alt(sec): célula convertida pelo Excel em data (26/06/2026) -> reconstruída como '26.6'
+      linha 263 ZetaOphiuchi: [287 | 28 | 38.8 | 67 | 1 | 26/06/2026] -> [287 | 28 | 38.8 | 67 | 1 | 26.6]
+      linha 264 YedPosterior: [294 | 31 | 41.4 | 60 | 11 | 44.8] -> [294 | 31 | 41.4 | 60 | 11 | 44.8]
+      linha 265 KappaOphiuchi: [327 | 24 | 41.4 | 57 | 13 | 47.0] -> [327 | 24 | 41.4 | 57 | 13 | 47.0]
+      linha 266 Rasalhague: Az(sec): célula convertida pelo Excel em data (09/04/2026) -> reconstruída como '9.4'
+      linha 266 Rasalhague: [345 | 28 | 09/04/2026 | 57 | 47 | 48.7] -> [345 | 28 | 9.4 | 57 | 47 | 48.7]
+      linha 267 Cebalrai: [345 | 49 | 55.1 | 66 | 3 | 32.4] -> [345 | 49 | 55.1 | 66 | 3 | 32.4]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 290 51Ophiuchi: [242 | 01 | 31.4 | 77 | 57 | 38.9] -> [242 | 01 | 31.4 | 77 | 57 | 38.9]
+      linha 291 Sabik: [277 | 45 | 48.2 | 73 | 35 | 03.3] -> [277 | 45 | 48.2 | 73 | 35 | 03.3]
+      linha 292 ZetaOphiuchi: [284 | 47 | 32.8 | 64 | 19 | 10.6] -> [284 | 47 | 32.8 | 64 | 19 | 10.6]
+      linha 293 YedPosterior: [291 | 44 | 16.8 | 57 | 36 | 33.2] -> [291 | 44 | 16.8 | 57 | 36 | 33.2]
+      linha 294 KappaOphiuch: [322 | 57 | 56.6 | 55 | 37 | 35.0] -> [322 | 57 | 56.6 | 55 | 37 | 35.0]
+      linha 295 Rasalhague: [340 | 17 | 52.9 | 56 | 58 | 24.2] -> [340 | 17 | 52.9 | 56 | 58 | 24.2]
+      linha 296 Cebalrai: [338 | 56 | 07.5 | 65 | 12 | 30.1] -> [338 | 56 | 07.5 | 65 | 12 | 30.1]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 286 51Ophiuchi: [246 | 14 | 46.2 | 75 | 26 | 05.2] -> [246 | 14 | 46.2 | 75 | 26 | 05.2]
+      linha 287 Sabik: [275 | 47 | 11.7 | 70 | 47 | 54.2] -> [275 | 47 | 11.7 | 70 | 47 | 54.2]
+      linha 288 ZetaOphiuchi: [282 | 32 | 51.0 | 61 | 35 | 25.1] -> [282 | 32 | 51.0 | 61 | 35 | 25.1]
+      linha 289 YedPosterior: [289 | 19 | 02.5 | 54 | 58 | 32.8] -> [289 | 19 | 02.5 | 54 | 58 | 32.8]
+      linha 290 KappaOphiuch: [318 | 56 | 26.5 | 53 | 50 | 59.8] -> [318 | 56 | 26.5 | 53 | 50 | 59.8]
+      linha 291 Rasalhague: [335 | 26 | 17.8 | 55 | 54 | 23.8] -> [335 | 26 | 17.8 | 55 | 54 | 23.8]
+      linha 292 Cebalrai: [332 | 35 | 58.8 | 64 | 02 | 58.8] -> [332 | 35 | 58.8 | 64 | 02 | 58.8]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 339 51Ophiuchi: [249 | 02 | 51.1 | 72 | 50 | 51.5] -> [249 | 02 | 51.1 | 72 | 50 | 51.5]
+      linha 340 Sabik: [274 | 11 | 22.2 | 68 | 00 | 51.1] -> [274 | 11 | 22.2 | 68 | 00 | 51.1]
+      linha 341 ZetaOphiuchi: [280 | 36 | 57.0 | 58 | 51 | 19.6] -> [280 | 36 | 57.0 | 58 | 51 | 19.6]
+      linha 342 YedPosterior: [287 | 10 | 36.2 | 52 | 19 | 37.7] -> [287 | 10 | 36.2 | 52 | 19 | 37.7]
+      linha 343 KappaOphiuch: [315 | 16 | 41.2 | 51 | 57 | 16.6] -> [315 | 16 | 41.2 | 51 | 57 | 16.6]
+      linha 344 Rasalhague: [330 | 52 | 57.0 | 54 | 39 | 06.4] -> [330 | 52 | 57.0 | 54 | 39 | 06.4]
+      linha 345 Cebalrai: [326 | 49 | 50.6 | 62 | 38 | 36.5] -> [326 | 49 | 50.6 | 62 | 38 | 36.5]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 343 51Ophiuchi: [250 | 57 | 55.7 | 70 | 12 | 56.8] -> [250 | 57 | 55.7 | 70 | 12 | 56.8]
+      linha 344 Sabik: [272 | 50 | 33.9 | 65 | 13 | 12.1] -> [272 | 50 | 33.9 | 65 | 13 | 12.1]
+      linha 345 ZetaOphiuchi: [278 | 55 | 16.8 | 56 | 05 | 49.5] -> [278 | 55 | 16.8 | 56 | 05 | 49.5]
+      linha 346 YedPosterior: [285 | 15 | 43.6 | 49 | 38 | 24.2] -> [285 | 15 | 43.6 | 49 | 38 | 24.2]
+      linha 347 KappaOphiuch: [311 | 56 | 54.0 | 49 | 55 | 42.2] -> [311 | 56 | 54.0 | 49 | 55 | 42.2]
+      linha 348 Rasalhague: [326 | 38 | 45.9 | 53 | 12 | 01.5] -> [326 | 38 | 45.9 | 53 | 12 | 01.5]
+      linha 349 Cebalrai: [321 | 38 | 16.7 | 61 | 00 | 23.8] -> [321 | 38 | 16.7 | 61 | 00 | 23.8]

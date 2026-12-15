@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+51Ophiuchi	10/06/2026	106	38	37.8	34	56	54.2
+Sabik	10/06/2026	95	31	20.5	38	32	52.0
+ZetaOphiuchi	10/06/2026	86	14	10.6	45	12	09.2
+YedPosterior	10/06/2026	75	57	13.5	47	40	48.0
+KappaOphiuch	10/06/2026	65	07	51.6	32	37	48.9
+Rasalhague	10/06/2026	66	49	23.8	23	04	22.1
+Cebalrai	10/06/2026	75	42	55.3	24	30	30.6
