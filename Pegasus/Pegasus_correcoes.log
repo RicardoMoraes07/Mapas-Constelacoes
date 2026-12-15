@@ -1,0 +1,32 @@
+CORREÇÕES DE COORDENADAS — Pegasus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+Nenhum arquivo modificado: todas as coordenadas conferem com o Stellarium (diferenças menores que 0,3°, ou até 0,8° perto do horizonte).
+
+Total: 0 linha(s) corrigida(s) em 0 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+07-22-26.txt | Enif | -90 -90 -90 / -90 -90 -90 -> 77 36 58.0 / 5 17 12.8 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Biham | -90 -90 -90 / -90 -90 -90 -> 83 13 23.2 / 0 42 31.0 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Homam | -90 -90 -90 / -90 -90 -90 -> 81 13 52.3 / -8 31 03.4 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | XiPegasi | -90 -90 -90 / -90 -90 -90 -> 80 19 22.4 / -10 08 22.6 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Markab | -90 -90 -90 / -90 -90 -90 -> 78 36 23.0 / -15 12 15.5 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Algenib | -90 -90 -90 / -90 -90 -90 -> 83 02 27.2 / -31 12 48.6 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Alpheratz | -90 -90 -90 / -90 -90 -90 -> 66 40 09.8 / -32 14 04.9 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Scheat | -90 -90 -90 / -90 -90 -90 -> 65 29 45.2 / -18 04 00.5 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Matar | -90 -90 -90 / -90 -90 -90 -> 62 17 04.9 / -14 06 51.5 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Pi^1Pegasi | -90 -90 -90 / -90 -90 -90 -> 57 27 20.2 / -7 57 49.7 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | Sadalbari | -90 -90 -90 / -90 -90 -90 -> 68 17 47.0 / -14 16 14.9 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | LambdaPegasi | -90 -90 -90 / -90 -90 -90 -> 69 07 24.6 / -13 14 35.9 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | IotaPegasi | -90 -90 -90 / -90 -90 -90 -> 64 48 48.2 / -5 07 32.9 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+07-22-26.txt | KappaPegasi | -90 -90 -90 / -90 -90 -90 -> 62 51 13.0 / 0 05 04.6 | constelação ausente da aba 22/07 na planilha (dia entre dias observados); preenchido com Stellarium
+08-06-26.txt | Alpheratz | (estrela ausente no arquivo) -> 64 42 28.1 / -19 27 51.1 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | Pi¹Pegasi | (estrela ausente no arquivo) -> 48 12 04.0 / 12 17 29.8 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | IotaPegasi | (estrela ausente no arquivo) -> 54 49 34.0 / 16 47 03.8 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | KappaPegasi | (estrela ausente no arquivo) -> 51 41 18.6 / 20 52 00.1 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+
+Total: 18 linha(s) preenchida(s) em 3 arquivo(s).
