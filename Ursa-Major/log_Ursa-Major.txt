@@ -1,0 +1,380 @@
+LOG DA CONSTELAÇÃO: Ursa Major
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Ursa-Major   |   Arquivos gerados: 31  (27 com dados da planilha, 4 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Ursa Major ' (126 linhas), 'Ursa Major' (95 linhas)  -> padronizado como 'Ursa Major' / pasta 'Ursa-Major'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Ursa Major. Lista de estrelas copiada do dia 12/08/2026: Alkaid, Mizar, Alioth, Megrez, Phecda, Merak, Dubhe
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Ursa Major. Lista de estrelas copiada do dia 21/08/2026: Alkaid, Mizar, Alioth, Megrez, Phecda, Merak, Dubhe
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Ursa Major. Lista de estrelas copiada do dia 21/08/2026: Alkaid, Mizar, Alioth, Megrez, Phecda, Merak, Dubhe
+   30/08/2026  (08-30-26.txt) — aba '30082026 - concluído' não contém Ursa Major. Lista de estrelas copiada do dia 21/08/2026: Alkaid, Mizar, Alioth, Megrez, Phecda, Merak, Dubhe
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   '23UrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 28/07/2026
+   'ChiUrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 10/07/2026
+   'KappaUrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 28/07/2026
+   'Murcida' aparece só em 2 de 27 dias: 22/06/2026, 01/07/2026
+   'Muscida' aparece só em 1 de 27 dias: 28/07/2026
+   'PhiUrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 28/07/2026
+   'PsiUrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 10/07/2026
+   'Talitha' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 28/07/2026
+   'TaniaAustralis' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 10/07/2026
+   'TaniaBorealis' aparece só em 2 de 27 dias: 22/06/2026, 01/07/2026
+   'ThetaUrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 28/07/2026
+   'UpsilonUrsaeMajoris' aparece só em 3 de 27 dias: 22/06/2026, 01/07/2026, 28/07/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [22/07/2026] aba '22072026 - concluído'
+      - linha 432 Megrez: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [03/08/2026] aba '03082026-concluído'
+      - linha 427 Alioth: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 333 Alkaid: [08° | 25' | 05.6" | 21 | 15' | 34.6"] -> [08 | 25 | 05.6 | 21 | 15 | 34.6]
+      linha 334 Mizar: [03° | 41' | 29.0" | 16 | 19' | 08.7"] -> [03 | 41 | 29.0 | 16 | 19 | 08.7]
+      linha 335 Alioth: [359° | 14' | 38.8" | 15 | 28' | 20.4"] -> [359 | 14 | 38.8 | 15 | 28 | 20.4]
+      linha 336 Megrez: [353° | 53' | 11.6" | 13 | 51' | 52.5"] -> [353 | 53 | 11.6 | 13 | 51 | 52.5]
+      linha 337 Phecda: [349° | 59' | 50.7" | 16 | 23' | 29.6"] -> [349 | 59 | 50.7 | 16 | 23 | 29.6]
+      linha 338 Merak: [343° | 56' | 39.4" | 11 | 07' | 59.2"] -> [343 | 56 | 39.4 | 11 | 07 | 59.2]
+      linha 339 Dubhe: [346° | 41' | 25.7" | 6 | 32' | 37.1"] -> [346 | 41 | 25.7 | 6 | 32 | 37.1]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 3 Alkaid: [06° | 24' | 32.3" | 21° | 39' | 33.3"] -> [06 | 24 | 32.3 | 21 | 39 | 33.3]
+      linha 4 Mizar: [01° | 56' | 43.3" | 16° | 29' | 55.3"] -> [01 | 56 | 43.3 | 16 | 29 | 55.3]
+      linha 5 Alioth: [357° | 32' | 46.5" | 15° | 26' | 22.3"] -> [357 | 32 | 46.5 | 15 | 26 | 22.3]
+      linha 6 Megrez: [352° | 16' | 55.1" | 13° | 34' | 39.0"] -> [352 | 16 | 55.1 | 13 | 34 | 39.0]
+      linha 7 Phecda: [348° | 16' | 30.2" | 15° | 54' | 58.4"] -> [348 | 16 | 30.2 | 15 | 54 | 58.4]
+      linha 8 Merak: [342° | 30' | 22.1" | 10° | 23' | 02.0"] -> [342 | 30 | 22.1 | 10 | 23 | 02.0]
+      linha 9 Dubhe: [345° | 27' | 59.7" | 05° | 56' | 00.3"] -> [345 | 27 | 59.7 | 05 | 56 | 00.3]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 399 Dubhe: [344 | 20 | 59.0 | 5 | 21 | 28.0] -> [344 | 20 | 59.0 | 5 | 21 | 28.0]
+      linha 400 Merak: [341 | 11 | 51.4 | 9 | 40 | 08.0] -> [341 | 11 | 51.4 | 9 | 40 | 08.0]
+      linha 401 Phecda: Az(sec): célula convertida pelo Excel em data (26/08/2026) -> reconstruída como '26.8'
+      linha 401 Phecda: [346 | 41 | 26/08/2026 | 15 | 26 | 39.5] -> [346 | 41 | 26.8 | 15 | 26 | 39.5]
+      linha 402 Megrez: Alt(sec): célula convertida pelo Excel em data (10/06/2026) -> reconstruída como '10.6'
+      linha 402 Megrez: [350 | 47 | 53.3 | 13 | 17 | 10/06/2026] -> [350 | 47 | 53.3 | 13 | 17 | 10.6]
+      linha 403 Alioth: [355 | 57 | 47.0 | 15 | 22 | 54.7] -> [355 | 57 | 47.0 | 15 | 22 | 54.7]
+      linha 404 Mizar: Az(sec): célula convertida pelo Excel em data (23/01/2026) -> reconstruída como '23.1'
+      linha 404 Mizar: Alt(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 404 Mizar: [0 | 18 | 23/01/2026 | 16 | 38 | 15/03/2026] -> [0 | 18 | 23.1 | 16 | 38 | 15.3]
+      linha 405 Alkaid: [4 | 30 | 38.5 | 21 | 59 | 33.7] -> [4 | 30 | 38.5 | 21 | 59 | 33.7]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 328 Alkaid: [02° | 14' | 28.2"  | 22° | 02' | 22.1"] -> [02 | 14 | 28.2 | 22 | 02 | 22.1]
+      linha 329 Mizar: [358° | 21' | 59.8" | 16° | 28' | 09.6"] -> [358 | 21 | 59.8 | 16 | 28 | 09.6]
+      linha 330 Alioth: [354° | 06' | 29.5" | 14° | 59' | 09.3"] -> [354 | 06 | 29.5 | 14 | 59 | 09.3]
+      linha 331 Megrez: [349° | 04' | 48.2" | 12° | 37' | 27.3"] -> [349 | 04 | 48.2 | 12 | 37 | 27.3]
+      linha 332 Phecda: [344° | 52' | 25.3" | 14° | 34' | 03.0"] -> [344 | 52 | 25.3 | 14 | 34 | 03.0]
+      linha 333 Merak: [339° | 42' | 48.6" | 08° | 31' | 52.9"] -> [339 | 42 | 48.6 | 08 | 31 | 52.9]
+      linha 334 Dubhe: [343° | 04' | 37.7" | 04° | 23' | 52.8"] -> [343 | 04 | 37.7 | 04 | 23 | 52.8]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 407 Alkaid: [00° | 11' | 08.9" | 22° | 08' | 31.9"] -> [00 | 11 | 08.9 | 22 | 08 | 31.9]
+      linha 408 Mizar: [356° | 37' | 04.6" | 16° | 23' | 35.3"] -> [356 | 37 | 04.6 | 16 | 23 | 35.3]
+      linha 409 Alioth: [352° | 26' | 44.2" | 14° | 42' | 28.1"] -> [352 | 26 | 44.2 | 14 | 42 | 28.1]
+      linha 410 Megrez: [347° | 33' | 05.1" | 12° | 06' | 40.6"] -> [347 | 33 | 05.1 | 12 | 06 | 40.6]
+      linha 411 Phecda: [343° | 15' | 50.2" | 13° | 51' | 18.8"] -> [343 | 15 | 50.2 | 13 | 51 | 18.8]
+      linha 412 Merak: [338° | 28' | 48.9" | 07° | 35' | 49.4"] -> [338 | 28 | 48.9 | 07 | 35 | 49.4]
+      linha 413 Dubhe: [341° | 57' | 46.3" | 03° | 38' | 13.8"] -> [341 | 57 | 46.3 | 03 | 38 | 13.8]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 393 Dubhe: [340 | 52 | 27.3 | 02 | 32 | 27.3] -> [340 | 52 | 27.3 | 02 | 32 | 27.3]
+      linha 394 Merak: [337 | 08 | 53.5 | 06 | 25 | 29.1] -> [337 | 08 | 53.5 | 06 | 25 | 29.1]
+      linha 395 Phecda: [341 | 40 | 48.2 | 12 | 56 | 49.1] -> [341 | 40 | 48.2 | 12 | 56 | 49.1]
+      linha 396 Megrez: [346 | 02 | 12.1 | 11 | 23 | 51.8] -> [346 | 02 | 12.1 | 11 | 23 | 51.8]
+      linha 397 Alioth: [350 | 46 | 58.0 | 14 | 14 | 18.1] -> [350 | 46 | 58.0 | 14 | 14 | 18.1]
+      linha 398 Mizar: [354 | 51 | 19.7 | 16 | 07 | 48.9] -> [354 | 51 | 19.7 | 16 | 07 | 48.9]
+      linha 399 Alkaid: [358 | 06 | 01.6 | 22 | 03 | 37.2] -> [358 | 06 | 01.6 | 22 | 03 | 37.2]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 297 Alkaid: [355° | 59' | 40.2"  | 21° | 54' | 35.2"] -> [355 | 59 | 40.2 | 21 | 54 | 35.2]
+      linha 298 Mizar: [353° | 05' | 10.0" | 15° | 50' | 38.5"] -> [353 | 05 | 10.0 | 15 | 50 | 38.5]
+      linha 299 Alioth: [349° | 07' | 33.7" | 13° | 45' | 50.5"] -> [349 | 07 | 33.7 | 13 | 45 | 50.5]
+      linha 300 Megrez: [344° | 32' | 27.9" | 10° | 42' | 57.8"] -> [344 | 32 | 27.9 | 10 | 42 | 57.8]
+      linha 301 Phecda: [340° | 07' | 37.6" | 12° | 02' | 59.0"] -> [340 | 07 | 37.6 | 12 | 02 | 59.0]
+      linha 302 Merak: [335° | 55' | 13.7" | 05° | 24' | 13.2"] -> [335 | 55 | 13.7 | 05 | 24 | 13.2]
+      linha 303 Dubhe: [339° | 48' | 58.4" | 01° | 50' | 55.5"] -> [339 | 48 | 58.4 | 01 | 50 | 55.5]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 311 Alkaid: Alt(sec): célula convertida pelo Excel em data (18/04/2026) -> reconstruída como '18.4'
+      linha 311 Alkaid: [353 | 57 | 25.0 | 21 | 40 | 18/04/2026] -> [353 | 57 | 25.0 | 21 | 40 | 18.4]
+      linha 312 Mizar: [351 | 22 | 55.3 | 15 | 27 | 30.0] -> [351 | 22 | 55.3 | 15 | 27 | 30.0]
+      linha 313 Alioth: Az(sec): célula convertida pelo Excel em data (25/01/2026) -> reconstruída como '25.1'
+      linha 313 Alioth: [347 | 32 | 25/01/2026 | 13 | 11 | 2.5] -> [347 | 32 | 25.1 | 13 | 11 | 2.5]
+      linha 314 Megrez: Az(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 314 Megrez: Alt(sec): célula convertida pelo Excel em data (25/01/2026) -> reconstruída como '25.1'
+      linha 314 Megrez: [343 | 7 | 15/09/2026 | 9 | 54 | 25/01/2026] -> [343 | 7 | 15.9 | 9 | 54 | 25.1]
+      linha 315 Phecda: [338 | 39 | 37.3 | 11 | 2 | 43.1] -> [338 | 39 | 37.3 | 11 | 2 | 43.1]
+      linha 316 Merak: Alt(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 316 Merak: [334 | 46 | 32.2 | 4 | 8 | 29/04/2026] -> [334 | 46 | 32.2 | 4 | 8 | 29.4]
+      linha 317 Dubhe: [338 | 49 | 49.1 | 0 | 36 | 36.5] -> [338 | 49 | 49.1 | 0 | 36 | 36.5]
+      linha 318 23UrsaeMajoris: [333 | 58 | 36.0 | -8 | 55 | 52.1] -> [333 | 58 | 36.0 | -8 | 55 | 52.1]
+      linha 319 Murcida: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 319 Murcida: [329 | 29 | 55.6 | -15 | 6 | 18/06/2026] -> [329 | 29 | 55.6 | -15 | 6 | 18.6]
+      linha 320 UpsilonUrsaeMajoris: [331 | 22 | 46.2 | -5 | 3 | 1.9] -> [331 | 22 | 46.2 | -5 | 3 | 1.9]
+      linha 321 PhiUrsaeMajoris: [327 | 4 | 45.9 | -2 | 31 | 48.5] -> [327 | 4 | 45.9 | -2 | 31 | 48.5]
+      linha 322 ThetaUrsaeMajoris: Az(sec): célula convertida pelo Excel em data (18/04/2026) -> reconstruída como '18.4'
+      linha 322 ThetaUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (12/03/2026) -> reconstruída como '12.3'
+      linha 322 ThetaUrsaeMajoris: [323 | 37 | 18/04/2026 | -4 | 2 | 12/03/2026] -> [323 | 37 | 18.4 | -4 | 2 | 12.3]
+      linha 323 KappaUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (28/06/2026) -> reconstruída como '28.6'
+      linha 323 KappaUrsaeMajoris: [317 | 36 | 8.3 | -6 | 40 | 28/06/2026] -> [317 | 36 | 8.3 | -6 | 40 | 28.6]
+      linha 324 Talitha: [318 | 11 | 7.8 | -7 | 40 | 40.0] -> [318 | 11 | 7.8 | -7 | 40 | 40.0]
+      linha 325 ChiUrsaeMajoris: [334 | 0 | 50.3 | 15 | 2 | 56.0] -> [334 | 0 | 50.3 | 15 | 2 | 56.0]
+      linha 326 PsiUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (28/07/2026) -> reconstruída como '28.7'
+      linha 326 PsiUrsaeMajoris: [326 | 55 | 58.2 | 13 | 14 | 28/07/2026] -> [326 | 55 | 58.2 | 13 | 14 | 28.7]
+      linha 327 TaniaAustralis: Az(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 327 TaniaAustralis: Alt(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 327 TaniaAustralis: [319 | 2 | 29/05/2026 | 8 | 22 | 29/03/2026] -> [319 | 2 | 29.5 | 8 | 22 | 29.3]
+      linha 328 TaniaBorealis: [319 | 41 | 8.4 | 6 | 46 | 59.9] -> [319 | 41 | 8.4 | 6 | 46 | 59.9]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 407 Alkaid: [351 | 54 | 46.3 | 21 | 21 | 52.5] -> [351 | 54 | 46.3 | 21 | 21 | 52.5]
+      linha 408 Mizar: [349 | 40 | 50.9 | 15 | 03 | 04.3] -> [349 | 40 | 50.9 | 15 | 03 | 04.3]
+      linha 409 Alioth: [345 | 58 | 06.9 | 12 | 36 | 22.1] -> [345 | 58 | 06.9 | 12 | 36 | 22.1]
+      linha 410 Megrez: [341 | 43 | 33.3 | 09 | 08 | 51.1] -> [341 | 43 | 33.3 | 09 | 08 | 51.1]
+      linha 411 Phecda: [337 | 13 | 45.2 | 10 | 04 | 21.4] -> [337 | 13 | 45.2 | 10 | 04 | 21.4]
+      linha 412 Merak: [333 | 40 | 15.0 | 03 | 07 | 35.0] -> [333 | 40 | 15.0 | 03 | 07 | 35.0]
+      linha 413 Dubhe: [337 | 52 | 37.1 | 00 | 03 | 31.8] -> [337 | 52 | 37.1 | 00 | 03 | 31.8]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 320 Alkaid: Az(sec): célula convertida pelo Excel em data (17/07/2026) -> reconstruída como '17.7'
+      linha 320 Alkaid: [349 | 52 | 17/07/2026 | 20 | 52 | 33.3] -> [349 | 52 | 17.7 | 20 | 52 | 33.3]
+      linha 321 Mizar: Az(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 321 Mizar: [347 | 59 | 20/03/2026 | 14 | 27 | 55.9] -> [347 | 59 | 20.3 | 14 | 27 | 55.9]
+      linha 322 Alioth: [344 | 24 | 58.9 | 11 | 50 | 53.8] -> [344 | 24 | 58.9 | 11 | 50 | 53.8]
+      linha 323 Megrez: Alt(sec): célula convertida pelo Excel em data (06/06/2026) -> reconstruída como '6.6'
+      linha 323 Megrez: [340 | 21 | 35.0 | 8 | 12 | 06/06/2026] -> [340 | 21 | 35.0 | 8 | 12 | 6.6]
+      linha 324 Phecda: Az(sec): célula convertida pelo Excel em data (14/05/2026) -> reconstruída como '14.5'
+      linha 324 Phecda: Alt(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 324 Phecda: [335 | 50 | 14/05/2026 | 8 | 55 | 10/04/2026] -> [335 | 50 | 14.5 | 8 | 55 | 10.4]
+      linha 325 Merak: Az(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 325 Merak: [332 | 36 | 29/09/2026 | 1 | 54 | 04.7"] -> [332 | 36 | 29.9 | 1 | 54 | 04.7]
+      linha 326 Dubhe: Az(sec): célula convertida pelo Excel em data (31/01/2026) -> reconstruída como '31.1'
+      linha 326 Dubhe: [336 | 57 | 31/01/2026 | 0 | 51 | 07.0] -> [336 | 57 | 31.1 | 0 | 51 | 07.0]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 25 Alkaid: [347 | 54 | 47.0 | 20 | 20 | 41.7] -> [347 | 54 | 47.0 | 20 | 20 | 41.7]
+      linha 26 Mizar: [346 | 22 | 19.0 | 13 | 50 | 03.0] -> [346 | 22 | 19.0 | 13 | 50 | 03.0]
+      linha 27 Alioth: Alt(sec): célula convertida pelo Excel em data (22/08/2026) -> reconstruída como '22.8'
+      linha 27 Alioth: [342 | 56 | 31.0 | 11 | 2 | 22/08/2026] -> [342 | 56 | 31.0 | 11 | 2 | 22.8]
+      linha 28 Megrez: Az(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 28 Megrez: [339 | 4 | 23/02/2026 | 7 | 10 | 49.7] -> [339 | 4 | 23.2 | 7 | 10 | 49.7]
+      linha 29 Phecda: Alt(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 29 Phecda: [334 | 32 | 00.7 | 7 | 42 | 10/04/2026] -> [334 | 32 | 00.7 | 7 | 42 | 10.4]
+      linha 30 Merak: [331 | 37 | 45.8 | 0 | 20 | 53.9] -> [331 | 37 | 45.8 | 0 | 20 | 53.9]
+      linha 31 Dubhe: [336 | 6 | 51.9 | -2 | 36 | 49.3] -> [336 | 6 | 51.9 | -2 | 36 | 49.3]
+      linha 32 23UrsaeMajoris: [332 | 33 | 43.1 | -12 | 42 | 56.7] -> [332 | 33 | 43.1 | -12 | 42 | 56.7]
+      linha 33 Murcida: [328 | 53 | 34.8 | -19 | 24 | 50.2] -> [328 | 53 | 34.8 | -19 | 24 | 50.2]
+      linha 34 UpsilonUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (16/07/2026) -> reconstruída como '16.7'
+      linha 34 UpsilonUrsaeMajoris: [329 | 26 | 34.3 | -9 | 12 | 16/07/2026] -> [329 | 26 | 34.3 | -9 | 12 | 16.7]
+      linha 35 PhiUrsaeMajoris: Az(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 35 PhiUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (23/04/2026) -> reconstruída como '23.4'
+      linha 35 PhiUrsaeMajoris: [324 | 49 | 25/02/2026 | -7 | 14 | 23/04/2026] -> [324 | 49 | 25.2 | -7 | 14 | 23.4]
+      linha 36 ThetaUrsaeMajoris: [321 | 32 | 33.2 | -9 | 8 | 50.8] -> [321 | 32 | 33.2 | -9 | 8 | 50.8]
+      linha 37 KappaUrsaeMajoris: [315 | 46 | 55.1 | -12 | 26 | 34.1] -> [315 | 46 | 55.1 | -12 | 26 | 34.1]
+      linha 38 Talitha: [316 | 29 | 02.0 | -13 | 22 | 37.7] -> [316 | 29 | 02.0 | -13 | 22 | 37.7]
+      linha 39 ChiUrsaeMajoris: [329 | 26 | 35.9 | 11 | 3 | 48.5] -> [329 | 26 | 35.9 | 11 | 3 | 48.5]
+      linha 40 PsiUrsaeMajoris: [322 | 45 | 57.6 | 8 | 23 | 53.5] -> [322 | 45 | 57.6 | 8 | 23 | 53.5]
+      linha 41 TaniaAustralis: Az(sec): célula convertida pelo Excel em data (29/06/2026) -> reconstruída como '29.6'
+      linha 41 TaniaAustralis: Alt(sec): célula convertida pelo Excel em data (24/07/2026) -> reconstruída como '24.7'
+      linha 41 TaniaAustralis: [315 | 35 | 29/06/2026 | 2 | 40 | 24/07/2026] -> [315 | 35 | 29.6 | 2 | 40 | 24.7]
+      linha 42 TaniaBorealis: [316 | 23 | 58.1 | 1 | 9 | 38.6] -> [316 | 23 | 58.1 | 1 | 9 | 38.6]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 317 Alkaid: Az(sec): célula convertida pelo Excel em data (09/05/2026) -> reconstruída como '9.5'
+      linha 317 Alkaid: Alt(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 317 Alkaid: [345 | 58 | 09/05/2026 | 19 | 45 | 24/08/2026] -> [345 | 58 | 9.5 | 19 | 45 | 24.8]
+      linha 318 Mizar: Az(sec): célula convertida pelo Excel em data (20/04/2026) -> reconstruída como '20.4'
+      linha 318 Mizar: Alt(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 318 Mizar: [344 | 46 | 20/04/2026 | 13 | 12 | 13/06/2026] -> [344 | 46 | 20.4 | 13 | 12 | 13.6]
+      linha 319 Alioth: Alt(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 319 Alioth: [341 | 29 | 35.4 | 10 | 16 | 12/02/2026] -> [341 | 29 | 35.4 | 10 | 16 | 12.2]
+      linha 320 Megrez: Az(sec): célula convertida pelo Excel em data (10/05/2026) -> reconstruída como '10.5'
+      linha 320 Megrez: Alt(sec): célula convertida pelo Excel em data (03/08/2026) -> reconstruída como '3.8'
+      linha 320 Megrez: [337 | 49 | 10/05/2026 | 6 | 17 | 03/08/2026] -> [337 | 49 | 10.5 | 6 | 17 | 3.8]
+      linha 321 Phecda: Az(sec): célula convertida pelo Excel em data (18/03/2026) -> reconstruída como '18.3'
+      linha 321 Phecda: [333 | 16 | 18/03/2026 | 6 | 35 | 53.8] -> [333 | 16 | 18.3 | 6 | 35 | 53.8]
+      linha 322 Merak: Alt(sec): célula convertida pelo Excel em data (31/01/2026) -> reconstruída como '31.1'
+      linha 322 Merak: [330 | 41 | 39.7 | 0 | 22 | 31/01/2026] -> [330 | 41 | 39.7 | 0 | 22 | 31.1]
+      linha 323 Dubhe: Az(sec): célula convertida pelo Excel em data (27/06/2026) -> reconstruída como '27.6'
+      linha 323 Dubhe: Alt(sec): célula convertida pelo Excel em data (26/02/2026) -> reconstruída como '26.2'
+      linha 323 Dubhe: [335 | 18 | 27/06/2026 | -3 | 31 | 26/02/2026] -> [335 | 18 | 27.6 | -3 | 31 | 26.2]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 326 Alkaid: [344 | 2 | 54.2 | 18 | 58 | 52.1] -> [344 | 2 | 54.2 | 18 | 58 | 52.1]
+      linha 327 Mizar: [343 | 11 | 44.5 | 12 | 22 | 54.2] -> [343 | 11 | 44.5 | 12 | 22 | 54.2]
+      linha 328 Alioth: Az(sec): célula convertida pelo Excel em data (27/07/2026) -> reconstruída como '27.7'
+      linha 328 Alioth: Alt(sec): célula convertida pelo Excel em data (05/05/2026) -> reconstruída como '5.5'
+      linha 328 Alioth: [340 | 4 | 27/07/2026 | 9 | 18 | 05/05/2026] -> [340 | 4 | 27.7 | 9 | 18 | 5.5]
+      linha 329 Megrez: Az(sec): célula convertida pelo Excel em data (08/02/2026) -> reconstruída como '8.2'
+      linha 329 Megrez: [336 | 36 | 08/02/2026 | 5 | 9 | 59.0] -> [336 | 36 | 8.2 | 5 | 9 | 59.0]
+      linha 330 Phecda: Az(sec): célula convertida pelo Excel em data (16/01/2026) -> reconstruída como '16.1'
+      linha 330 Phecda: [332 | 3 | 16/01/2026 | 5 | 16 | 49.4] -> [332 | 3 | 16.1 | 5 | 16 | 49.4]
+      linha 331 Merak: Az(sec): célula convertida pelo Excel em data (17/03/2026) -> reconstruída como '17.3'
+      linha 331 Merak: Alt(sec): célula convertida pelo Excel em data (13/09/2026) -> reconstruída como '13.9'
+      linha 331 Merak: [329 | 48 | 17/03/2026 | -1 | 47 | 13/09/2026] -> [329 | 48 | 17.3 | -1 | 47 | 13.9]
+      linha 332 Dubhe: Az(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 332 Dubhe: [334 | 32 | 25/02/2026 | -5 | 0 |  34.9] -> [334 | 32 | 25.2 | -5 | 0 | 34.9]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 244 Alkaid: Az(sec): célula convertida pelo Excel em data (10/08/2026) -> reconstruída como '10.8'
+      linha 244 Alkaid: [342 | 13 | 10/08/2026 | 18 | 10 | 31.0] -> [342 | 13 | 10.8 | 18 | 10 | 31.0]
+      linha 245 Mizar: [341 | 42 | 0.3 | 11 | 31 | 8.7] -> [341 | 42 | 0.3 | 11 | 31 | 8.7]
+      linha 246 Alioth: [338 | 44 | 14.0 | 8 | 16 | 38.5] -> [338 | 44 | 14.0 | 8 | 16 | 38.5]
+      linha 247 Megrez: [335 | 27 | 59.3 | 3 | 55 | 44.6] -> [335 | 27 | 59.3 | 3 | 55 | 44.6]
+      linha 248 Phecda: Az(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 248 Phecda: [330 | 55 | 30/08/2026 | 3 | 50 | 51.9] -> [330 | 55 | 30.8 | 3 | 50 | 51.9]
+      linha 249 Merak: [328 | 59 | 56.9 | -3 | 49 | 5.2] -> [328 | 59 | 56.9 | -3 | 49 | 5.2]
+      linha 250 Dubhe: Alt(sec): célula convertida pelo Excel em data (19/06/2026) -> reconstruída como '19.6'
+      linha 250 Dubhe: [333 | 50 | 54.8 | -6 | 10 | 19/06/2026] -> [333 | 50 | 54.8 | -6 | 10 | 19.6]
+      linha 251 ChiUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 251 ChiUrsaeMajoris: [325 | 29 | 34.9 | 6 | 32 | 21/08/2026] -> [325 | 29 | 34.9 | 6 | 32 | 21.8]
+      linha 252 PsiUrsaeMajoris: Az(sec): célula convertida pelo Excel em data (19/06/2026) -> reconstruída como '19.6'
+      linha 252 PsiUrsaeMajoris: [319 | 15 | 19/06/2026 | 3 | 6 | 23.0] -> [319 | 15 | 19.6 | 3 | 6 | 23.0]
+      linha 253 TaniaAustralis: Az(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 253 TaniaAustralis: [312 | 46 | 29/09/2026 | -3 | 21 | 23.0] -> [312 | 46 | 29.9 | -3 | 21 | 23.0]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 417 Alkaid: [340 | 25 | 20.4 | 17 | 19 | 29.1] -> [340 | 25 | 20.4 | 17 | 19 | 29.1]
+      linha 418 Mizar: [340 | 13 | 59.7 | 10 | 40 | 49.8] -> [340 | 13 | 59.7 | 10 | 40 | 49.8]
+      linha 419 Alioth: [337 | 26 | 03.2 | 07 | 20 | 14.0] -> [337 | 26 | 03.2 | 07 | 20 | 14.0]
+      linha 420 Megrez: [334 | 22 | 10.2 | 02 | 57 | 08.2] -> [334 | 22 | 10.2 | 02 | 57 | 08.2]
+      linha 421 Phecda: [329 | 50 | 30.8 | 02 | 41 | 12.8] -> [329 | 50 | 30.8 | 02 | 41 | 12.8]
+      linha 422 Merak: [328 | 14 | 24.8 | -05 | 16 | 36.2] -> [328 | 14 | 24.8 | -05 | 16 | 36.2]
+      linha 423 Dubhe: [333 | 11 | 53.7 | -07 | 25 | 15.5] -> [333 | 11 | 53.7 | -07 | 25 | 15.5]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 319 Alkaid: Alt(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 319 Alkaid: [344 | 4 | 59.4 | 19 | 3 | 10/02/2026] -> [344 | 4 | 59.4 | 19 | 3 | 10.2]
+      linha 320 Mizar: Alt(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 320 Mizar: [343 | 13 | 30.0 | 12 | 27 | 14/03/2026] -> [343 | 13 | 30.0 | 12 | 27 | 14.3]
+      linha 321 Alioth: [340 | 6 | 02.5" | 9 | 22 | 32.7] -> [340 | 6 | 02.5 | 9 | 22 | 32.7]
+      linha 322 Megrez: Az(sec): célula convertida pelo Excel em data (31/07/2026) -> reconstruída como '31.7'
+      linha 322 Megrez: [336 | 37 | 31/07/2026 | 5 | 14 | 31.4] -> [336 | 37 | 31.7 | 5 | 14 | 31.4]
+      linha 323 Phecda: Alt(sec): célula convertida pelo Excel em data (30/01/2026) -> reconstruída como '30.1'
+      linha 323 Phecda: [332 | 4 | 37.9 | 5 | 21 | 30/01/2026] -> [332 | 4 | 37.9 | 5 | 21 | 30.1]
+      linha 324 Merak: Alt(sec): célula convertida pelo Excel em data (13/09/2026) -> reconstruída como '13.9'
+      linha 324 Merak: [329 | 49 | 27.0 | -1 | 41 | 13/09/2026] -> [329 | 49 | 27.0 | -1 | 41 | 13.9]
+      linha 325 Dubhe: Alt(sec): célula convertida pelo Excel em data (10/08/2026) -> reconstruída como '10.8'
+      linha 325 Dubhe: [334 | 33 | 29.2 | -4 | 55 | 10/08/2026] -> [334 | 33 | 29.2 | -4 | 55 | 10.8]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 301 Alkaid: Alt(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 301 Alkaid: [336 | 59 | 58.8 | 15 | 18 | 04/01/2026] -> [336 | 59 | 58.8 | 15 | 18 | 4.1]
+      linha 302 Mizar: Az(sec): célula convertida pelo Excel em data (01/05/2026) -> reconstruída como '1.5'
+      linha 302 Mizar: [337 | 27 | 01/05/2026 | 8 | 40 | 57.0] -> [337 | 27 | 1.5 | 8 | 40 | 57.0]
+      linha 303 Alioth: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 303 Alioth: [334 | 59 | 12/02/2026 | 5 | 7 | 40.3] -> [334 | 59 | 12.2 | 5 | 7 | 40.3]
+      linha 304 Megrez: Az(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 304 Megrez: [332 | 20 | 25/04/2026 | 0 | 39 | 56.0] -> [332 | 20 | 25.4 | 0 | 39 | 56.0]
+      linha 305 Phecda: Az(sec): célula convertida pelo Excel em data (27/09/2026) -> reconstruída como '27.9'
+      linha 305 Phecda: [327 | 51 | 27/09/2026 | 0 | 5 | 54.4] -> [327 | 51 | 27.9 | 0 | 5 | 54.4]
+      linha 306 Merak: Az(sec): célula convertida pelo Excel em data (12/04/2026) -> reconstruída como '12.4'
+      linha 306 Merak: [326 | 54 | 12/04/2026 | -8 | 16 | 55.3] -> [326 | 54 | 12.4 | -8 | 16 | 55.3]
+      linha 307 Dubhe: [332 | 3 | 41.6 | -9 | 59 | 51.8] -> [332 | 3 | 41.6 | -9 | 59 | 51.8]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 429 Alkaid: [335 | 22 | 45.7 | 14 | 10 | 07.8] -> [335 | 22 | 45.7 | 14 | 10 | 07.8]
+      linha 430 Mizar: [336 | 08 | 17.2 | 07 | 34 | 50.7] -> [336 | 08 | 17.2 | 07 | 34 | 50.7]
+      linha 431 Alioth: [333 | 50 | 41.1 | 03 | 56 | 04.1] -> [333 | 50 | 41.1 | 03 | 56 | 04.1]
+      linha 432 Megrez: [331 | 24 | 35.9 | -00 | 30 | 40.0] -> [331 | 24 | 35.9 | -00 | 30 | 40.0]
+      linha 433 Phecda: [326 | 57 | 27.8 | -01 | 17 | 28.4] -> [326 | 57 | 27.8 | -01 | 17 | 28.4]
+      linha 434 Merak: [326 | 19 | 37.3 | -09 | 49 | 24.2] -> [326 | 19 | 37.3 | -09 | 49 | 24.2]
+      linha 435 Dubhe: [331 | 34 | 37.9 | -11 | 19 | 14.3] -> [331 | 34 | 37.9 | -11 | 19 | 14.3]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 319 Alkaid: [333 | 49 | 59.1 | 12 | 59 | 50.9] -> [333 | 49 | 59.1 | 12 | 59 | 50.9]
+      linha 320 Mizar: Az(sec): célula convertida pelo Excel em data (22/09/2026) -> reconstruída como '22.9'
+      linha 320 Mizar: [334 | 53 | 22/09/2026 | 6 | 27 | 56.2] -> [334 | 53 | 22.9 | 6 | 27 | 56.2]
+      linha 321 Alioth: [332 | 46 | 00.2 | 2 | 45 | 57.3] -> [332 | 46 | 00.2 | 2 | 45 | 57.3]
+      linha 322 Megrez: [330 | 32 | 36.2 | -1 | 45 | 42.3] -> [330 | 32 | 36.2 | -1 | 45 | 42.3]
+      linha 323 Phecda: [326 | 7 | 34.0 | -3 | 7 | 51.8] -> [326 | 7 | 34.0 | -3 | 7 | 51.8]
+      linha 324 Merak: [325 | 49 | 04.6" | -11 | 21 | 59.7] -> [325 | 49 | 04.6 | -11 | 21 | 59.7]
+      linha 325 Dubhe: Az(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 325 Dubhe: [331 | 9 | 15/09/2026 | -12 | 38 | 38.5] -> [331 | 9 | 15.9 | -12 | 38 | 38.5]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 46 Alkaid: [332 | 19 | 47.1 | 11 | 38 | 30.0] -> [332 | 19 | 47.1 | 11 | 38 | 30.0]
+      linha 47 Mizar: [333 | 40 | 45.3 | 5 | 6 | 4.9] -> [333 | 40 | 45.3 | 5 | 6 | 4.9]
+      linha 48 Alioth: [331 | 43 | 46.4 | 1 | 11 | 52.6] -> [331 | 43 | 46.4 | 1 | 11 | 52.6]
+      linha 49 Megrez: Az(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 49 Megrez: [329 | 43 | 16/03/2026 | -3 | 50 | 48.6] -> [329 | 43 | 16.3 | -3 | 50 | 48.6]
+      linha 50 Phecda: [325 | 20 | 36.9 | -5 | 3 | 58.5] -> [325 | 20 | 36.9 | -5 | 3 | 58.5]
+      linha 51 Merak: Alt(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 51 Merak: [325 | 21 | 45.9 | -12 | 58 | 11/05/2026] -> [325 | 21 | 45.9 | -12 | 58 | 11.5]
+      linha 52 Dubhe: Alt(sec): célula convertida pelo Excel em data (21/01/2026) -> reconstruída como '21.1'
+      linha 52 Dubhe: [330 | 46 | 55.3 | -14 | 1 | 21/01/2026] -> [330 | 46 | 55.3 | -14 | 1 | 21.1]
+      linha 53 PhiUrsaeMajoris: Az(sec): célula convertida pelo Excel em data (13/03/2026) -> reconstruída como '13.3'
+      linha 53 PhiUrsaeMajoris: [321 | 35 | 13/03/2026 | -22 | 29 | 48.3] -> [321 | 35 | 13.3 | -22 | 29 | 48.3]
+      linha 54 ThetaUrsaeMajoris: Az(sec): célula convertida pelo Excel em data (24/05/2026) -> reconstruída como '24.5'
+      linha 54 ThetaUrsaeMajoris: Alt(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 54 ThetaUrsaeMajoris: [318 | 59 | 24/05/2026 | -25 | 25 | 17/06/2026] -> [318 | 59 | 24.5 | -25 | 25 | 17.6]
+      linha 55 KappaUrsaeMajoris: [314 | 12 | 42.3 | -30 | 25 | 40.4] -> [314 | 12 | 42.3 | -30 | 25 | 40.4]
+      linha 56 Talitha: Az(sec): célula convertida pelo Excel em data (19/04/2026) -> reconstruída como '19.4'
+      linha 56 Talitha: [315 | 19 | 19/04/2026 | -31 | 5 | 2.8] -> [315 | 19 | 19.4 | -31 | 5 | 2.8]
+      linha 57 UpsilonUrsaeMajoris: Az(sec): célula convertida pelo Excel em data (23/07/2026) -> reconstruída como '23.7'
+      linha 57 UpsilonUrsaeMajoris: [326 | 58 | 23/07/2026 | -22 | 38 | 49.8] -> [326 | 58 | 23.7 | -22 | 38 | 49.8]
+      linha 58 Muscida: [330 | 56 | 56.3 | -32 | 14 | 40.7] -> [330 | 56 | 56.3 | -32 | 14 | 40.7]
+      linha 59 23UrsaeMajoris: [331 | 32 | 33.0 | -24 | 41 | 40.6] -> [331 | 32 | 33.0 | -24 | 41 | 40.6]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 426 Alkaid: [330 | 54 | 09.8 | 10 | 23 | 13.2] -> [330 | 54 | 09.8 | 10 | 23 | 13.2]
+      linha 427 Mizar: [332 | 32 | 05.9 | 04 | 00 | 19.8] -> [332 | 32 | 05.9 | 04 | 00 | 19.8]
+      linha 428 Alioth: [330 | 45 | 28.9 | 00 | 17 | 39.3] -> [330 | 45 | 28.9 | 00 | 17 | 39.3]
+      linha 429 Megrez: [328 | 57 | 51.7 | -05 | 16 | 30.5] -> [328 | 57 | 51.7 | -05 | 16 | 30.5]
+      linha 430 Phecda: [324 | 37 | 49.5 | -06 | 40 | 24.3] -> [324 | 37 | 49.5 | -06 | 40 | 24.3]
+      linha 431 Merak: [324 | 58 | 37.8 | -14 | 34 | 10.8] -> [324 | 58 | 37.8 | -14 | 34 | 10.8]
+      linha 432 Dubhe: [330 | 28 | 25.6 | -15 | 23 | 47.1] -> [330 | 28 | 25.6 | -15 | 23 | 47.1]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 425 Alkaid: [329 | 31 | 37.6 | 08 | 57 | 29.6] -> [329 | 31 | 37.6 | 08 | 57 | 29.6]
+      linha 426 Mizar: [331 | 26 | 06.2 | 02 | 42 | 27.8] -> [331 | 26 | 06.2 | 02 | 42 | 27.8]
+      linha 427 Alioth: [329 | 49 | 55.3 | -00 | 53 | 29.0] -> [329 | 49 | 55.3 | -00 | 53 | 29.0]
+      linha 428 Megrez: [328 | 15 | 17.5 | -06 | 47 | 31.6] -> [328 | 15 | 17.5 | -06 | 47 | 31.6]
+      linha 429 Phecda: [323 | 58 | 05.3 | -08 | 21 | 59.2] -> [323 | 58 | 05.3 | -08 | 21 | 59.2]
+      linha 430 Merak: [324 | 38 | 46.6 | -16 | 14 | 32.1] -> [324 | 38 | 46.6 | -16 | 14 | 32.1]
+      linha 431 Dubhe: [320 | 13 | 02.0 | -16 | 50 | 23.9] -> [320 | 13 | 02.0 | -16 | 50 | 23.9]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 416 Alkaid: [328 | 14 | 50.5 | 07 | 35 | 05.1] -> [328 | 14 | 50.5 | 07 | 35 | 05.1]
+      linha 417 Mizar: [330 | 25 | 15.7 | 01 | 29 | 41.6] -> [330 | 25 | 15.7 | 01 | 29 | 41.6]
+      linha 418 Alioth: [328 | 59 | 25.7 | -02 | 26 | 52.2] -> [328 | 59 | 25.7 | -02 | 26 | 52.2]
+      linha 419 Megrez: [327 | 37 | 45.6 | -08 | 13 | 13.8] -> [327 | 37 | 45.6 | -08 | 13 | 13.8]
+      linha 420 Phecda: [323 | 23 | 40.0 | -09 | 57 | 59.6] -> [323 | 23 | 40.0 | -09 | 57 | 59.6]
+      linha 421 Merak: [324 | 24 | 21.4 | -17 | 48 | 32.3] -> [324 | 24 | 21.4 | -17 | 48 | 32.3]
+      linha 422 Dubhe: [330 | 02 | 33.8 | -18 | 10 | 37.5] -> [330 | 02 | 33.8 | -18 | 10 | 37.5]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 429 Alkaid: [327 | 01 | 09.9 | 06 | 05 | 43.5] -> [327 | 01 | 09.9 | 06 | 05 | 43.5]
+      linha 430 Mizar: [329 | 27 | 09.3 | 00 | 12 | 41.7] -> [329 | 27 | 09.3 | 00 | 12 | 41.7]
+      linha 431 Alioth: [328 | 11 | 44.3 | -04 | 20 | 32.2] -> [328 | 11 | 44.3 | -04 | 20 | 32.2]
+      linha 432 Megrez: [327 | 03 | 09.8 | -09 | 43 | 55.5] -> [327 | 03 | 09.8 | -09 | 43 | 55.5]
+      linha 433 Phecda: [322 | 52 | 23.1 | -11 | 38 | 49.3] -> [322 | 52 | 23.1 | -11 | 38 | 49.3]
+      linha 434 Merak: [324 | 13 | 25.0 | -19 | 26 | 34.6] -> [324 | 13 | 25.0 | -19 | 26 | 34.6]
+      linha 435 Dubhe: [329 | 55 | 22.5 | -19 | 34 | 42.2] -> [329 | 55 | 22.5 | -19 | 34 | 42.2]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 426 Alkaid: [325 | 50 | 39.8 | 04 | 32 | 14.9] -> [325 | 50 | 39.8 | 04 | 32 | 14.9]
+      linha 427 Mizar: [328 | 31 | 52.3 | -01 | 01 | 46.1] -> [328 | 31 | 52.3 | -01 | 01 | 46.1]
+      linha 428 Alioth: [327 | 26 | 55.6 | -05 | 58 | 19.8] -> [327 | 26 | 55.6 | -05 | 58 | 19.8]
+      linha 429 Megrez: [326 | 31 | 35.0 | -11 | 19 | 28.0] -> [326 | 31 | 35.0 | -11 | 19 | 28.0]
+      linha 430 Phecda: [322 | 24 | 18.7 | -13 | 24 | 19.2] -> [322 | 24 | 18.7 | -13 | 24 | 19.2]
+      linha 431 Merak: [324 | 06 | 06.4 | -21 | 08 | 28.8] -> [324 | 06 | 06.4 | -21 | 08 | 28.8]
+      linha 432 Dubhe: [329 | 51 | 37.5 | -21 | 02 | 28.3] -> [329 | 51 | 37.5 | -21 | 02 | 28.3]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 386 Alkaid: Az(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 386 Alkaid: Alt(sec): célula convertida pelo Excel em data (27/07/2026) -> reconstruída como '27.7'
+      linha 386 Alkaid: [323 | 44 | 29/09/2026 | 1 | 12 | 27/07/2026] -> [323 | 44 | 29.9 | 1 | 12 | 27.7]
+      linha 387 Mizar: [326 | 54 | 51.5 | -4 | 39 | 59.6] -> [326 | 54 | 51.5 | -4 | 39 | 59.6]
+      linha 388 Alioth: [326 | 10 | 46.7 | -8 | 58 | 00.6] -> [326 | 10 | 46.7 | -8 | 58 | 00.6]
+      linha 389 Phecda: [321 | 42 | 40.6 | -16 | 46 | 35.0] -> [321 | 42 | 40.6 | -16 | 46 | 35.0]
+      linha 390 Megrez: Az(sec): célula convertida pelo Excel em data (05/04/2026) -> reconstruída como '5.4'
+      linha 390 Megrez: [325 | 42 | 05/04/2026 | -14 | 22 | 33.4] -> [325 | 42 | 5.4 | -14 | 22 | 33.4]
+      linha 391 Dubhe: Az(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 391 Dubhe: [329 | 58 | 04/01/2026 | -23 | 46 | 46.6] -> [329 | 58 | 4.1 | -23 | 46 | 46.6]
+      linha 392 Merak: Alt(sec): célula convertida pelo Excel em data (11/01/2026) -> reconstruída como '11.1'
+      linha 392 Merak: [324 | 6 | 57.4 | -24 | 21 | 11/01/2026] -> [324 | 6 | 57.4 | -24 | 21 | 11.1]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 419 Alkaid: [322 | 46 | 15.5 | 00 | 03 | 47.9] -> [322 | 46 | 15.5 | 00 | 03 | 47.9]
+      linha 420 Mizar: [326 | 10 | 56.3 | -06 | 13 | 30.0] -> [326 | 10 | 56.3 | -06 | 13 | 30.0]
+      linha 421 Alioth: [325 | 37 | 30.2 | -10 | 33 | 06.2] -> [325 | 37 | 30.2 | -10 | 33 | 06.2]
+      linha 422 Megrez: [325 | 22 | 33.5 | -15 | 58 | 32.3] -> [325 | 22 | 33.5 | -15 | 58 | 32.3]
+      linha 423 Phecda: [321 | 27 | 29.7 | -18 | 31 | 57.3] -> [321 | 27 | 29.7 | -18 | 31 | 57.3]
+      linha 424 Merak: [324 | 14 | 05.3 | -26 | 00 | 27.5] -> [324 | 14 | 05.3 | -26 | 00 | 27.5]
+      linha 425 Dubhe: [330 | 07 | 28.5 | -25 | 11 | 29.8] -> [330 | 07 | 28.5 | -25 | 11 | 29.8]
