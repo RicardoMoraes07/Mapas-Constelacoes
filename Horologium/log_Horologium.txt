@@ -1,0 +1,66 @@
+LOG DA CONSTELAÇÃO: Horologium
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Horologium   |   Arquivos gerados: 31  (1 com dados da planilha, 30 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Horologium' (3 linhas)  -> padronizado como 'Horologium' / pasta 'Horologium'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   12/08/2026  (08-12-26.txt) — aba '12082026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   21/08/2026  (08-21-26.txt) — aba '21082026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Horologium. Lista de estrelas copiada do dia 30/08/2026: Muhorologi, ZetaHorologii, AlphaHorologii
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   Nada encontrado — o mesmo conjunto de estrelas em todos os dias.
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   Nada encontrado.
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 255 Muhorologi: [154 | 41 | 30.4 | 01 | 31 | 50.6] -> [154 | 41 | 30.4 | 01 | 31 | 50.6]
+      linha 256 ZetaHorologii: [148 | 39 | 28.4 | 01 | 10 | 53.1] -> [148 | 39 | 28.4 | 01 | 10 | 53.1]
+      linha 257 AlphaHorologii: [149 | 47 | 27.1 | -18 | 44 | 35.2] -> [149 | 47 | 27.1 | -18 | 44 | 35.2]

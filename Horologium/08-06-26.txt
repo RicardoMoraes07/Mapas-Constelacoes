@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Muhorologi	06/08/2026	-90	-90	-90	-90	-90	-90
+ZetaHorologii	06/08/2026	-90	-90	-90	-90	-90	-90
+AlphaHorologii	06/08/2026	-90	-90	-90	-90	-90	-90
