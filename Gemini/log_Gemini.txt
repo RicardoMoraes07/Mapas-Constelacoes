@@ -1,0 +1,121 @@
+LOG DA CONSTELAÇÃO: Gemini
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Gemini   |   Arquivos gerados: 31  (2 com dados da planilha, 29 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Gemini' (35 linhas)  -> padronizado como 'Gemini' / pasta 'Gemini'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Gemini. Lista de estrelas copiada do dia 01/06/2026: 1Geminorum, Propus, Tejat, NuGeminorum, Mebsuta, TauGeminorum, ThetaGeminorum, Castor, IotaGeminorum, Pollux, UpsilonGeminorum, KappaGeminorum, Wasat, Mekbuda, Alhena, XiGeminorum, 51Geminorum, LambdaGeminorum
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   12/08/2026  (08-12-26.txt) — aba '12082026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   21/08/2026  (08-21-26.txt) — aba '21082026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+   30/08/2026  (08-30-26.txt) — aba '30082026 - concluído' não contém Gemini. Lista de estrelas copiada do dia 18/08/2026: Alhena, XiGeminorum, Mekbuda, Wasat, UpsilonGeminorum, Pollux, Castor, IotaGeminorum, TauGeminorum, ThetaGeminorum, Mebsuta, NuGeminorum, Tejat, Propus, 1Geminorum, 64Geminorum, 65Geminorum
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   '51Geminorum' aparece só em 1 de 2 dias: 01/06/2026
+   '64Geminorum' aparece só em 1 de 2 dias: 18/08/2026
+   '65Geminorum' aparece só em 1 de 2 dias: 18/08/2026
+   'KappaGeminorum' aparece só em 1 de 2 dias: 01/06/2026
+   'LambdaGeminorum' aparece só em 1 de 2 dias: 01/06/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [18/08/2026] aba '18082026 - Concluído'
+      - linha 173 Pollux: Az(min) fora do intervalo 0–59 (445)
+      - linha 174 Castor: Az(deg) fora do intervalo 0–359 (367)
+      - linha 178 Mebsuta: Az(deg) fora do intervalo 0–359 (367)
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 379 1Geminorum: [288° | 48' | 45.0" | -19 | 25' | 48.6"] -> [288 | 48 | 45.0 | -19 | 25 | 48.6]
+      linha 380 Propus: [288° | 37' | 39.6" | -16 | 50' | 46.3"] -> [288 | 37 | 39.6 | -16 | 50 | 46.3]
+      linha 381 Tejat: [289° | 06' | 07.1" | -15 | 02' | 05.9"] -> [289 | 06 | 07.1 | -15 | 02 | 05.9]
+      linha 382 NuGeminorum: [287° | 10' | 33.9" | -13 | 05' | 49.2"] -> [287 | 10 | 33.9 | -13 | 05 | 49.2]
+      linha 383 Mebsuta: [292° | 57' | 44.0" | -11 | 04' | 15.2"] -> [292 | 57 | 44.0 | -11 | 04 | 15.2]
+      linha 384 TauGeminorum: [299° | 39' | 20.5" | -6 | 44' | 58.5"] -> [299 | 39 | 20.5 | -6 | 44 | 58.5]
+      linha 385 ThetaGeminorum: [302° | 10' | 00.9" | -11 | 31' | 11.5"] -> [302 | 10 | 00.9 | -11 | 31 | 11.5]
+      linha 386 Castor: [302° | 51' | 15.0" | 1 | 53' | 32.3"] -> [302 | 51 | 15.0 | 1 | 53 | 32.3]
+      linha 387 IotaGeminorum: [298° | 20' | 54.6" | -2 | 25' | 40.7"] -> [298 | 20 | 54.6 | -2 | 25 | 40.7]
+      linha 388 Pollux: [300° | 05' | 14.2" | 1 | 22' | 03.2"] -> [300 | 05 | 14.2 | 1 | 22 | 03.2]
+      linha 389 UpsilonGeminorum: [298° | 16' | 47.6" | 0 | 02' | 06.2"] -> [298 | 16 | 47.6 | 0 | 02 | 06.2]
+      linha 390 KappaGeminorum: [296° | 38' | 38.9" | 2 | 26' | 42.2"] -> [296 | 38 | 38.9 | 2 | 26 | 42.2]
+      linha 391 Wasat: [292° | 26' | 05.8" | -1 | 30' | 55.6"] -> [292 | 26 | 05.8 | -1 | 30 | 55.6]
+      linha 392 Mekbuda: [289° | 54' | 15.8" | -5 | 18' | 19.9"] -> [289 | 54 | 15.8 | -5 | 18 | 19.9]
+      linha 393 Alhena: [284° | 01' | 00.0" | -10 | 03' | 05.4"] -> [284 | 01 | 00.0 | -10 | 03 | 05.4]
+      linha 394 XiGeminorum: [281° | 10' | 18.2" | -7 | 16' | 16.1"] -> [281 | 10 | 18.2 | -7 | 16 | 16.1]
+      linha 395 51Geminorum: [286° | 24' | 20.2" | -1 | 06' | 25.2"] -> [286 | 24 | 20.2 | -1 | 06 | 25.2]
+      linha 396 LambdaGeminorum: [287° | 08' | 07.7" | 0 | 16' | 26.2"] -> [287 | 08 | 07.7 | 0 | 16 | 26.2]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 168 Alhena: [253 | 58 | 49.0 | -82 | 7 | 33.2] -> [253 | 58 | 49.0 | -82 | 7 | 33.2]
+      linha 169 XiGeminorum: Az(sec): célula convertida pelo Excel em data (07/06/2026) -> reconstruída como '7.6'
+      linha 169 XiGeminorum: Alt(sec): célula convertida pelo Excel em data (03/02/2026) -> reconstruída como '3.2'
+      linha 169 XiGeminorum: [239 | 33 | 07/06/2026 | -78 | 56 | 03/02/2026] -> [239 | 33 | 7.6 | -78 | 56 | 3.2]
+      linha 170 Mekbuda: Az(sec): célula convertida pelo Excel em data (01/02/2026) -> reconstruída como '1.2'
+      linha 170 Mekbuda: [280 | 0 | 01/02/2026 | -76 | 13 | 41.5] -> [280 | 0 | 1.2 | -76 | 13 | 41.5]
+      linha 171 Wasat: Az(sec): célula convertida pelo Excel em data (11/09/2026) -> reconstruída como '11.9'
+      linha 171 Wasat: [283 | 40 | 11/09/2026 | -72 | 21 | 48.6] -> [283 | 40 | 11.9 | -72 | 21 | 48.6]
+      linha 172 UpsilonGeminorum: [295 | 33 | 33.4 | -67 | 47 | 33.2] -> [295 | 33 | 33.4 | -67 | 47 | 33.2]
+      linha 173 Pollux: Alt(sec): célula convertida pelo Excel em data (22/01/2026) -> reconstruída como '22.1'
+      linha 173 Pollux: [296 | 445 | 43.3 | -65 | 28 | 22/01/2026] -> [296 | 445 | 43.3 | -65 | 28 | 22.1]
+      linha 174 Castor: Alt(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 174 Castor: [367 | 38 | 48.8 | -66 | 8 | 16/02/2026] -> [367 | 38 | 48.8 | -66 | 8 | 16.2]
+      linha 175 IotaGeminorum: Az(sec): célula convertida pelo Excel em data (18/04/2026) -> reconstruída como '18.4'
+      linha 175 IotaGeminorum: [299 | 59 | 18/04/2026 | -69 | 37 | 33.9] -> [299 | 59 | 18.4 | -69 | 37 | 33.9]
+      linha 176 TauGeminorum: Az(sec): célula convertida pelo Excel em data (16/08/2026) -> reconstruída como '16.8'
+      linha 176 TauGeminorum: Alt(sec): célula convertida pelo Excel em data (02/03/2026) -> reconstruída como '2.3'
+      linha 176 TauGeminorum: [310 | 57 | 16/08/2026 | -71 | 17 | 02/03/2026] -> [310 | 57 | 16.8 | -71 | 17 | 2.3]
+      linha 177 ThetaGeminorum: Az(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 177 ThetaGeminorum: [327 | 51 | 19/05/2026 | -71 | 32 | 44.3] -> [327 | 51 | 19.5 | -71 | 32 | 44.3]
+      linha 178 Mebsuta: Alt(sec): célula convertida pelo Excel em data (28/08/2026) -> reconstruída como '28.8'
+      linha 178 Mebsuta: [367 | 44 | 41.1 | -79 | 8 | 28/08/2026] -> [367 | 44 | 41.1 | -79 | 8 | 28.8]
+      linha 179 NuGeminorum: Az(sec): célula convertida pelo Excel em data (03/01/2026) -> reconstruída como '3.1'
+      linha 179 NuGeminorum: [286 | 21 | 03/01/2026 | -84 | 24 | 47.7] -> [286 | 21 | 3.1 | -84 | 24 | 47.7]
+      linha 180 Tejat: Az(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 180 Tejat: [314 | 32 | 20/09/2026 | -84 | 31 | 39.6] -> [314 | 32 | 20.9 | -84 | 31 | 39.6]
+      linha 181 Propus: Az(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 181 Propus: Alt(sec): célula convertida pelo Excel em data (21/05/2026) -> reconstruída como '21.5'
+      linha 181 Propus: [331 | 52 | 26/04/2026 | -85 | 41 | 21/05/2026] -> [331 | 52 | 26.4 | -85 | 41 | 21.5]
+      linha 182 1Geminorum: Az(sec): célula convertida pelo Excel em data (03/01/2026) -> reconstruída como '3.1'
+      linha 182 1Geminorum: [5 | 38 | 03/01/2026 | -85 | 25 | 34.6] -> [5 | 38 | 3.1 | -85 | 25 | 34.6]
+      linha 183 64Geminorum: [299 | 59 | 00.1 | -68 | 45 | 56.1] -> [299 | 59 | 00.1 | -68 | 45 | 56.1]
+      linha 184 65Geminorum: [299 | 21 | 34.2 | -68 | 44 | 32.8] -> [299 | 21 | 34.2 | -68 | 44 | 32.8]

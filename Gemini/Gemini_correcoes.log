@@ -1,0 +1,11 @@
+CORREÇÕES DE COORDENADAS — Gemini
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-01-26.txt | Castor | 302 51 15.0 / 1 53 32.3 -> 302 52 04.4 / -1 48 38.5 | sinal da altitude invertido
+06-01-26.txt | LambdaGeminorum | 287 08 07.7 / 0 16 26.2 -> 287 08 56.5 / -0 13 17.0 | sinal da altitude invertido
+08-18-26.txt | Pollux | 296 445 43.3 / -65 28 22.1 -> 296 46 08.0 / -65 29 35.7 | valor inválido/ausente na planilha
+08-18-26.txt | Castor | 367 38 48.8 / -66 8 16.2 -> 307 39 35.5 / -66 09 19.3 | valor inválido/ausente na planilha
+08-18-26.txt | Mebsuta | 367 44 41.1 / -79 8 28.8 -> 307 47 19.4 / -79 09 31.9 | valor inválido/ausente na planilha
+
+Total: 5 linha(s) corrigida(s) em 2 arquivo(s).
