@@ -1,0 +1,39 @@
+CORREÇÕES DE COORDENADAS — Hercules
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-04-26.txt | PhiHerculis | 45 21 27.8 / 10 13 04.7 -> 30 50 01.8 / 14 44 18.7 | desvio de 14.9° em relação ao Stellarium
+06-22-26.txt | ChiHerculis | 28 30 37.5 / 19 50 14.7 -> 18 21 27.8 / 25 28 05.6 | desvio de 10.9° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | 69Herculis | 43 54 44.5 / 11 23 47.8 -> 36 04 16.8 / 20 27 59.3 | desvio de 11.8° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | TauHerculis | 29 44 28.5 / 13 46 15.3 -> 21 08 18.2 / 19 51 25.8 | desvio de 10.2° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | SigmaHerculis | 34 26 15.2 / 14 42 37.0 -> 25 39 27.0 / 21 47 27.0 | desvio de 10.9° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EtaHerculis | 38 17 59.5 / 15 49 52.9 -> 29 20 08.5 / 23 41 29.6 | desvio de 11.5° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ZetaHerculis | 43 58 00.1 / 20 48 14.1 -> 34 02 51.3 / 29 40 43.0 | desvio de 12.6° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Kornephoros | 50 59 39.2 / 29 02 44.2 -> 39 32 01.4 / 39 03 04.1 | desvio de 13.8° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | GammaHerculis | 51 45 14.4 / 32 00 51.5 -> 39 33 33.2 / 42 05 20.7 | desvio de 14.0° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Rasalgethi | 64 03 33.8 / 23 59 58.6 -> 55 10 26.4 / 36 07 16.5 | desvio de 14.3° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | OmicronHerculis | 56 37 38.9 / 06 31 06.5 -> 50 03 06.6 / 17 49 10.5 | desvio de 13.0° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | XiHerculis | 55 14 30.0 / 08 13 31.1 -> 48 20 46.7 / 19 17 40.5 | desvio de 12.9° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | MuHerculis | 55 27 39.1 / 11 08 19.0 -> 48 05 21.7 / 22 11 57.9 | desvio de 13.1° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Maasym | 55 09 36.1 / 14 58 44.7 -> 47 06 02.8 / 25 56 14.9 | desvio de 13.3° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | Sarin | 54 24 07.0 / 18 40 24.8 -> 45 35 49.4 / 29 27 22.5 | desvio de 13.4° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | EpsilonHerculis | 47 09 48.2 / 17 59 46.3 -> 38 03 07.5 / 27 32 11.4 | desvio de 12.7° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | PiHerculis | 44 01 02.5 / 12 06 04.6 -> 36 02 00.9 / 21 10 33.3 | desvio de 11.9° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | RhoHerculisA | 44 42 42.4 / 10 28 53.1 -> 37 04 41.0 / 19 43 13.3 | desvio de 11.8° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | ThetaHerculis | 47 56 09.5 / 04 50 14.8 -> 41 26 42.3 / 14 46 09.1 | desvio de 11.8° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+06-22-26.txt | IotaHerculis | 38 45 02.5 / 03 15 27.8 -> 32 30 27.0 / 11 31 04.7 | desvio de 10.3° em relação ao Stellarium — valor idêntico ao de 07/06 (cópia da aba 07/06)
+08-30-26.txt | IotaHerculis | 345 58 34.7 / 3 08 38.1 -> 345 58 35.7 / 23 08 38.8 | desvio de 20.0° em relação ao Stellarium
+
+Total: 21 linha(s) corrigida(s) em 3 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-07-26.txt | PhiHerculis | (estrela ausente no arquivo) -> 29 13 04.1 / 16 08 04.9 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+07-04-26.txt | PhiHerculis | (estrela ausente no arquivo) -> 11 32 20.8 / 25 02 04.2 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-09-26.txt | 69Herculis | -90 -90 -90 / -90 -90 -90 -> 356 43 12.7 / 33 57 06.1 | linha sem dados na planilha; preenchido com Stellarium
+08-15-26.txt | 69Herculis | -90 -90 -90 / -90 -90 -90 -> (linha removida) | linha vazia duplicada: 69Herculis já aparece com dados no mesmo arquivo (351 6 46.1 / 33 19 56.6, confere com o Stellarium)
+08-18-26.txt | ChiHerculis | (estrela ausente no arquivo) -> 333 58 35.4 / 21 33 52.9 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+
+Total: 5 linha(s) tratada(s) (4 preenchidas, 1 removida) em 5 arquivo(s).
