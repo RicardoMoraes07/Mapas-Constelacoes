@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaMonocerotis	16/06/2026	259	32	36.6	-0	15	14.8
+ZetaMonocerotis	16/06/2026	267	56	24.0	3	40	35.4
+DeltaMonocerotis	16/06/2026	265	43	59.5	-10	45	09.0
+EpsilonMonocerotisA	16/06/2026	266	43	47.6	-23	45	46.8
+BetaMonocerotis	16/06/2026	255	30	45.4	-18	31	22.8
+GammaMonocerotis	16/06/2026	254	50	05.6	-22	00	52.9
+HR2174	16/06/2026	263	13	08.0	-26	34	44.4

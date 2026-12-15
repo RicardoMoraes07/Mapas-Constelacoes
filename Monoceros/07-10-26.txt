@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Alphamonocerotis	10/07/2026	-90	-90	-90	-90	-90	-90
+ZetaMonocerotis	10/07/2026	-90	-90	-90	-90	-90	-90
+DeltaMonocerotis	10/07/2026	-90	-90	-90	-90	-90	-90
+BetaMonocerotis	10/07/2026	-90	-90	-90	-90	-90	-90
+GammaMonocerotis	10/07/2026	-90	-90	-90	-90	-90	-90
+EpsilonMonocerotis	10/07/2026	-90	-90	-90	-90	-90	-90
+HR2174	10/07/2026	-90	-90	-90	-90	-90	-90
