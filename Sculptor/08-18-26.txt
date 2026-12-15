@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+GammaSculp.	18/08/2026	118	39	19.0	19	38	5.6
+BetaSculp.	18/08/2026	124	41	7.7	17	43	24.2
+AlphaSculp.	18/08/2026	121	42	57.0	-1	43	59.4

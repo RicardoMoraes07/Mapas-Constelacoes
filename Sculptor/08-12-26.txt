@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+GammaSculptoris	12/08/2026	119	42	10.9	14	49	26.9
+BetaSculptoris	12/08/2026	125	41	13.5	13	13	52.3
+AlphaSculptoris	12/08/2026	123	49	22.0	-6	25	25.7
