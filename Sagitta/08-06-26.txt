@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+BetaSagiattae	06/08/2026	45	58	13.5	39	44	05.7
+Sham	06/08/2026	45	15	58.4	39	31	09.7
+DeltaSagittae	06/08/2026	46	20	00.8	37	54	59.5
+GammaSagittae	06/08/2026	47	43	34.1	35	17	36.5
+EtaSagittae	06/08/2026	48	28	41.5	33	50	02.6

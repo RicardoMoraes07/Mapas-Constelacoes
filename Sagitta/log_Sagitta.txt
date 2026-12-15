@@ -1,0 +1,230 @@
+LOG DA CONSTELAÇÃO: Sagitta
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Sagitta   |   Arquivos gerados: 31  (24 com dados da planilha, 7 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Sagitta' (120 linhas)  -> padronizado como 'Sagitta' / pasta 'Sagitta'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Sagitta. Lista de estrelas copiada do dia 19/06/2026: BetaSagiattae, Sham, DeltaSagittae, GammaSagittae, EtaSagittae
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'BetaSagiattae' (22 dia(s)) e 'BetaSagittae' (2 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'BetaSagiattae': 19/06/2026, 25/06/2026, 28/06/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'BetaSagittae': 01/07/2026, 18/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'BetaSagiattae' ausente em 2 de 24 dias: 01/07/2026, 18/08/2026
+   'BetaSagittae' aparece só em 2 de 24 dias: 01/07/2026, 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [19/06/2026] aba '19062026 - concluído'
+      - linha 437 DeltaSagittae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [04/07/2026] aba '04072026 - Concluído'
+      - linha 417 DeltaSagittae: Alt(min) fora do intervalo 0–59 (115)
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 150 Sham: Az(sec): segundos com 2 casas decimais ('06.90') — esperado 1
+      - linha 152 GammaSagittae: Az(sec): segundos com 2 casas decimais ('08.90') — esperado 1
+      - linha 152 GammaSagittae: Alt(sec): segundos com 2 casas decimais ('06.30') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 122 BetaSagiattae: Az(sec): segundos com 2 casas decimais ('07.40') — esperado 1
+      - linha 124 DeltaSagittae: Alt(sec): segundos com 2 casas decimais ('09.80') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 435 BetaSagiattae: [71° | 04' | 56.5" | 01° | 21' | 11.7"] -> [71 | 04 | 56.5 | 01 | 21 | 11.7]
+      linha 436 Sham: [70° | 29' | 57.1" | 01° | 22' | 48.5"] -> [70 | 29 | 57.1 | 01 | 22 | 48.5]
+      linha 437 DeltaSagittae: [70° | 35' | 33.9" | -00° | 11' | 02.4"] -> [70 | 35 | 33.9 | -00 | 11 | 02.4]
+      linha 438 GammaSagittae: [70° | 33' | 36.2" | -03° | 20' | 28.2"] -> [70 | 33 | 36.2 | -03 | 20 | 28.2]
+      linha 439 EtaSagittae: [70° | 33' | 24.2" | -05° | 12' | 43.7"] -> [70 | 33 | 24.2 | -05 | 12 | 43.7]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 352 BetaSagiattae: [69 | 04 | 35.9 | 06 | 21 | 55.8] -> [69 | 04 | 35.9 | 06 | 21 | 55.8]
+      linha 353 Sham: [68 | 29 | 22.0 | 06 | 22 | 33.1] -> [68 | 29 | 22.0 | 06 | 22 | 33.1]
+      linha 354 DeltaSagittae: [68 | 38 | 36.6 | 04 | 36 | 37.5] -> [68 | 38 | 36.6 | 04 | 36 | 37.5]
+      linha 355 GammaSagittae: [68 | 42 | 19.0 | 01 | 52 | 34.3] -> [68 | 42 | 19.0 | 01 | 52 | 34.3]
+      linha 356 EtaSagittae: [68 | 45 | 15.7 | 00 | 26 | 24.1] -> [68 | 45 | 15.7 | 00 | 26 | 24.1]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 434 BetaSagiattae: Az(sec): célula convertida pelo Excel em data (11/09/2026) -> reconstruída como '11.9'
+      linha 434 BetaSagiattae: [67 | 58 | 11/09/2026 | 8 | 58 | 08.5"] -> [67 | 58 | 11.9 | 8 | 58 | 08.5]
+      linha 435 Sham: [67 | 22 | 44.7 | 8 | 58 | 05.8"] -> [67 | 22 | 44.7 | 8 | 58 | 05.8]
+      linha 436 DeltaSagittae: Alt(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 436 DeltaSagittae: [67 | 34 | 09.2" | 7 | 11' | 30/09/2026] -> [67 | 34 | 09.2 | 7 | 11 | 30.9]
+      linha 437 GammaSagittae: Az(sec): célula convertida pelo Excel em data (10/06/2026) -> reconstruída como '10.6'
+      linha 437 GammaSagittae: [67 | 41 | 10/06/2026 | 4 | 23 | 57.9] -> [67 | 41 | 10.6 | 4 | 23 | 57.9]
+      linha 438 EtaSagittae: [67 | 45 | 56.9 | 2 | 42 | 32.4] -> [67 | 45 | 56.9 | 2 | 42 | 32.4]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 119 Sham: Az(sec): célula convertida pelo Excel em data (17/01/2026) -> reconstruída como '17.1'
+      linha 119 Sham: [66 | 15 | 17/01/2026 | 11 | 25 | 37.2] -> [66 | 15 | 17.1 | 11 | 25 | 37.2]
+      linha 120 BetaSagittae: Alt(sec): célula convertida pelo Excel em data (18/04/2026) -> reconstruída como '18.4'
+      linha 120 BetaSagittae: [66 | 51 | 1 | 11 | 26 | 18/04/2026] -> [66 | 51 | 1 | 11 | 26 | 18.4]
+      linha 121 DeltaSagittae: [66 | 28 | 47.7 | 9 | 37 | 59.9] -> [66 | 28 | 47.7 | 9 | 37 | 59.9]
+      linha 122 GammaSagittae: [66 | 38 | 59.7 | 6 | 47 | 6.5] -> [66 | 38 | 59.7 | 6 | 47 | 6.5]
+      linha 123 EtaSagittae: Az(sec): célula convertida pelo Excel em data (30/03/2026) -> reconstruída como '30.3'
+      linha 123 EtaSagittae: [66 | 45 | 30/03/2026 | 5 | 12 | 8.1] -> [66 | 45 | 30.3 | 5 | 12 | 8.1]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 415 BetaSagiattae: [65 | 38 | 47.8 | 14 | 3 | 55.1] -> [65 | 38 | 47.8 | 14 | 3 | 55.1]
+      linha 416 Sham: [65 | 2 | 43.5 | 14 | 2 | 31.4] -> [65 | 2 | 43.5 | 14 | 2 | 31.4]
+      linha 417 DeltaSagittae: [65 | 18 | 37.4 | 12 | 115 | 44.1] -> [65 | 18 | 37.4 | 12 | 115 | 44.1]
+      linha 418 GammaSagittae: Az(sec): célula convertida pelo Excel em data (24/03/2026) -> reconstruída como '24.3'
+      linha 418 GammaSagittae: [65 | 32 | 24/03/2026 | 9 | 26 | 18.0] -> [65 | 32 | 24.3 | 9 | 26 | 18.0]
+      linha 419 EtaSagittae: Alt(sec): célula convertida pelo Excel em data (27/09/2026) -> reconstruída como '27.9'
+      linha 419 EtaSagittae: [65 | 40 | 51.8 | 7 | 52 | 27/09/2026] -> [65 | 40 | 51.8 | 7 | 52 | 27.9]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 441 BetaSagiattae: [64 | 20 | 40.4 | 16 | 36 | 33.6] -> [64 | 20 | 40.4 | 16 | 36 | 33.6]
+      linha 442 Sham: Az(sec): célula convertida pelo Excel em data (12/03/2026) -> reconstruída como '12.3'
+      linha 442 Sham: Alt(sec): célula convertida pelo Excel em data (22/03/2026) -> reconstruída como '22.3'
+      linha 442 Sham: [63 | 44 | 12/03/2026 | 16 | 34 | 22/03/2026] -> [63 | 44 | 12.3 | 16 | 34 | 22.3]
+      linha 443 DeltaSagittae: [64 | 2 | 48.7 | 14 | 47 | 48.8] -> [64 | 2 | 48.7 | 14 | 47 | 48.8]
+      linha 444 GammaSagittae: Alt(sec): célula convertida pelo Excel em data (20/02/2026) -> reconstruída como '20.2'
+      linha 444 GammaSagittae: [64 | 20 | 37.7 | 11 | 58 | 20/02/2026] -> [64 | 20 | 37.7 | 11 | 58 | 20.2]
+      linha 445 EtaSagittae: Az(sec): célula convertida pelo Excel em data (16/03/2026) -> reconstruída como '16.3'
+      linha 445 EtaSagittae: [64 | 31 | 16/03/2026 | 10 | 24 | 21.0] -> [64 | 31 | 16.3 | 10 | 24 | 21.0]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 160 BetaSagiattae: [63 | 1 | 37.7 | 19 | 3 | 2.3] -> [63 | 1 | 37.7 | 19 | 3 | 2.3]
+      linha 161 Sham: [62 | 24 | 42.4 | 19 | 0 | 4.6] -> [62 | 24 | 42.4 | 19 | 0 | 4.6]
+      linha 162 DeltaSagittae: [62 | 46 | 1.5 | 17 | 13 | 32.8] -> [62 | 46 | 1.5 | 17 | 13 | 32.8]
+      linha 163 GammaSagittae: [63 | 7 | 50.2 | 14 | 23 | 38.9] -> [63 | 7 | 50.2 | 14 | 23 | 38.9]
+      linha 164 EtaSagittae: Alt(sec): célula convertida pelo Excel em data (16/01/2026) -> reconstruída como '16.1'
+      linha 164 EtaSagittae: [63 | 20 | 37.7 | 12 | 49 | 16/01/2026] -> [63 | 20 | 37.7 | 12 | 49 | 16.1]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 362 BetaSagiattae: [61 | 35 | 48.6 | 21 | 34 | 03.3] -> [61 | 35 | 48.6 | 21 | 34 | 03.3]
+      linha 363 Sham: [60 | 58 | 23.1 | 21 | 30 | 14.9] -> [60 | 58 | 23.1 | 21 | 30 | 14.9]
+      linha 364 DeltaSagittae: [61 | 22 | 48.0 | 19 | 44 | 27.4] -> [61 | 22 | 48.0 | 19 | 44 | 27.4]
+      linha 365 GammaSagittae: [61 | 49 | 09.3 | 16 | 55 | 31.6] -> [61 | 49 | 09.3 | 16 | 55 | 31.6]
+      linha 366 EtaSagittae: [62 | 04 | 22.6 | 15 | 21 | 45.4] -> [62 | 04 | 22.6 | 15 | 21 | 45.4]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 434 BetaSagiattae: [60 | 5 | 04.8" | 23 | 59 | 38.2] -> [60 | 5 | 04.8 | 23 | 59 | 38.2]
+      linha 435 Sham: [59 | 27 | 06.4" | 23 | 54 | 55.7] -> [59 | 27 | 06.4 | 23 | 54 | 55.7]
+      linha 436 DeltaSagittae: [59 | 54 | 54.5 | 22 | 9 | 44.5] -> [59 | 54 | 54.5 | 22 | 9 | 44.5]
+      linha 437 GammaSagittae: Alt(sec): célula convertida pelo Excel em data (26/05/2026) -> reconstruída como '26.5'
+      linha 437 GammaSagittae: [60 | 26 | 12.0 | 19 | 21 | 26/05/2026] -> [60 | 26 | 12.0 | 19 | 21 | 26.5]
+      linha 438 EtaSagittae: [60 | 44 | 03.2" | 17 | 48 | 00.9] -> [60 | 44 | 03.2 | 17 | 48 | 00.9]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 399 BetaSagiattae: Az(sec): célula convertida pelo Excel em data (11/09/2026) -> reconstruída como '11.9'
+      linha 399 BetaSagiattae: [58 | 27 | 11/09/2026 | 26 | 24 | 57.6] -> [58 | 27 | 11.9 | 26 | 24 | 57.6]
+      linha 400 Sham: [57 | 48 | 37.7 | 26 | 19 | 17.0] -> [57 | 48 | 37.7 | 26 | 19 | 17.0]
+      linha 401 DeltaSagittae: Az(sec): célula convertida pelo Excel em data (11/08/2026) -> reconstruída como '11.8'
+      linha 401 DeltaSagittae: [58 | 20 | 11/08/2026 | 24 | 34 | 48.9] -> [58 | 20 | 11.8 | 24 | 34 | 48.9]
+      linha 402 GammaSagittae: Alt(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 402 GammaSagittae: [58 | 56 | 57.6 | 21 | 47 | 17/06/2026] -> [58 | 56 | 57.6 | 21 | 47 | 17.6]
+      linha 403 EtaSagittae: Alt(sec): célula convertida pelo Excel em data (17/03/2026) -> reconstruída como '17.3'
+      linha 403 EtaSagittae: [59 | 17 | 42.5 | 20 | 14 | 17/03/2026] -> [59 | 17 | 42.5 | 20 | 14 | 17.3]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 352 BetaSagiattae: [56 | 43 | 13.6 | 28 | 46 | 27.9] -> [56 | 43 | 13.6 | 28 | 46 | 27.9]
+      linha 353 Sham: [56 | 04 | 02.0 | 28 | 39 | 45.6] -> [56 | 04 | 02.0 | 28 | 39 | 45.6]
+      linha 354 DeltaSagittae: [56 | 39 | 44.6 | 26 | 56 | 08.7] -> [56 | 39 | 44.6 | 26 | 56 | 08.7]
+      linha 355 GammaSagittae: [57 | 22 | 29.8 | 24 | 09 | 34.9] -> [57 | 22 | 29.8 | 24 | 09 | 34.9]
+      linha 356 EtaSagittae: [57 | 46 | 24.3 | 22 | 37 | 05.8] -> [57 | 46 | 24.3 | 22 | 37 | 05.8]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 434 BetaSagiattae: [54 | 49 | 02.0 | 31 | 5 | 47.9] -> [54 | 49 | 02.0 | 31 | 5 | 47.9]
+      linha 435 Sham: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 435 Sham: [54 | 9 | 12/02/2026 | 30 | 57 | 57.5] -> [54 | 9 | 12.2 | 30 | 57 | 57.5]
+      linha 436 DeltaSagittae: Alt(sec): célula convertida pelo Excel em data (25/08/2026) -> reconstruída como '25.8'
+      linha 436 DeltaSagittae: [54 | 49 | 38.3 | 29 | 15 | 25/08/2026] -> [54 | 49 | 38.3 | 29 | 15 | 25.8]
+      linha 437 GammaSagittae: Az(sec): célula convertida pelo Excel em data (13/03/2026) -> reconstruída como '13.3'
+      linha 437 GammaSagittae: [55 | 39 | 13/03/2026 | 26 | 30 | 09.3"] -> [55 | 39 | 13.3 | 26 | 30 | 09.3]
+      linha 438 EtaSagittae: Alt(sec): célula convertida pelo Excel em data (22/04/2026) -> reconstruída como '22.4'
+      linha 438 EtaSagittae: [56 | 6 | 42.8 | 24 | 58 | 22/04/2026] -> [56 | 6 | 42.8 | 24 | 58 | 22.4]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 149 BetaSagiattae: [52 | 52 | 36.4 | 33 | 19 | 33.0] -> [52 | 52 | 36.4 | 33 | 19 | 33.0]
+      linha 150 Sham: [52 | 12 | 06.90 | 33 | 10 | 34.6] -> [52 | 12 | 06.90 | 33 | 10 | 34.6]
+      linha 151 DeltaSagittae: Az(sec): célula convertida pelo Excel em data (28/08/2026) -> reconstruída como '28.8'
+      linha 151 DeltaSagittae: Alt(sec): célula convertida pelo Excel em data (08/10/2026) -> reconstruída como '8.1'
+      linha 151 DeltaSagittae: [52 | 57 | 28/08/2026 | 31 | 29 | 08/10/2026] -> [52 | 57 | 28.8 | 31 | 29 | 8.1]
+      linha 152 GammaSagittae: [53 | 54 | 08.90 | 28 | 45 | 06.30] -> [53 | 54 | 08.90 | 28 | 45 | 06.30]
+      linha 153 EtaSagittae: Az(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 153 EtaSagittae: [54 | 25 | 20/03/2026 | 27 | 13 | 58.7] -> [54 | 25 | 20.3 | 27 | 13 | 58.7]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 395 BetaSagiattae: [50 | 44 | 26.5 | 35 | 32 | 52.4] -> [50 | 44 | 26.5 | 35 | 32 | 52.4]
+      linha 396 Sham: [50 | 03 | 18.7 | 35 | 22 | 39.9] -> [50 | 03 | 18.7 | 35 | 22 | 39.9]
+      linha 397 DeltaSagittae: [50 | 54 | 17.5 | 33 | 42 | 45.9] -> [50 | 54 | 17.5 | 33 | 42 | 45.9]
+      linha 398 GammaSagittae: [51 | 59 | 02.4 | 31 | 00 | 41.2] -> [51 | 59 | 02.4 | 31 | 00 | 41.2]
+      linha 399 EtaSagittae: [52 | 34 | 26.0 | 29 | 30 | 37.4] -> [52 | 34 | 26.0 | 29 | 30 | 37.4]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 351 BetaSagiattae: [48 | 23 | 05.6 | 37 | 40 | 49.1] -> [48 | 23 | 05.6 | 37 | 40 | 49.1]
+      linha 352 Sham: [47 | 41 | 23.1 | 37 | 29 | 14.8] -> [47 | 41 | 23.1 | 37 | 29 | 14.8]
+      linha 353 DeltaSagittae: [48 | 38 | 44.0 | 35 | 51 | 07.5] -> [48 | 38 | 44.0 | 35 | 51 | 07.5]
+      linha 354 GammaSagittae: [49 | 52 | 39.5 | 33 | 11 | 16.4] -> [49 | 52 | 39.5 | 33 | 11 | 16.4]
+      linha 355 EtaSagittae: [50 | 32 | 48.7 | 31 | 42 | 24.0] -> [50 | 32 | 48.7 | 31 | 42 | 24.0]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 343 BetaSagiattae: [45 | 58 | 13.5 | 39 | 44 | 05.7] -> [45 | 58 | 13.5 | 39 | 44 | 05.7]
+      linha 344 Sham: [45 | 15 | 58.4 | 39 | 31 | 09.7] -> [45 | 15 | 58.4 | 39 | 31 | 09.7]
+      linha 345 DeltaSagittae: [46 | 20 | 00.8 | 37 | 54 | 59.5] -> [46 | 20 | 00.8 | 37 | 54 | 59.5]
+      linha 346 GammaSagittae: [47 | 43 | 34.1 | 35 | 17 | 36.5] -> [47 | 43 | 34.1 | 35 | 17 | 36.5]
+      linha 347 EtaSagittae: [48 | 28 | 41.5 | 33 | 50 | 02.6] -> [48 | 28 | 41.5 | 33 | 50 | 02.6]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 352 BetaSagiattae: [43 | 18 | 24.9 | 41 | 41 | 59.8] -> [43 | 18 | 24.9 | 41 | 41 | 59.8]
+      linha 353 Sham: [42 | 35 | 45.1 | 41 | 27 | 34.7] -> [42 | 35 | 45.1 | 41 | 27 | 34.7]
+      linha 354 DeltaSagittae: [43 | 47 | 19.1 | 39 | 53 | 45.4] -> [43 | 47 | 19.1 | 39 | 53 | 45.4]
+      linha 355 GammaSagittae: [45 | 21 | 44.8 | 37 | 19 | 22.8] -> [45 | 21 | 44.8 | 37 | 19 | 22.8]
+      linha 356 EtaSagittae: [46 | 12 | 28.6 | 35 | 53 | 23.8] -> [46 | 12 | 28.6 | 35 | 53 | 23.8]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 349 BetaSagiattae: [40 | 22 | 12.5 | 43 | 33 | 40.7] -> [40 | 22 | 12.5 | 43 | 33 | 40.7]
+      linha 350 Sham: [39 | 39 | 20.1 | 43 | 17 | 39.1] -> [39 | 39 | 20.1 | 43 | 17 | 39.1]
+      linha 351 DeltaSagittae: [40 | 59 | 16.9 | 41 | 46 | 40.0] -> [40 | 59 | 16.9 | 41 | 46 | 40.0]
+      linha 352 GammaSagittae: [42 | 45 | 53.6 | 39 | 15 | 58.0] -> [42 | 45 | 53.6 | 39 | 15 | 58.0]
+      linha 353 EtaSagittae: [43 | 42 | 54.0 | 37 | 51 | 54.9] -> [43 | 42 | 54.0 | 37 | 51 | 54.9]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 122 BetaSagiattae: [37 | 21 | 07.40 | 45 | 18 | 43.1] -> [37 | 21 | 07.40 | 45 | 18 | 43.1]
+      linha 123 Sham: Az(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 123 Sham: [36 | 38 | 11/05/2026 | 45 | 1 | 05.0] -> [36 | 38 | 11.5 | 45 | 1 | 05.0]
+      linha 124 DeltaSagittae: [38 | 6 | 53.0 | 43 | 33 | 09.80] -> [38 | 6 | 53.0 | 43 | 33 | 09.80]
+      linha 125 GammaSagittae: Az(sec): célula convertida pelo Excel em data (14/08/2026) -> reconstruída como '14.8'
+      linha 125 GammaSagittae: Alt(sec): célula convertida pelo Excel em data (26/07/2026) -> reconstruída como '26.7'
+      linha 125 GammaSagittae: [40 | 6 | 14/08/2026 | 41 | 6 | 26/07/2026] -> [40 | 6 | 14.8 | 41 | 6 | 26.7]
+      linha 126 EtaSagittae: Alt(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 126 EtaSagittae: [41 | 9 | 48.7 | 39 | 44 | 27/05/2026] -> [41 | 9 | 48.7 | 39 | 44 | 27.5]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 320 Sham: Az(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 320 Sham: [33 | 21 | 11/07/2026 | 46 | 36 | 53.7] -> [33 | 21 | 11.7 | 46 | 36 | 53.7]
+      linha 321 BetaSagittae: Alt(sec): célula convertida pelo Excel em data (13/03/2026) -> reconstruída como '13.3'
+      linha 321 BetaSagittae: [34 | 3 | 51.5 | 46 | 56 | 13/03/2026] -> [34 | 3 | 51.5 | 46 | 56 | 13.3]
+      linha 322 DeltaSagittae: Az(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 322 DeltaSagittae: [34 | 59 | 20/09/2026 | 45 | 12 | 38.8] -> [34 | 59 | 20.9 | 45 | 12 | 38.8]
+      linha 323 GammaSagittae: [37 | 12 | 39.4 | 42 | 50 | 46.5] -> [37 | 12 | 39.4 | 42 | 50 | 46.5]
+      linha 324 EtaSagittae: Az(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 324 EtaSagittae: Alt(sec): célula convertida pelo Excel em data (18/05/2026) -> reconstruída como '18.5'
+      linha 324 EtaSagittae: [38 | 23 | 24/06/2026 | 41 | 31 | 18/05/2026] -> [38 | 23 | 24.6 | 41 | 31 | 18.5]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 342 BetaSagiattae: [30 | 29 | 02.4 | 48 | 27 | 24.6] -> [30 | 29 | 02.4 | 48 | 27 | 24.6]
+      linha 343 Sham: [29 | 47 | 01.7 | 48 | 06 | 19.3] -> [29 | 47 | 01.7 | 48 | 06 | 19.3]
+      linha 344 DeltaSagittae: [31 | 35 | 19.6 | 46 | 46 | 24.4] -> [31 | 35 | 19.6 | 46 | 46 | 24.4]
+      linha 345 GammaSagittae: [34 | 03 | 46.7 | 44 | 30 | 20.0] -> [34 | 03 | 46.7 | 44 | 30 | 20.0]
+      linha 346 EtaSagittae: [35 | 22 | 21.6 | 43 | 13 | 52.8] -> [35 | 22 | 21.6 | 43 | 13 | 52.8]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 338 BetaSagiattae: [26 | 41 | 39.5 | 49 | 47 | 47.0] -> [26 | 41 | 39.5 | 49 | 47 | 47.0]
+      linha 339 Sham: [26 | 00 | 44.4 | 49 | 24 | 54.6] -> [26 | 00 | 44.4 | 49 | 24 | 54.6]
+      linha 340 DeltaSagittae: [27 | 59 | 28.2 | 48 | 09 | 50.9] -> [27 | 59 | 28.2 | 48 | 09 | 50.9]
+      linha 341 GammaSagittae: [30 | 43 | 44.5 | 46 | 00 | 18.5] -> [30 | 43 | 44.5 | 46 | 00 | 18.5]
+      linha 342 EtaSagittae: [32 | 10 | 33.0 | 44 | 47 | 14.0] -> [32 | 10 | 33.0 | 44 | 47 | 14.0]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 410 BetaSagiattae: [22 | 40 | 18.3 | 50 | 57 | 52.8] -> [22 | 40 | 18.3 | 50 | 57 | 52.8]
+      linha 411 Sham: [22 | 01 | 00.0 | 50 | 33 | 13.1] -> [22 | 01 | 00.0 | 50 | 33 | 13.1]
+      linha 412 DeltaSagittae: [24 | 10 | 17.0 | 49 | 23 | 38.4] -> [24 | 10 | 17.0 | 49 | 23 | 38.4]
+      linha 413 GammaSagittae: [27 | 10 | 54.3 | 47 | 21 | 33.6] -> [27 | 10 | 54.3 | 47 | 21 | 33.6]
+      linha 414 EtaSagittae: [28 | 46 | 17.4 | 46 | 12 | 20.6] -> [28 | 46 | 17.4 | 46 | 12 | 20.6]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 414 BetaSagiattae: [18 | 25 | 51.5 | 51 | 56 | 58.3] -> [18 | 25 | 51.5 | 51 | 56 | 58.3]
+      linha 415 Sham: [17 | 48 | 44.4 | 51 | 30 | 33.4] -> [17 | 48 | 44.4 | 51 | 30 | 33.4]
+      linha 416 DeltaSagittae: [20 | 08 | 22.9 | 50 | 27 | 06.9] -> [20 | 08 | 22.9 | 50 | 27 | 06.9]
+      linha 417 GammaSagittae: [23 | 25 | 30.2 | 48 | 33 | 29.1] -> [23 | 25 | 30.2 | 48 | 33 | 29.1]
+      linha 418 EtaSagittae: [25 | 09 | 38.9 | 47 | 28 | 38.8] -> [25 | 09 | 38.9 | 47 | 28 | 38.8]
