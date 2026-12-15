@@ -1,0 +1,7 @@
+CORREÇÕES DE COORDENADAS — Tucana
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+07-01-26.txt | GammaTucanae | 154 22 27.2 / 0 53 57.5 -> 154 22 27.2 / -0 16 43.2 | desvio de 1.2° em relação ao Stellarium
+
+Total: 1 linha(s) corrigida(s) em 1 arquivo(s).

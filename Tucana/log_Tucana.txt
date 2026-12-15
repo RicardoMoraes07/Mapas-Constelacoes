@@ -1,0 +1,211 @@
+LOG DA CONSTELAÇÃO: Tucana
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Tucana   |   Arquivos gerados: 31  (24 com dados da planilha, 7 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Tucana' (92 linhas), 'Tucana ' (4 linhas)  -> padronizado como 'Tucana' / pasta 'Tucana'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Tucana. Lista de estrelas copiada do dia 22/06/2026: AlphaTucanae, GammaTucanae, ZetaTucanae, Beta¹Tucanae
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'BetaTucanae' ausente em 3 de 24 dias: 22/06/2026, 10/07/2026, 18/08/2026
+   'Beta¹Tucanae' aparece só em 3 de 24 dias: 22/06/2026, 10/07/2026, 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 293 GammaTucanae: Alt(sec): segundos com 2 casas decimais ('04.60') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 297 ZetaTucanae: Alt(sec): segundos com 2 casas decimais ('09.80') — esperado 1
+      - linha 300 AlphaTucanae: Az(sec): segundos com 2 casas decimais ('05.70') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 373 AlphaTucanae: [154 | 13 | 36.0 | 2 | 42 | 5.9] -> [154 | 13 | 36.0 | 2 | 42 | 5.9]
+      linha 374 GammaTucanae: Alt(sec): célula convertida pelo Excel em data (26/03/2026) -> reconstruída como '26.3'
+      linha 374 GammaTucanae: [157 | 34 | 32.1 | -4 | 19 | 26/03/2026] -> [157 | 34 | 32.1 | -4 | 19 | 26.3]
+      linha 375 ZetaTucanae: Alt(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 375 ZetaTucanae: [167 | 29 | 44.8 | -3 | 22 | 27/02/2026] -> [167 | 29 | 44.8 | -3 | 22 | 27.2]
+      linha 376 Beta¹Tucanae: Alt(sec): célula convertida pelo Excel em data (30/08/2026) -> reconstruída como '30.8'
+      linha 376 Beta¹Tucanae: [167 | 43 | 42.5 | -5 | 38 | 30/08/2026] -> [167 | 43 | 42.5 | -5 | 38 | 30.8]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 402 ZetaTucanae: [166 | 24 | 04.7 | -02 | 12 | 35.1] -> [166 | 24 | 04.7 | -02 | 12 | 35.1]
+      linha 403 BetaTucanae: [166 | 31 | 30.0 | -05 | 01 | 05.0] -> [166 | 31 | 30.0 | -05 | 01 | 05.0]
+      linha 404 GammaTucanae: [156 | 27 | 23.8 | -02 | 51 | 01.2] -> [156 | 27 | 23.8 | -02 | 51 | 01.2]
+      linha 405 AlphaTucanae: [153 | 25 | 25.4 | 04 | 06 | 18.4] -> [153 | 25 | 25.4 | 04 | 06 | 18.4]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 270 ZetaTucanae: Az(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 270 ZetaTucanae: Alt(sec): célula convertida pelo Excel em data (12/08/2026) -> reconstruída como '12.8'
+      linha 270 ZetaTucanae: [165 | 20 | 19/05/2026 | -1 | 20 | 12/08/2026] -> [165 | 20 | 19.5 | -1 | 20 | 12.8]
+      linha 271 BetaTucanae: Az(sec): célula convertida pelo Excel em data (14/02/2026) -> reconstruída como '14.2'
+      linha 271 BetaTucanae: [165 | 21 | 14/02/2026 | -4 | 13 | 59.0] -> [165 | 21 | 14.2 | -4 | 13 | 59.0]
+      linha 272 GammaTucanae: Az(sec): célula convertida pelo Excel em data (20/07/2026) -> reconstruída como '20.7'
+      linha 272 GammaTucanae: Alt(sec): célula convertida pelo Excel em data (06/06/2026) -> reconstruída como '6.6'
+      linha 272 GammaTucanae: [155 | 23 | 20/07/2026 | -1 | 22 | 06/06/2026] -> [155 | 23 | 20.7 | -1 | 22 | 6.6]
+      linha 273 AlphaTucanae: Az(sec): célula convertida pelo Excel em data (28/06/2026) -> reconstruída como '28.6'
+      linha 273 AlphaTucanae: [152 | 40 | 28/06/2026 | 5 | 21 | 31.6] -> [152 | 40 | 28.6 | 5 | 21 | 31.6]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 260 ZetaTucanae: [164 | 18 | 36.6 | -1 | 19 | 31.2] -> [164 | 18 | 36.6 | -1 | 19 | 31.2]
+      linha 261 BetaTucanae: Az(sec): célula convertida pelo Excel em data (03/05/2026) -> reconstruída como '3.5'
+      linha 261 BetaTucanae: Alt(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 261 BetaTucanae: [164 | 13 | 03/05/2026 | -3 | 36 | 10/07/2026] -> [164 | 13 | 3.5 | -3 | 36 | 10.7]
+      linha 262 GammaTucanae: Az(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 262 GammaTucanae: [154 | 22 | 27/02/2026 | 0 | 53 | 57.5] -> [154 | 22 | 27.2 | 0 | 53 | 57.5]
+      linha 263 AlphaTucanae: Alt(sec): célula convertida pelo Excel em data (24/04/2026) -> reconstruída como '24.4'
+      linha 263 AlphaTucanae: [151 | 58 | 49.2 | 6 | 30 | 24/04/2026] -> [151 | 58 | 49.2 | 6 | 30 | 24.4]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 268 ZetaTucanae: Az(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 268 ZetaTucanae: Alt(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 268 ZetaTucanae: [163 | 19 | 03/04/2026 | 0 | 0 | 25/02/2026] -> [163 | 19 | 3.4 | 0 | 0 | 25.2]
+      linha 269 BetaTucanae: Az(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 269 BetaTucanae: [163 | 7 | 26/01/2026 | -2 | 14 | 41.6] -> [163 | 7 | 26.1 | -2 | 14 | 41.6]
+      linha 270 GammaTucanae: Alt(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 270 GammaTucanae: [153 | 24 | 47.2 | 0 | 45 | 26/01/2026] -> [153 | 24 | 47.2 | 0 | 45 | 26.1]
+      linha 271 AlphaTucanae: Az(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 271 AlphaTucanae: [151 | 20 | 30/06/2026 | 7 | 56 | 41.1] -> [151 | 20 | 30.6 | 7 | 56 | 41.1]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 255 ZetaTucanae: [162 | 21 | 46 | 0 | 42 | 53.0] -> [162 | 21 | 46 | 0 | 42 | 53.0]
+      linha 256 BetaTucanae: Az(sec): célula convertida pelo Excel em data (27/08/2026) -> reconstruída como '27.8'
+      linha 256 BetaTucanae: Alt(sec): célula convertida pelo Excel em data (09/09/2026) -> reconstruída como '9.9'
+      linha 256 BetaTucanae: [162 | 3 | 27/08/2026 | -1 | 15 | 09/09/2026] -> [162 | 3 | 27.8 | -1 | 15 | 9.9]
+      linha 257 GammaTucanae: Az(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 257 GammaTucanae: Alt(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 257 GammaTucanae: [152 | 30 | 23/09/2026 | 1 | 51 | 30/05/2026] -> [152 | 30 | 23.9 | 1 | 51 | 30.5]
+      linha 258 AlphaTucanae: Alt(sec): célula convertida pelo Excel em data (11/08/2026) -> reconstruída como '11.8'
+      linha 258 AlphaTucanae: [150 | 45 | 36.2 | 9 | 17 | 11/08/2026] -> [150 | 45 | 36.2 | 9 | 17 | 11.8]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 3 AlphaTucanae: [150 | 14 | 9.4 | 10 | 34 | 15] -> [150 | 14 | 9.4 | 10 | 34 | 15]
+      linha 4 GammaTucanae: Az(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 4 GammaTucanae: [151 | 39 | 20/03/2026 | 2 | 55 | 2.6] -> [151 | 39 | 20.3 | 2 | 55 | 2.6]
+      linha 5 ZetaTucanae: [161 | 26 | 50.4 | 1 | 9 | 4.2] -> [161 | 26 | 50.4 | 1 | 9 | 4.2]
+      linha 6 Beta¹Tucanae: Az(sec): célula convertida pelo Excel em data (16/01/2026) -> reconstruída como '16.1'
+      linha 6 Beta¹Tucanae: Alt(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 6 Beta¹Tucanae: [161 | 2 | 16/01/2026 | -1 | 5 | 28/05/2026] -> [161 | 2 | 16.1 | -1 | 5 | 28.5]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 412 ZetaTucanae: [160 | 34 | 22.4 | 02 | 18 | 24.1] -> [160 | 34 | 22.4 | 02 | 18 | 24.1]
+      linha 413 BetaTucanae: [160 | 03 | 36.9 | 00 | 17 | 10.9] -> [160 | 03 | 36.9 | 00 | 17 | 10.9]
+      linha 414 GammaTucanae: [150 | 51 | 39.5 | 04 | 25 | 23.3] -> [150 | 51 | 39.5 | 04 | 25 | 23.3]
+      linha 415 AlphaTucanae: [149 | 46 | 14.3 | 12 | 02 | 16.6] -> [149 | 46 | 14.3 | 12 | 02 | 16.6]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 251 ZetaTucanae: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 251 ZetaTucanae: Alt(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 251 ZetaTucanae: [159 | 44 | 27/05/2026 | 3 | 14 | 04/01/2026] -> [159 | 44 | 27.5 | 3 | 14 | 4.1]
+      linha 252 BetaTucanae: Alt(sec): célula convertida pelo Excel em data (21/03/2026) -> reconstruída como '21.3'
+      linha 252 BetaTucanae: [159 | 7 | 35.9 | 1 | 11 | 21/03/2026] -> [159 | 7 | 35.9 | 1 | 11 | 21.3]
+      linha 253 GammaTucanae: Az(sec): célula convertida pelo Excel em data (24/07/2026) -> reconstruída como '24.7'
+      linha 253 GammaTucanae: [150 | 7 | 24/07/2026 | 5 | 47 | 12.0] -> [150 | 7 | 24.7 | 5 | 47 | 12.0]
+      linha 254 AlphaTucanae: Alt(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 254 AlphaTucanae: [149 | 21 | 55.2 | 13 | 27 | 22/06/2026] -> [149 | 21 | 55.2 | 13 | 27 | 22.6]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 252 ZetaTucanae: Az(sec): célula convertida pelo Excel em data (10/05/2026) -> reconstruída como '10.5'
+      linha 252 ZetaTucanae: Alt(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 252 ZetaTucanae: [158 | 57 | 10/05/2026 | 4 | 11 | 03/04/2026] -> [158 | 57 | 10.5 | 4 | 11 | 3.4]
+      linha 253 BetaTucanae: Az(sec): célula convertida pelo Excel em data (18/02/2026) -> reconstruída como '18.2'
+      linha 253 BetaTucanae: Alt(sec): célula convertida pelo Excel em data (12/01/2026) -> reconstruída como '12.1'
+      linha 253 BetaTucanae: [158 | 14 | 18/02/2026 | 2 | 7 | 12/01/2026] -> [158 | 14 | 18.2 | 2 | 7 | 12.1]
+      linha 254 GammaTucanae: Alt(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 254 GammaTucanae: [149 | 26 | 38.9 | 7 | 10 | 17/08/2026] -> [149 | 26 | 38.9 | 7 | 10 | 17.8]
+      linha 255 AlphaTucanae: Az(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 255 AlphaTucanae: Alt(sec): célula convertida pelo Excel em data (02/02/2026) -> reconstruída como '2.2'
+      linha 255 AlphaTucanae: [149 | 1 | 16/04/2026 | 14 | 53 | 02/02/2026] -> [149 | 1 | 16.4 | 14 | 53 | 2.2]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 424 ZetaTucanae: [158 | 12 | 35.9 | 05 | 09 | 52.2] -> [158 | 12 | 35.9 | 05 | 09 | 52.2]
+      linha 425 BetaTucanae: [157 | 23 | 48.4 | 03 | 05 | 50.6] -> [157 | 23 | 48.4 | 03 | 05 | 50.6]
+      linha 426 GammaTucanae: [148 | 49 | 24.7 | 08 | 34 | 52.8] -> [148 | 49 | 24.7 | 08 | 34 | 52.8]
+      linha 427 AlphaTucanae: [148 | 44 | 22.8 | 16 | 19 | 15.3] -> [148 | 44 | 22.8 | 16 | 19 | 15.3]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 251 ZetaTucanae: [157 | 30 | 48.3 | 6 | 12 | 44.6] -> [157 | 30 | 48.3 | 6 | 12 | 44.6]
+      linha 252 BetaTucanae: Az(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 252 BetaTucanae: Alt(sec): célula convertida pelo Excel em data (13/05/2026) -> reconstruída como '13.5'
+      linha 252 BetaTucanae: [156 | 44 | 25/07/2026 | 4 | 6 | 13/05/2026] -> [156 | 44 | 25.7 | 4 | 6 | 13.5]
+      linha 253 GammaTucanae: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 253 GammaTucanae: [148 | 15 | 45.5 | 10 | 2 | 18/06/2026] -> [148 | 15 | 45.5 | 10 | 2 | 18.6]
+      linha 254 AlphaTucanae: Az(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 254 AlphaTucanae: [148 | 31 | 19/07/2026 | 17 | 46 | 45.0] -> [148 | 31 | 19.7 | 17 | 46 | 45.0]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 291 ZetaTucanae: [156 | 51 | 51.9 | 7 | 9 | 51.8] -> [156 | 51 | 51.9 | 7 | 9 | 51.8]
+      linha 292 BetaTucanae: [155 | 51 | 30.2 | 5 | 6 | 57.6] -> [155 | 51 | 30.2 | 5 | 6 | 57.6]
+      linha 293 GammaTucanae: [147 | 45 | 45.0 | 11 | 26 | 04.60] -> [147 | 45 | 45.0 | 11 | 26 | 04.60]
+      linha 294 AlphaTucanae: Az(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 294 AlphaTucanae: [148 | 22 | 13/01/2026 | 19 | 11 | 41.0] -> [148 | 22 | 13.1 | 19 | 11 | 41.0]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 421 ZetaTucanae: [156 | 15 | 51.0 | 08 | 22 | 19.2] -> [156 | 15 | 51.0 | 08 | 22 | 19.2]
+      linha 422 BetaTucanae: [155 | 09 | 50.3 | 06 | 23 | 43.4] -> [155 | 09 | 50.3 | 06 | 23 | 43.4]
+      linha 423 GammaTucanae: [147 | 19 | 27.1 | 12 | 59 | 59.2] -> [147 | 19 | 27.1 | 12 | 59 | 59.2]
+      linha 424 AlphaTucanae: [148 | 17 | 09.5 | 20 | 42 | 14.5] -> [148 | 17 | 09.5 | 20 | 42 | 14.5]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 420 ZetaTucanae: [155 | 42 | 49.7 | 09 | 30 | 34.8] -> [155 | 42 | 49.7 | 09 | 30 | 34.8]
+      linha 421 BetaTucanae: [154 | 31 | 15.1 | 07 | 34 | 48.3] -> [154 | 31 | 15.1 | 07 | 34 | 48.3]
+      linha 422 GammaTucanae: [146 | 56 | 56.2 | 14 | 31 | 07.2] -> [146 | 56 | 56.2 | 14 | 31 | 07.2]
+      linha 423 AlphaTucanae: [148 | 16 | 16.0 | 22 | 10 | 38.9] -> [148 | 16 | 16.0 | 22 | 10 | 38.9]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 411 ZetaTucanae: [155 | 12 | 51.7 | 10 | 39 | 49.6] -> [155 | 12 | 51.7 | 10 | 39 | 49.6]
+      linha 412 BetaTucanae: [153 | 55 | 48.3 | 08 | 47 | 04.0] -> [153 | 55 | 48.3 | 08 | 47 | 04.0]
+      linha 413 GammaTucanae: [146 | 38 | 17.0 | 16 | 02 | 48.9] -> [146 | 38 | 17.0 | 16 | 02 | 48.9]
+      linha 414 AlphaTucanae: [148 | 19 | 40.1 | 23 | 38 | 48.3] -> [148 | 19 | 40.1 | 23 | 38 | 48.3]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 424 ZetaTucanae: [154 | 46 | 01.2 | 11 | 49 | 58.2] -> [154 | 46 | 01.2 | 11 | 49 | 58.2]
+      linha 425 BetaTucanae: [153 | 23 | 33.7 | 10 | 00 | 26.8] -> [153 | 23 | 33.7 | 10 | 00 | 26.8]
+      linha 426 GammaTucanae: [146 | 23 | 34.8 | 17 | 34 | 56.4] -> [146 | 23 | 34.8 | 17 | 34 | 56.4]
+      linha 427 AlphaTucanae: [148 | 27 | 30.1 | 25 | 06 | 32.2] -> [148 | 27 | 30.1 | 25 | 06 | 32.2]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 421 ZetaTucanae: [154 | 22 | 22.4 | 13 | 02 | 07.8] -> [154 | 22 | 22.4 | 13 | 02 | 07.8]
+      linha 422 BetaTucanae: [152 | 54 | 35.5 | 11 | 16 | 15.9] -> [152 | 54 | 35.5 | 11 | 16 | 15.9]
+      linha 423 GammaTucanae: [146 | 12 | 56.2 | 19 | 08 | 11.0] -> [146 | 12 | 56.2 | 19 | 08 | 11.0]
+      linha 424 AlphaTucanae: [148 | 39 | 55.5 | 26 | 34 | 14.6] -> [148 | 39 | 55.5 | 26 | 34 | 14.6]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 297 ZetaTucanae: [154 | 1 | 59.7 | 14 | 11 | 09.80] -> [154 | 1 | 59.7 | 14 | 11 | 09.80]
+      linha 298 BetaTucanae: [152 | 28 | 58.0 | 12 | 28 | 37.7] -> [152 | 28 | 58.0 | 12 | 28 | 37.7]
+      linha 299 GammaTucanae: [146 | 6 | 28.0 | 20 | 38 | 58.6] -> [146 | 6 | 28.0 | 20 | 38 | 58.6]
+      linha 300 AlphaTucanae: Alt(sec): célula convertida pelo Excel em data (19/08/2026) -> reconstruída como '19.8'
+      linha 300 AlphaTucanae: [148 | 57 | 05.70 | 27 | 59 | 19/08/2026] -> [148 | 57 | 05.70 | 27 | 59 | 19.8]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 381 AlphaTucanae: [149 | 19 | 2 | 29 | 24 | 44.1] -> [149 | 19 | 2 | 29 | 24 | 44.1]
+      linha 382 GammaTucanae: Az(sec): célula convertida pelo Excel em data (20/01/2026) -> reconstruída como '20.1'
+      linha 382 GammaTucanae: [146 | 4 | 20/01/2026 | 22 | 11 | 51.9] -> [146 | 4 | 20.1 | 22 | 11 | 51.9]
+      linha 383 Beta¹Tucanae: [152 | 6 | 55.6 | 13 | 45 | 59.4] -> [152 | 6 | 55.6 | 13 | 45 | 59.4]
+      linha 384 ZetaTucanae: Az(sec): célula convertida pelo Excel em data (05/07/2026) -> reconstruída como '5.7'
+      linha 384 ZetaTucanae: Alt(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 384 ZetaTucanae: [153 | 45 | 05/07/2026 | 15 | 24 | 23/02/2026] -> [153 | 45 | 5.7 | 15 | 24 | 23.2]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 414 ZetaTucanae: [153 | 31 | 19.7 | 16 | 42 | 56.1] -> [153 | 31 | 19.7 | 16 | 42 | 56.1]
+      linha 415 BetaTucanae: [151 | 48 | 00.9 | 15 | 09 | 16.8] -> [151 | 48 | 00.9 | 15 | 09 | 16.8]
+      linha 416 GammaTucanae: [146 | 06 | 33.5 | 23 | 48 | 40.9] -> [146 | 06 | 33.5 | 23 | 48 | 40.9]
+      linha 417 AlphaTucanae: [149 | 46 | 21.9 | 30 | 52 | 21.3] -> [149 | 46 | 21.9 | 30 | 52 | 21.3]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 410 ZetaTucanae: [153 | 21 | 11.6 | 17 | 57 | 21.8] -> [153 | 21 | 11.6 | 17 | 57 | 21.8]
+      linha 411 BetaTucanae: [151 | 32 | 50.7 | 16 | 28 | 44.6] -> [151 | 32 | 50.7 | 16 | 28 | 44.6]
+      linha 412 GammaTucanae: [146 | 13 | 25.0 | 25 | 22 | 06.4] -> [146 | 13 | 25.0 | 25 | 22 | 06.4]
+      linha 413 AlphaTucanae: [150 | 18 | 50.0 | 32 | 16 | 11.7] -> [150 | 18 | 50.0 | 32 | 16 | 11.7]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 482 ZetaTucanae: [153 | 14 | 38.2 | 19 | 12 | 54.4] -> [153 | 14 | 38.2 | 19 | 12 | 54.4]
+      linha 483 BetaTucanae: [151 | 21 | 19.5 | 17 | 48 | 31.0] -> [151 | 21 | 19.5 | 17 | 48 | 31.0]
+      linha 484 GammaTucanae: [146 | 25 | 02.6 | 26 | 54 | 58.8] -> [146 | 25 | 02.6 | 26 | 54 | 58.8]
+      linha 485 AlphaTucanae: [150 | 56 | 46.8 | 33 | 38 | 24.0] -> [150 | 56 | 46.8 | 33 | 38 | 24.0]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 486 ZetaTucanae: [153 | 11 | 44.9 | 20 | 28 | 41.5] -> [153 | 11 | 44.9 | 20 | 28 | 41.5]
+      linha 487 BetaTucanae: [151 | 13 | 32.6 | 19 | 09 | 17.4] -> [151 | 13 | 32.6 | 19 | 09 | 17.4]
+      linha 488 GammaTucanae: [146 | 41 | 37.5 | 28 | 27 | 39.1] -> [146 | 41 | 37.5 | 28 | 27 | 39.1]
+      linha 489 AlphaTucanae: [151 | 40 | 24.0 | 34 | 59 | 08.5] -> [151 | 40 | 24.0 | 34 | 59 | 08.5]

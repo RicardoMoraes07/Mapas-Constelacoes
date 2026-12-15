@@ -1,0 +1,5 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaTucanae	22/06/2026	154	13	36.0	2	42	5.9
+GammaTucanae	22/06/2026	157	34	32.1	-4	19	26.3
+ZetaTucanae	22/06/2026	167	29	44.8	-3	22	27.2
+Beta¹Tucanae	22/06/2026	167	43	42.5	-5	38	30.8
