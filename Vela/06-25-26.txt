@@ -1,0 +1,11 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+PsiVelorum	25/06/2026	232	55	14.0	22	41	57.2
+pVelorum	25/06/2026	223	36	38.0	34	16	11.9
+qVelorum	25/06/2026	231	20	11.8	31	00	02.0
+MuVelorum	25/06/2026	221	47	28.7	35	32	50.2
+PhiVelorum	25/06/2026	217	23	00.4	27	07	39.5
+Markeb	25/06/2026	217	07	16.6	22	06	55.0
+DeltaVelorum	25/06/2026	216	56	41.2	16	44	32.2
+GammaVelorum	25/06/2026	223	02	08.2	09	44	09.5
+OmicronVelorum	25/06/2026	218	40	10.0	15	48	33.3
+Suhail	25/06/2026	229	14	06.3	18	52	14.8

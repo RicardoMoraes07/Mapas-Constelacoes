@@ -1,0 +1,11 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+PsiVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+pVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+qVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+MuVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+PhiVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+Markeb	27/08/2026	-90	-90	-90	-90	-90	-90
+DeltaVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+GammaVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+OmicronVelorum	27/08/2026	-90	-90	-90	-90	-90	-90
+Suhail	27/08/2026	-90	-90	-90	-90	-90	-90
