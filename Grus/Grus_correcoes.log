@@ -1,0 +1,30 @@
+CORREÇÕES DE COORDENADAS — Grus
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+07-01-26.txt | LambdaGruis | 132 27 44.6 / 0 47 54.0 -> 132 27 44.6 / -0 11 41.1 | desvio de 1.0° em relação ao Stellarium
+07-04-26.txt | Delta^1Gruis | 136 56 17.9 / 0 20 20.9 -> 136 56 17.9 / -0 19 43.8 | sinal da altitude invertido
+07-04-26.txt | BetaGruis | 141 2 30.6 / 0 44 22.0 -> 141 02 30.6 / -0 43 40.8 | sinal da altitude invertido
+07-04-26.txt | ZetaGruis | 147 34 47.1 / 0 16 24.4 -> 147 34 47.1 / -0 15 48.1 | sinal da altitude invertido
+07-25-26.txt | LambdaGruis | 126 46 27.3 / 13 35 28.3 -> 126 46 27.3 / 16 35 32.4 | desvio de 3.0° em relação ao Stellarium
+08-03-26.txt | GammaGruis | 132 06 39.8 / 25 31 55.1 -> 123 06 39.8 / 25 31 57.7 | desvio de 8.1° em relação ao Stellarium
+08-21-26.txt | GammaGruis | 132 17 38.7 / 39 37 12.9 -> 123 17 38.7 / 39 37 14.4 | desvio de 6.9° em relação ao Stellarium
+08-27-26.txt | ZetaGruis | 140 37 27.9 / 30 00 -90 -> 140 37 27.9 / 30 00 34.6 | valor inválido/ausente na planilha
+
+Total: 8 linha(s) corrigida(s) em 6 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+08-18-26.txt | GammaGruis | -90 -90 -90 / -90 -90 -90 -> 123 01 37.9 / 37 16 39.7 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | LambdaGruis | -90 -90 -90 / -90 -90 -90 -> 125 30 27.4 / 34 44 54.2 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Alnair | -90 -90 -90 / -90 -90 -90 -> 134 22 18.8 / 33 34 27.5 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | Delta¹Gruis | -90 -90 -90 / -90 -90 -90 -> 129 54 18.4 / 30 12 43.6 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ThetaGruis | -90 -90 -90 / -90 -90 -90 -> 130 03 10.4 / 23 24 28.1 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | IotaGruis | -90 -90 -90 / -90 -90 -90 -> 131 58 23.2 / 22 54 31.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | BetaGruis | -90 -90 -90 / -90 -90 -90 -> 133 40 41.9 / 27 44 02.8 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | EpsilonGruis | -90 -90 -90 / -90 -90 -90 -> 138 36 40.0 / 26 35 32.3 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+08-18-26.txt | ZetaGruis | -90 -90 -90 / -90 -90 -90 -> 140 07 44.8 / 24 39 06.5 | constelação ausente da aba 18/08 na planilha (dia entre dias observados); preenchido com Stellarium
+
+Total: 9 linha(s) preenchida(s) em 1 arquivo(s).

@@ -1,0 +1,10 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+GammaGruis	01/07/2026	129	29	50.9	0	28	59.5
+LambdaGruis	01/07/2026	132	27	44.6	-0	11	41.1
+Alnair	01/07/2026	139	19	58.5	2	1	33.9
+Delta¹Gruis	01/07/2026	137	57	20.6	-2	51	12.4
+ThetaGruisA	01/07/2026	141	39	57.0	-8	34	57.6
+BetaGruis	01/07/2026	142	4	43.2	-3	10	13.0
+EpsilonGruis	01/07/2026	146	20	24.8	-1	36	24.1
+ZetaGruis	01/07/2026	148	35	44.7	-2	21	40.6
+IotaGruis	01/07/2026	143	26	35.2	-8	3	27.6

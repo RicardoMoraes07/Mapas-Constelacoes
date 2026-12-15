@@ -1,0 +1,339 @@
+LOG DA CONSTELAÇÃO: Grus
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Grus   |   Arquivos gerados: 31  (20 com dados da planilha, 11 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Grus' (180 linhas)  -> padronizado como 'Grus' / pasta 'Grus'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Grus. Lista de estrelas copiada do dia 01/07/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruisA, BetaGruis, EpsilonGruis, ZetaGruis, IotaGruis
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Grus. Lista de estrelas copiada do dia 15/08/2026: GammaGruis, LambdaGruis, Alnair, Delta¹Gruis, ThetaGruis, IotaGruis, BetaGruis, EpsilonGruis, ZetaGruis
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'Delta^1Gruis' (2 dia(s)) e 'Delta¹Gruis' (4 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'Delta^1Gruis': 04/07/2026, 19/07/2026
+        'Delta¹Gruis': 01/07/2026, 10/07/2026, 28/07/2026, 15/08/2026
+   'ThetaGruis' (14 dia(s)) e 'ThetaGruisA' (6 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'ThetaGruis': 13/07/2026, 19/07/2026, 22/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'ThetaGruisA': 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 25/07/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'DeltaGruis' ausente em 9 de 20 dias: 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 19/07/2026, 25/07/2026, 28/07/2026, 15/08/2026
+   'Delta^1Gruis' aparece só em 2 de 20 dias: 04/07/2026, 19/07/2026
+   'Delta^2Gruis' aparece só em 3 de 20 dias: 07/07/2026, 16/07/2026, 25/07/2026
+   'Delta¹Gruis' aparece só em 4 de 20 dias: 01/07/2026, 10/07/2026, 28/07/2026, 15/08/2026
+   'ThetaGruis' ausente em 6 de 20 dias: 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 25/07/2026
+   'ThetaGruisA' aparece só em 6 de 20 dias: 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 16/07/2026, 25/07/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [10/07/2026] aba '10072026- concluído'
+      - linha 9 LambdaGruis: Alt(sec): mais de um ponto decimal ('53,.3')
+      - linha 9 LambdaGruis: Alt(sec): valor malformado ('53,.3') — corrigido automaticamente para '53.3', CONFERIR
+   [13/07/2026] aba '13072026 - concluído'
+      - linha 193 ThetaGruis: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+      - linha 194 IotaGruis: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 278 IotaGruis: Az(sec): segundos com 2 casas decimais ('04.80') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 237 Delta¹Gruis: Alt(sec): segundos com 2 casas decimais ('03.30') — esperado 1
+      - linha 241 EpsilonGruis: Az(sec): segundos com 2 casas decimais ('06.80') — esperado 1
+   [27/08/2026] aba '27082026 - concluído'
+      - linha 233 ZetaGruis: Alt(sec) vazio — preenchido com -90 (verificar)
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 459 GammaGruis: [129 | 29 | 50.9 | 0 | 28 | 59.5] -> [129 | 29 | 50.9 | 0 | 28 | 59.5]
+      linha 460 LambdaGruis: [132 | 27 | 44.6 | 0 | 47 | 54.0] -> [132 | 27 | 44.6 | 0 | 47 | 54.0]
+      linha 461 Alnair: [139 | 19 | 58.5 | 2 | 1 | 33.9] -> [139 | 19 | 58.5 | 2 | 1 | 33.9]
+      linha 462 Delta¹Gruis: Az(sec): célula convertida pelo Excel em data (20/06/2026) -> reconstruída como '20.6'
+      linha 462 Delta¹Gruis: Alt(sec): célula convertida pelo Excel em data (12/04/2026) -> reconstruída como '12.4'
+      linha 462 Delta¹Gruis: [137 | 57 | 20/06/2026 | -2 | 51 | 12/04/2026] -> [137 | 57 | 20.6 | -2 | 51 | 12.4]
+      linha 463 ThetaGruisA: [141 | 39 | 57.0 | -8 | 34 | 57.6] -> [141 | 39 | 57.0 | -8 | 34 | 57.6]
+      linha 464 BetaGruis: [142 | 4 | 43.2 | -3 | 10 | 13.0] -> [142 | 4 | 43.2 | -3 | 10 | 13.0]
+      linha 465 EpsilonGruis: Az(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 465 EpsilonGruis: Alt(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 465 EpsilonGruis: [146 | 20 | 24/08/2026 | -1 | 36 | 24/01/2026] -> [146 | 20 | 24.8 | -1 | 36 | 24.1]
+      linha 466 ZetaGruis: [148 | 35 | 44.7 | -2 | 21 | 40.6] -> [148 | 35 | 44.7 | -2 | 21 | 40.6]
+      linha 467 IotaGruis: Alt(sec): célula convertida pelo Excel em data (27/06/2026) -> reconstruída como '27.6'
+      linha 467 IotaGruis: [143 | 26 | 35.2 | -8 | 3 | 27/06/2026] -> [143 | 26 | 35.2 | -8 | 3 | 27.6]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 438 GammaGruis: [128 | 35 | 49.5 | 2 | 53 | 41.4] -> [128 | 35 | 49.5 | 2 | 53 | 41.4]
+      linha 439 LambdaGruis: Az(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 439 LambdaGruis: [131 | 31 | 17/06/2026 | 1 | 36 | 33.0] -> [131 | 31 | 17.6 | 1 | 36 | 33.0]
+      linha 440 Alnair: Alt(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 440 Alnair: [138 | 29 | 34.2 | 4 | 3 | 16/02/2026] -> [138 | 29 | 34.2 | 4 | 3 | 16.2]
+      linha 441 Delta^1Gruis: Az(sec): célula convertida pelo Excel em data (17/09/2026) -> reconstruída como '17.9'
+      linha 441 Delta^1Gruis: Alt(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 441 Delta^1Gruis: [136 | 56 | 17/09/2026 | 0 | 20 | 20/09/2026] -> [136 | 56 | 17.9 | 0 | 20 | 20.9]
+      linha 442 ThetaGruisA: Alt(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 442 ThetaGruisA: [140 | 25 | 21.0 | -6 | 49 | 19/01/2026] -> [140 | 25 | 21.0 | -6 | 49 | 19.1]
+      linha 443 BetaGruis: Az(sec): célula convertida pelo Excel em data (30/06/2026) -> reconstruída como '30.6'
+      linha 443 BetaGruis: [141 | 2 | 30/06/2026 | 0 | 44 | 22.0] -> [141 | 2 | 30.6 | 0 | 44 | 22.0]
+      linha 444 EpsilonGruis: Az(sec): célula convertida pelo Excel em data (29/09/2026) -> reconstruída como '29.9'
+      linha 444 EpsilonGruis: Alt(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 444 EpsilonGruis: [145 | 21 | 29/09/2026 | 0 | 26 | 19/05/2026] -> [145 | 21 | 29.9 | 0 | 26 | 19.5]
+      linha 445 ZetaGruis: Alt(sec): célula convertida pelo Excel em data (24/04/2026) -> reconstruída como '24.4'
+      linha 445 ZetaGruis: [147 | 34 | 47.1 | 0 | 16 | 24/04/2026] -> [147 | 34 | 47.1 | 0 | 16 | 24.4]
+      linha 446 IotaGruis: [142 | 12 | 43.1 | -6 | 21 | 56.1] -> [142 | 12 | 43.1 | -6 | 21 | 56.1]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 268 GammaGruis: Alt(sec): célula convertida pelo Excel em data (12/07/2026) -> reconstruída como '12.7'
+      linha 268 GammaGruis: [127 | 45 | 43.4 | 5 | 1 | 12/07/2026] -> [127 | 45 | 43.4 | 5 | 1 | 12.7]
+      linha 269 LambdaGruis: [130 | 38 | 52.7 | 3 | 35 | 59.3] -> [130 | 38 | 52.7 | 3 | 35 | 59.3]
+      linha 270 Alnair: Az(sec): célula convertida pelo Excel em data (09/02/2026) -> reconstruída como '9.2'
+      linha 270 Alnair: [137 | 43 | 09/02/2026 | 5 | 52 | 41.2] -> [137 | 43 | 9.2 | 5 | 52 | 41.2]
+      linha 271 Delta^2Gruis: [135 | 59 | 23.0 | 1 | 19 | 33.3] -> [135 | 59 | 23.0 | 1 | 19 | 33.3]
+      linha 272 ThetaGruisA: Az(sec): célula convertida pelo Excel em data (06/06/2026) -> reconstruída como '6.6'
+      linha 272 ThetaGruisA: [139 | 15 | 06/06/2026 | -5 | 0 | 56.8] -> [139 | 15 | 6.6 | -5 | 0 | 56.8]
+      linha 273 BetaGruis: Az(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 273 BetaGruis: Alt(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 273 BetaGruis: [140 | 4 | 21/08/2026 | 0 | 46 | 28/05/2026] -> [140 | 4 | 21.8 | 0 | 46 | 28.5]
+      linha 274 EpsilonGruis: Az(sec): célula convertida pelo Excel em data (25/05/2026) -> reconstruída como '25.5'
+      linha 274 EpsilonGruis: [144 | 26 | 25/05/2026 | 1 | 52 | 49.3] -> [144 | 26 | 25.5 | 1 | 52 | 49.3]
+      linha 275 ZetaGruis: [146 | 37 | 33.9 | 1 | 1 | 50.6] -> [146 | 37 | 33.9 | 1 | 1 | 50.6]
+      linha 276 IotaGruis: Az(sec): célula convertida pelo Excel em data (06/09/2026) -> reconstruída como '6.9'
+      linha 276 IotaGruis: Alt(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 276 IotaGruis: [141 | 3 | 06/09/2026 | -4 | 34 | 19/03/2026] -> [141 | 3 | 6.9 | -4 | 34 | 19.3]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 8 GammaGruis: [126 | 59 | 28.0 | 7 | 5 | 5.7] -> [126 | 59 | 28.0 | 7 | 5 | 5.7]
+      linha 9 LambdaGruis: Az(sec): célula convertida pelo Excel em data (25/03/2026) -> reconstruída como '25.3'
+      linha 9 LambdaGruis: Alt(sec): vírgula -> ponto ('53,.3' -> '53..3')
+      linha 9 LambdaGruis: Alt(sec): valor malformado '53,.3' corrigido para '53.3'
+      linha 9 LambdaGruis: [129 | 50 | 25/03/2026 | 5 | 31 | 53,.3] -> [129 | 50 | 25.3 | 5 | 31 | 53.3]
+      linha 10 Alnair: [137 | 0 | 43.1 | 7 | 38 | 00.5] -> [137 | 0 | 43.1 | 7 | 38 | 00.5]
+      linha 11 Delta¹Gruis: [135 | 6 | 32.4 | 2 | 55 | 50.2] -> [135 | 6 | 32.4 | 2 | 55 | 50.2]
+      linha 12 ThetaGruisA: [138 | 9 | 9.1 | -3 | 10 | 3.2] -> [138 | 9 | 9.1 | -3 | 10 | 3.2]
+      linha 13 BetaGruis: Az(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 13 BetaGruis: [139 | 10 | 14/07/2026 | 2 | 9 | 51.0] -> [139 | 10 | 14.7 | 2 | 9 | 51.0]
+      linha 14 EpsilonGruis: Az(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 14 EpsilonGruis: Alt(sec): célula convertida pelo Excel em data (16/07/2026) -> reconstruída como '16.7'
+      linha 14 EpsilonGruis: [143 | 35 | 11/07/2026 | 3 | 13 | 16/07/2026] -> [143 | 35 | 11.7 | 3 | 13 | 16.7]
+      linha 15 ZetaGruis: [145 | 44 | 06.0 | 2 | 11 | 55.8] -> [145 | 44 | 06.0 | 2 | 11 | 55.8]
+      linha 16 IotaGruis: [139 | 57 | 43.0 | -2 | 50 | 46.4] -> [139 | 57 | 43.0 | -2 | 50 | 46.4]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 189 GammaGruis: [126 | 17 | 00.2 | 09 | 24 | 59.1] -> [126 | 17 | 00.2 | 09 | 24 | 59.1]
+      linha 190 LambdaGruis: [129 | 05 | 52.6 | 07 | 47 | 36.0] -> [129 | 05 | 52.6 | 07 | 47 | 36.0]
+      linha 191 Alnair: [136 | 22 | 16.3 | 09 | 38 | 13.1] -> [136 | 22 | 16.3 | 09 | 38 | 13.1]
+      linha 192 DeltaGruis: [134 | 17 | 43.4 | 05 | 03 | 52.0] -> [134 | 17 | 43.4 | 05 | 03 | 52.0]
+      linha 193 ThetaGruis: [137 | 07 | 24.0 | -00 | 40 | 24.5] -> [137 | 07 | 24.0 | -00 | 40 | 24.5]
+      linha 194 IotaGruis: [138 | 56 | 28.3 | -00 | 27 | 14.1] -> [138 | 56 | 28.3 | -00 | 27 | 14.1]
+      linha 195 BetaGruis: [138 | 20 | 07.9 | 04 | 10 | 35.7] -> [138 | 20 | 07.9 | 04 | 10 | 35.7]
+      linha 196 EpsilonGruis: [142 | 47 | 49.1 | 05 | 02 | 34.9] -> [142 | 47 | 49.1 | 05 | 02 | 34.9]
+      linha 197 ZetaGruis: [144 | 54 | 24.3 | 03 | 57 | 53.0] -> [144 | 54 | 24.3 | 03 | 57 | 53.0]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 264 GammaGruis: Az(sec): célula convertida pelo Excel em data (18/03/2026) -> reconstruída como '18.3'
+      linha 264 GammaGruis: [125 | 38 | 18/03/2026 | 11 | 40 | 31.6] -> [125 | 38 | 18.3 | 11 | 40 | 31.6]
+      linha 265 LambdaGruis: Az(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 265 LambdaGruis: [128 | 25 | 12/06/2026 | 9 | 57 | 57.8] -> [128 | 25 | 12.6 | 9 | 57 | 57.8]
+      linha 266 Alnair: Alt(sec): célula convertida pelo Excel em data (26/08/2026) -> reconstruída como '26.8'
+      linha 266 Alnair: [135 | 47 | 50.4 | 11 | 34 | 26/08/2026] -> [135 | 47 | 50.4 | 11 | 34 | 26.8]
+      linha 267 Delta^2Gruis: [133 | 32 | 54.4 | 7 | 3 | 33.9] -> [133 | 32 | 54.4 | 7 | 3 | 33.9]
+      linha 268 ThetaGruisA: [136 | 9 | 47.6 | 1 | 1 | 56.6] -> [136 | 9 | 47.6 | 1 | 1 | 56.6]
+      linha 269 BetaGruis: Alt(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 269 BetaGruis: [137 | 34 | 0.7 | 6 | 1 | 29/03/2026] -> [137 | 34 | 0.7 | 6 | 1 | 29.3]
+      linha 270 EpsilonGruis: Az(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 270 EpsilonGruis: [142 | 4 | 18/09/2026 | 6 | 43 | 58.1] -> [142 | 4 | 18.9 | 6 | 43 | 58.1]
+      linha 271 ZetaGruis: [144 | 8 | 30.2 | 5 | 33 | 55.8] -> [144 | 8 | 30.2 | 5 | 33 | 55.8]
+      linha 272 IotaGruis: Alt(sec): célula convertida pelo Excel em data (05/02/2026) -> reconstruída como '5.2'
+      linha 272 IotaGruis: [137 | 59 | 20.0 | 1 | 12 | 05/02/2026] -> [137 | 59 | 20.0 | 1 | 12 | 5.2]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 417 GammaGruis: Az(sec): célula convertida pelo Excel em data (21/09/2026) -> reconstruída como '21.9'
+      linha 417 GammaGruis: [125 | 3 | 21/09/2026 | 13 | 56 | 50.0] -> [125 | 3 | 21.9 | 13 | 56 | 50.0]
+      linha 418 LambdaGruis: Az(sec): célula convertida pelo Excel em data (24/05/2026) -> reconstruída como '24.5'
+      linha 418 LambdaGruis: Alt(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 418 LambdaGruis: [127 | 48 | 24/05/2026 | 12 | 9 | 13/08/2026] -> [127 | 48 | 24.5 | 12 | 9 | 13.8]
+      linha 419 Alnair: Az(sec): célula convertida pelo Excel em data (27/07/2026) -> reconstruída como '27.7'
+      linha 419 Alnair: Alt(sec): célula convertida pelo Excel em data (27/06/2026) -> reconstruída como '27.6'
+      linha 419 Alnair: [135 | 17 | 27/07/2026 | 13 | 31 | 27/06/2026] -> [135 | 17 | 27.7 | 13 | 31 | 27.6]
+      linha 420 Delta^1Gruis: Az(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 420 Delta^1Gruis: [132 | 52 | 04/01/2026 | 9 | 4 | 33.0] -> [132 | 52 | 4.1 | 9 | 4 | 33.0]
+      linha 421 ThetaGruis: Az(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 421 ThetaGruis: Alt(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 421 ThetaGruis: [135 | 16 | 16/02/2026 | 2 | 50 | 13/06/2026] -> [135 | 16 | 16.2 | 2 | 50 | 13.6]
+      linha 422 BetaGruis: [136 | 51 | 52.6 | 7 | 53 | 51.5] -> [136 | 51 | 52.6 | 7 | 53 | 51.5]
+      linha 423 EpsilonGruis: [141 | 24 | 42.2 | 8 | 26 | 36.8] -> [141 | 24 | 42.2 | 8 | 26 | 36.8]
+      linha 424 ZetaGruis: Az(sec): célula convertida pelo Excel em data (25/02/2026) -> reconstruída como '25.2'
+      linha 424 ZetaGruis: Alt(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 424 ZetaGruis: [143 | 26 | 25/02/2026 | 7 | 11 | 25/07/2026] -> [143 | 26 | 25.2 | 7 | 11 | 25.7]
+      linha 425 IotaGruis: Az(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 425 IotaGruis: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 425 IotaGruis: [137 | 6 | 15/03/2026 | 2 | 57 | 18/06/2026] -> [137 | 6 | 15.3 | 2 | 57 | 18.6]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 189 GammaGruis: [124 | 32 | 11.6 | 16 | 13 | 58.0] -> [124 | 32 | 11.6 | 16 | 13 | 58.0]
+      linha 190 LambdaGruis: [127 | 15 | 28.7 | 14 | 21 | 28.1] -> [127 | 15 | 28.7 | 14 | 21 | 28.1]
+      linha 191 Alnair: [134 | 51 | 11.5 | 15 | 29 | 18.3] -> [134 | 51 | 11.5 | 15 | 29 | 18.3]
+      linha 192 DeltaGruis: [132 | 15 | 12.4 | 11 | 06 | 52.2] -> [132 | 15 | 12.4 | 11 | 06 | 52.2]
+      linha 193 ThetaGruis: [134 | 26 | 46.9 | 04 | 44 | 01.0] -> [134 | 26 | 46.9 | 04 | 44 | 01.0]
+      linha 194 IotaGruis: [136 | 17 | 12.0 | 04 | 47 | 31.4] -> [136 | 17 | 12.0 | 04 | 47 | 31.4]
+      linha 195 BetaGruis: [136 | 13 | 43.9 | 09 | 47 | 45.2] -> [136 | 13 | 43.9 | 09 | 47 | 45.2]
+      linha 196 EpsilonGruis: [140 | 49 | 00.8 | 10 | 10 | 38.3] -> [140 | 49 | 00.8 | 10 | 10 | 38.3]
+      linha 197 ZetaGruis: [142 | 48 | 10.7 | 08 | 50 | 30.9] -> [142 | 48 | 10.7 | 08 | 50 | 30.9]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 264 GammaGruis: [124 | 4 | 50.4 | 18 | 32 | 38.5] -> [124 | 4 | 50.4 | 18 | 32 | 38.5]
+      linha 265 LambdaGruis: Az(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 265 LambdaGruis: Alt(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 265 LambdaGruis: [126 | 46 | 27/03/2026 | 13 | 35 | 28/03/2026] -> [126 | 46 | 27.3 | 13 | 35 | 28.3]
+      linha 266 Alnair: Az(sec): célula convertida pelo Excel em data (06/06/2026) -> reconstruída como '6.6'
+      linha 266 Alnair: [134 | 29 | 06/06/2026 | 17 | 28 | 43.4] -> [134 | 29 | 6.6 | 17 | 28 | 43.4]
+      linha 267 Delta^2Gruis: Az(sec): célula convertida pelo Excel em data (20/06/2026) -> reconstruída como '20.6'
+      linha 267 Delta^2Gruis: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 267 Delta^2Gruis: [131 | 42 | 20/06/2026 | 13 | 11 | 29/05/2026] -> [131 | 42 | 20.6 | 13 | 11 | 29.5]
+      linha 268 ThetaGruisA: Az(sec): célula convertida pelo Excel em data (17/05/2026) -> reconstruída como '17.5'
+      linha 268 ThetaGruisA: Alt(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 268 ThetaGruisA: [133 | 41 | 17/05/2026 | 6 | 43 | 11/05/2026] -> [133 | 41 | 17.5 | 6 | 43 | 11.5]
+      linha 269 BetaGruis: Alt(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 269 BetaGruis: [135 | 39 | 36.1 | 11 | 44 | 14/01/2026] -> [135 | 39 | 36.1 | 11 | 44 | 14.1]
+      linha 270 EpsilonGruis: Az(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 270 EpsilonGruis: Alt(sec): célula convertida pelo Excel em data (08/06/2026) -> reconstruída como '8.6'
+      linha 270 EpsilonGruis: [140 | 17 | 17/02/2026 | 11 | 57 | 08/06/2026] -> [140 | 17 | 17.2 | 11 | 57 | 8.6]
+      linha 271 ZetaGruis: Alt(sec): célula convertida pelo Excel em data (25/04/2026) -> reconstruída como '25.4'
+      linha 271 ZetaGruis: [142 | 13 | 49.2 | 10 | 32 | 25/04/2026] -> [142 | 13 | 49.2 | 10 | 32 | 25.4]
+      linha 272 IotaGruis: Az(sec): célula convertida pelo Excel em data (08/06/2026) -> reconstruída como '8.6'
+      linha 272 IotaGruis: [135 | 32 | 08/06/2026 | 6 | 42 | 57.8] -> [135 | 32 | 8.6 | 6 | 42 | 57.8]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 270 GammaGruis: Az(sec): célula convertida pelo Excel em data (23/01/2026) -> reconstruída como '23.1'
+      linha 270 GammaGruis: Alt(sec): célula convertida pelo Excel em data (15/07/2026) -> reconstruída como '15.7'
+      linha 270 GammaGruis: [123 | 41 | 23/01/2026 | 20 | 49 | 15/07/2026] -> [123 | 41 | 23.1 | 20 | 49 | 15.7]
+      linha 271 LambdaGruis: Az(sec): célula convertida pelo Excel em data (24/05/2026) -> reconstruída como '24.5'
+      linha 271 LambdaGruis: Alt(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 271 LambdaGruis: [126 | 21 | 24/05/2026 | 18 | 47 | 12/06/2026] -> [126 | 21 | 24.5 | 18 | 47 | 12.6]
+      linha 272 Alnair: Az(sec): célula convertida pelo Excel em data (19/04/2026) -> reconstruída como '19.4'
+      linha 272 Alnair: [134 | 11 | 19/04/2026 | 19 | 25 | 51.3] -> [134 | 11 | 19.4 | 19 | 25 | 51.3]
+      linha 273 Delta¹Gruis: Az(sec): célula convertida pelo Excel em data (31/03/2026) -> reconstruída como '31.3'
+      linha 273 Delta¹Gruis: Alt(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 273 Delta¹Gruis: [131 | 13 | 31/03/2026 | 15 | 13 | 21/07/2026] -> [131 | 13 | 31.3 | 15 | 13 | 21.7]
+      linha 274 ThetaGruis: [132 | 59 | 46.9 | 8 | 37 | 53.2] -> [132 | 59 | 46.9 | 8 | 37 | 53.2]
+      linha 275 BetaGruis: [135 | 9 | 31.6 | 13 | 37 | 40.9] -> [135 | 9 | 31.6 | 13 | 37 | 40.9]
+      linha 276 EpsilonGruis: [139 | 49 | 34.9 | 13 | 40 | 34.5] -> [139 | 49 | 34.9 | 13 | 40 | 34.5]
+      linha 277 ZetaGruis: Az(sec): célula convertida pelo Excel em data (23/08/2026) -> reconstruída como '23.8'
+      linha 277 ZetaGruis: [141 | 43 | 23/08/2026 | 12 | 10 | 54.9] -> [141 | 43 | 23.8 | 12 | 10 | 54.9]
+      linha 278 IotaGruis: [134 | 51 | 04.80 | 8 | 33 | 52.0] -> [134 | 51 | 04.80 | 8 | 33 | 52.0]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 189 GammaGruis: [123 | 21 | 56.5 | 23 | 11 | 23.9] -> [123 | 21 | 56.5 | 23 | 11 | 23.9]
+      linha 190 LambdaGruis: [126 | 00 | 25.9 | 21 | 05 | 07.3] -> [126 | 00 | 25.9 | 21 | 05 | 07.3]
+      linha 191 Alnair: [133 | 57 | 57.8 | 21 | 28 | 48.7] -> [133 | 57 | 57.8 | 21 | 28 | 48.7]
+      linha 192 DeltaGruis: [130 | 48 | 48.5 | 17 | 22 | 56.1] -> [130 | 48 | 48.5 | 17 | 22 | 56.1]
+      linha 193 ThetaGruis: [132 | 22 | 15.2 | 10 | 45 | 52.6] -> [132 | 22 | 15.2 | 10 | 45 | 52.6]
+      linha 194 IotaGruis: [134 | 14 | 00.9 | 10 | 38 | 08.8] -> [134 | 14 | 00.9 | 10 | 38 | 08.8]
+      linha 195 BetaGruis: [134 | 43 | 34.1 | 15 | 39 | 43.4] -> [134 | 43 | 34.1 | 15 | 39 | 43.4]
+      linha 196 EpsilonGruis: [139 | 25 | 58.3 | 15 | 32 | 32.7] -> [139 | 25 | 58.3 | 15 | 32 | 32.7]
+      linha 197 ZetaGruis: [141 | 16 | 58.2 | 13 | 58 | 59.2] -> [141 | 16 | 58.2 | 13 | 58 | 59.2]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 188 GammaGruis: [132 | 06 | 39.8 | 25 | 31 | 55.1] -> [132 | 06 | 39.8 | 25 | 31 | 55.1]
+      linha 189 LambdaGruis: [125 | 43 | 39.4 | 23 | 21 | 15.5] -> [125 | 43 | 39.4 | 23 | 21 | 15.5]
+      linha 190 Alnair: [133 | 49 | 11.4 | 23 | 29 | 54.1] -> [133 | 49 | 11.4 | 23 | 29 | 54.1]
+      linha 191 DeltaGruis: [130 | 28 | 17.7 | 19 | 30 | 22.3] -> [130 | 28 | 17.7 | 19 | 30 | 22.3]
+      linha 192 ThetaGruis: [131 | 48 | 43.1 | 12 | 50 | 15.3] -> [131 | 48 | 43.1 | 12 | 50 | 15.3]
+      linha 193 IotaGruis: [133 | 40 | 58.2 | 12 | 38 | 48.0] -> [133 | 40 | 58.2 | 12 | 38 | 48.0]
+      linha 194 BetaGruis: [134 | 21 | 48.5 | 17 | 39 | 24.1] -> [134 | 21 | 48.5 | 17 | 39 | 24.1]
+      linha 195 EpsilonGruis: [139 | 06 | 32.5 | 17 | 22 | 07.9] -> [139 | 06 | 32.5 | 17 | 22 | 07.9]
+      linha 196 ZetaGruis: [140 | 54 | 36.9 | 15 | 44 | 26.3] -> [140 | 54 | 36.9 | 15 | 44 | 26.3]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 185 GammaGruis: [122 | 55 | 44.4 | 27 | 52 | 37.8] -> [122 | 55 | 44.4 | 27 | 52 | 37.8]
+      linha 186 LambdaGruis: [125 | 31 | 14.9 | 25 | 37 | 38.4] -> [125 | 31 | 14.9 | 25 | 37 | 38.4]
+      linha 187 Alnair: [133 | 45 | 11.7 | 25 | 31 | 01.9] -> [133 | 45 | 11.7 | 25 | 31 | 01.9]
+      linha 188 DeltaGruis: [130 | 12 | 06.1 | 21 | 38 | 11.3] -> [130 | 12 | 06.1 | 21 | 38 | 11.3]
+      linha 189 ThetaGruis: [131 | 19 | 12.8 | 14 | 55 | 25.4] -> [131 | 19 | 12.8 | 14 | 55 | 25.4]
+      linha 190 IotaGruis: [133 | 11 | 59.2 | 14 | 40 | 15.3] -> [133 | 11 | 59.2 | 14 | 40 | 15.3]
+      linha 191 BetaGruis: [134 | 04 | 21.0 | 19 | 39 | 31.7] -> [134 | 04 | 21.0 | 19 | 39 | 31.7]
+      linha 192 EpsilonGruis: [138 | 51 | 23.9 | 19 | 12 | 07.5] -> [138 | 51 | 23.9 | 19 | 12 | 07.5]
+      linha 193 ZetaGruis: [140 | 36 | 25.2 | 17 | 30 | 24.4] -> [140 | 36 | 25.2 | 17 | 30 | 24.4]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 186 GammaGruis: [122 | 49 | 25.6 | 30 | 13 | 25.8] -> [122 | 49 | 25.6 | 30 | 13 | 25.8]
+      linha 187 LambdaGruis: [125 | 23 | 25.4 | 27 | 54 | 09.3] -> [125 | 23 | 25.4 | 27 | 54 | 09.3]
+      linha 188 Alnair: [133 | 46 | 12.7 | 27 | 32 | 03.0] -> [133 | 46 | 12.7 | 27 | 32 | 03.0]
+      linha 189 DeltaGruis: [130 | 00 | 23.2 | 23 | 46 | 16.1] -> [130 | 00 | 23.2 | 23 | 46 | 16.1]
+      linha 190 ThetaGruis: [130 | 53 | 48.1 | 17 | 01 | 17.2] -> [130 | 53 | 48.1 | 17 | 01 | 17.2]
+      linha 191 IotaGruis: [132 | 47 | 07.8 | 16 | 42 | 24.7] -> [132 | 47 | 07.8 | 16 | 42 | 24.7]
+      linha 192 BetaGruis: [133 | 51 | 19.5 | 21 | 39 | 58.8] -> [133 | 51 | 19.5 | 21 | 39 | 58.8]
+      linha 193 EpsilonGruis: [138 | 40 | 40.3 | 21 | 02 | 23.4] -> [138 | 40 | 40.3 | 21 | 02 | 23.4]
+      linha 194 ZetaGruis: [140 | 22 | 29.5 | 19 | 16 | 45.6] -> [140 | 22 | 29.5 | 19 | 16 | 45.6]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 186 GammaGruis: [122 | 48 | 02.3 | 32 | 34 | 39.7] -> [122 | 48 | 02.3 | 32 | 34 | 39.7]
+      linha 187 LambdaGruis: [125 | 20 | 27.3 | 30 | 11 | 11.3] -> [125 | 20 | 27.3 | 30 | 11 | 11.3]
+      linha 188 Alnair: [133 | 52 | 30.9 | 29 | 33 | 18.6] -> [133 | 52 | 30.9 | 29 | 33 | 18.6]
+      linha 189 DeltaGruis: [129 | 53 | 21.0 | 25 | 55 | 05.2] -> [129 | 53 | 21.0 | 25 | 55 | 05.2]
+      linha 190 ThetaGruis: [130 | 32 | 34.4 | 19 | 08 | 34.0] -> [130 | 32 | 34.4 | 19 | 08 | 34.0]
+      linha 191 IotaGruis: [132 | 26 | 29.7 | 18 | 46 | 00.1] -> [132 | 26 | 29.7 | 18 | 46 | 00.1]
+      linha 192 BetaGruis: [133 | 42 | 54.3 | 23 | 41 | 17.3] -> [133 | 42 | 54.3 | 23 | 41 | 17.3]
+      linha 193 EpsilonGruis: [138 | 34 | 31.0 | 22 | 53 | 27.9] -> [138 | 34 | 31.0 | 22 | 53 | 27.9]
+      linha 194 ZetaGruis: [140 | 12 | 58.1 | 21 | 04 | 06.6] -> [140 | 12 | 58.1 | 21 | 04 | 06.6]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 234 GammaGruis: Alt(sec): célula convertida pelo Excel em data (19/09/2026) -> reconstruída como '19.9'
+      linha 234 GammaGruis: [122 | 51 | 57.3 | 34 | 54 | 19/09/2026] -> [122 | 51 | 57.3 | 34 | 54 | 19.9]
+      linha 235 LambdaGruis: [125 | 22 | 40.1 | 32 | 26 | 33.4] -> [125 | 22 | 40.1 | 32 | 26 | 33.4]
+      linha 236 Alnair: Az(sec): célula convertida pelo Excel em data (25/06/2026) -> reconstruída como '25.6'
+      linha 236 Alnair: [134 | 4 | 25/06/2026 | 31 | 32 | 31.4] -> [134 | 4 | 25.6 | 31 | 32 | 31.4]
+      linha 237 Delta¹Gruis: Az(sec): célula convertida pelo Excel em data (13/07/2026) -> reconstruída como '13.7'
+      linha 237 Delta¹Gruis: [129 | 51 | 13/07/2026 | 28 | 2 | 03.30] -> [129 | 51 | 13.7 | 28 | 2 | 03.30]
+      linha 238 ThetaGruis: [130 | 15 | 38.9 | 21 | 13 | 45.0] -> [130 | 15 | 38.9 | 21 | 13 | 45.0]
+      linha 239 IotaGruis: Az(sec): célula convertida pelo Excel em data (11/09/2026) -> reconstruída como '11.9'
+      linha 239 IotaGruis: Alt(sec): célula convertida pelo Excel em data (26/03/2026) -> reconstruída como '26.3'
+      linha 239 IotaGruis: [132 | 10 | 11/09/2026 | 20 | 47 | 26/03/2026] -> [132 | 10 | 11.9 | 20 | 47 | 26.3]
+      linha 240 BetaGruis: Az(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 240 BetaGruis: [133 | 39 | 17/02/2026 | 25 | 40 | 35.6] -> [133 | 39 | 17.2 | 25 | 40 | 35.6]
+      linha 241 EpsilonGruis: Alt(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 241 EpsilonGruis: [138 | 33 | 06.80 | 24 | 42 | 22/06/2026] -> [138 | 33 | 06.80 | 24 | 42 | 22.6]
+      linha 242 ZetaGruis: Alt(sec): célula convertida pelo Excel em data (13/02/2026) -> reconstruída como '13.2'
+      linha 242 ZetaGruis: [140 | 7 | 59.8 | 22 | 49 | 13/02/2026] -> [140 | 7 | 59.8 | 22 | 49 | 13.2]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 176 GammaGruis: [132 | 17 | 38.7 | 39 | 37 | 12.9] -> [132 | 17 | 38.7 | 39 | 37 | 12.9]
+      linha 177 LambdaGruis: [125 | 44 | 17.5 | 37 | 01 | 21.7] -> [125 | 44 | 17.5 | 37 | 01 | 21.7]
+      linha 178 Alnair: [134 | 46 | 35.9 | 35 | 34 | 02.2] -> [134 | 46 | 35.9 | 35 | 34 | 02.2]
+      linha 179 DeltaGruis: [130 | 02 | 55.2 | 32 | 21 | 19.7] -> [130 | 02 | 55.2 | 32 | 21 | 19.7]
+      linha 180 ThetaGruis: [129 | 55 | 20.2 | 25 | 32 | 57.9] -> [129 | 55 | 20.2 | 25 | 32 | 57.9]
+      linha 181 IotaGruis: [131 | 51 | 14.3 | 24 | 59 | 18.7] -> [131 | 51 | 14.3 | 24 | 59 | 18.7]
+      linha 182 BetaGruis: [133 | 47 | 25.4 | 29 | 45 | 17.0] -> [133 | 47 | 25.4 | 29 | 45 | 17.0]
+      linha 183 EpsilonGruis: [138 | 45 | 24.3 | 28 | 26 | 17.9] -> [138 | 45 | 24.3 | 28 | 26 | 17.9]
+      linha 184 ZetaGruis: [140 | 12 | 25.0 | 26 | 26 | 32.5] -> [140 | 12 | 25.0 | 26 | 26 | 32.5]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 173 GammaGruis: [123 | 40 | 40.4 | 41 | 56 | 11.3] -> [123 | 40 | 40.4 | 41 | 56 | 11.3]
+      linha 174 LambdaGruis: [126 | 04 | 45.3 | 39 | 16 | 10.5] -> [126 | 04 | 45.3 | 39 | 16 | 10.5]
+      linha 175 Alnair: [135 | 17 | 46.8 | 37 | 31 | 25.5] -> [135 | 17 | 46.8 | 37 | 31 | 25.5]
+      linha 176 DeltaGruis: [130 | 17 | 28.8 | 34 | 28 | 11.9] -> [130 | 17 | 28.8 | 34 | 28 | 11.9]
+      linha 177 ThetaGruis: [129 | 52 | 22.2 | 27 | 39 | 51.0] -> [129 | 52 | 22.2 | 27 | 39 | 51.0]
+      linha 178 IotaGruis: [131 | 48 | 58.8 | 27 | 02 | 25.7] -> [131 | 48 | 58.8 | 27 | 02 | 25.7]
+      linha 179 BetaGruis: [133 | 59 | 47.0 | 31 | 44 | 40.6] -> [133 | 59 | 47.0 | 31 | 44 | 40.6]
+      linha 180 EpsilonGruis: [138 | 59 | 36.8 | 30 | 15 | 01.4] -> [138 | 59 | 36.8 | 30 | 15 | 01.4]
+      linha 181 ZetaGruis: [140 | 22 | 14.3 | 28 | 11 | 57.2] -> [140 | 22 | 14.3 | 28 | 11 | 57.2]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 225 GammaGruis: [124 | 11 | 32.7 | 44 | 16 | 31.8] -> [124 | 11 | 32.7 | 44 | 16 | 31.8]
+      linha 226 LambdaGruis: [126 | 32 | 31.7 | 41 | 32 | 36.0] -> [126 | 32 | 31.7 | 41 | 32 | 36.0]
+      linha 227 Alnair: [135 | 56 | 25.0 | 39 | 30 | 03.1] -> [135 | 56 | 25.0 | 39 | 30 | 03.1]
+      linha 228 DeltaGruis: [130 | 38 | 27.7 | 36 | 37 | 14.7] -> [130 | 38 | 27.7 | 36 | 37 | 14.7]
+      linha 229 ThetaGruis: [129 | 54 | 33.1 | 29 | 50 | 19.8] -> [129 | 54 | 33.1 | 29 | 50 | 19.8]
+      linha 230 IotaGruis: [131 | 51 | 52.6 | 29 | 09 | 12.7] -> [131 | 51 | 52.6 | 29 | 09 | 12.7]
+      linha 231 BetaGruis: [134 | 18 | 09.5 | 33 | 46 | 35.1] -> [134 | 18 | 09.5 | 33 | 46 | 35.1]
+      linha 232 EpsilonGruis: [139 | 19 | 35.6 | 32 | 06 | 20.2] -> [139 | 19 | 35.6 | 32 | 06 | 20.2]
+      linha 233 ZetaGruis: [140 | 37 | 27.9 | 30 | 00 | ] -> [140 | 37 | 27.9 | 30 | 00 | -90]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 224 GammaGruis: [124 | 51 | 15.8 | 46 | 35 | 00.3] -> [124 | 51 | 15.8 | 46 | 35 | 00.3]
+      linha 225 LambdaGruis: [127 | 08 | 25.8 | 43 | 47 | 06.7] -> [127 | 08 | 25.8 | 43 | 47 | 06.7]
+      linha 226 Alnair: [136 | 43 | 08.7 | 41 | 26 | 07.7] -> [136 | 43 | 08.7 | 41 | 26 | 07.7]
+      linha 227 DeltaGruis: [131 | 06 | 25.4 | 38 | 44 | 20.5] -> [131 | 06 | 25.4 | 38 | 44 | 20.5]
+      linha 228 ThetaGruis: [130 | 02 | 12.9 | 31 | 59 | 07.7] -> [130 | 02 | 12.9 | 31 | 59 | 07.7]
+      linha 229 IotaGruis: [132 | 00 | 14.6 | 31 | 14 | 14.5] -> [132 | 00 | 14.6 | 31 | 14 | 14.5]
+      linha 230 BetaGruis: [134 | 42 | 59.0 | 35 | 46 | 27.4] -> [134 | 42 | 59.0 | 35 | 46 | 27.4]
+      linha 231 EpsilonGruis: [139 | 45 | 41.6 | 33 | 55 | 25.0] -> [139 | 45 | 41.6 | 33 | 55 | 25.0]
+      linha 232 ZetaGruis: [140 | 58 | 23.4 | 31 | 46 | 38.6] -> [140 | 58 | 23.4 | 31 | 46 | 38.6]
