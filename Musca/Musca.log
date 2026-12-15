@@ -1,0 +1,217 @@
+LOG DA CONSTELAÇÃO: Musca
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Musca   |   Arquivos gerados: 31  (29 com dados da planilha, 2 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Musca' (33 linhas), 'Musca ' (84 linhas)  -> padronizado como 'Musca' / pasta 'Musca'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Musca. Lista de estrelas copiada do dia 04/06/2026: GammaMuscae, AlphaMuscae, BetaMuscae, LambdaMuscae
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Musca. Lista de estrelas copiada do dia 19/06/2026: LambdaMuscae, BetaMuscae, AlphaMuscae, GammaMuscae
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'MuMuscae' aparece só em 1 de 29 dias: 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 367 LambdaMuscae: Alt(sec): segundos com 2 casas decimais ('03.80') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 360 BetaMuscae: Az(sec): segundos com 2 casas decimais ('05.60') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 253 GammaMuscae: [183° | 33' | 51.5" | 36° | 10' | 14.1"] -> [183 | 33 | 51.5 | 36 | 10 | 14.1]
+      linha 254 AlphaMuscae: [183° | 47' | 02.8" | 39° | 11' | 09.6"] -> [183 | 47 | 02.8 | 39 | 11 | 09.6]
+      linha 255 BetaMuscae: [182° | 55' | 34.5" | 40° | 19' | 43.0"] -> [182 | 55 | 34.5 | 40 | 19 | 43.0]
+      linha 256 LambdaMuscae: [190° | 42' | 58.9" | 39° | 55' | 36.3"] -> [190 | 42 | 58.9 | 39 | 55 | 36.3]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 283 GammaMuscae: [184 | 33 | 38.2 | 35 | 53 | 56.3] -> [184 | 33 | 38.2 | 35 | 53 | 56.3]
+      linha 284 AlphaMuscae: [184 | 59 | 38.7 | 38 | 53 | 58.9] -> [184 | 59 | 38.7 | 38 | 53 | 58.9]
+      linha 285 BetaMuscae: [184 | 13 | 38.0 | 40 | 4 | 43.5] -> [184 | 13 | 38.0 | 40 | 4 | 43.5]
+      linha 286 LambdaMuscae: [191 | 55 | 34.3 | 39 | 19 | 57.1] -> [191 | 55 | 34.3 | 39 | 19 | 57.1]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 278 LambdaMuscae: [ 193° | 18' | 37.0" | 38° | 45' | 35.5"] -> [193 | 18 | 37.0 | 38 | 45 | 35.5]
+      linha 279 BetaMuscae: [185° | 44' | 07.5" | 39° | 54' | 18.3"] -> [185 | 44 | 07.5 | 39 | 54 | 18.3]
+      linha 280 AlphaMuscae: [186° | 23' | 41.0" | 38° | 41' | 18.8"] -> [186 | 23 | 41.0 | 38 | 41 | 18.8]
+      linha 281 GammaMuscae: [185° | 42' | 51.1" | 35° | 43' | 01.8"] -> [185 | 42 | 51.1 | 35 | 43 | 01.8]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 264 LambdaMuscae: [ 194° | 31' | 00.8" | 38° | 05' | 11.1"] -> [194 | 31 | 00.8 | 38 | 05 | 11.1]
+      linha 265 BetaMuscae: [187° | 06' | 00.5" | 39° | 35' | 30.8"] -> [187 | 06 | 00.5 | 39 | 35 | 30.8]
+      linha 266 AlphaMuscae: [187° | 39' | 26.1" | 38° | 20' | 45.0"] -> [187 | 39 | 26.1 | 38 | 20 | 45.0]
+      linha 267 GammaMuscae: [186° | 45' | 17.5" | 35° | 24' | 46.4"] -> [186 | 45 | 17.5 | 35 | 24 | 46.4]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 278 GammaMuscae: [187 | 46 | 02.2 | 35 | 02 | 08.0] -> [187 | 46 | 02.2 | 35 | 02 | 08.0]
+      linha 279 AlphaMuscae: [188 | 53 | 02.5 | 37 | 55 | 18.9] -> [188 | 53 | 02.5 | 37 | 55 | 18.9]
+      linha 280 BetaMuscae: [188 | 25 | 47.8 | 39 | 11 | 36.0] -> [188 | 25 | 47.8 | 39 | 11 | 36.0]
+      linha 281 LambdaMuscae: [195 | 39 | 31.2 | 37 | 20 | 09.8] -> [195 | 39 | 31.2 | 37 | 20 | 09.8]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 247 LambdaMuscae: [196° | 43' | 59.2" | 36° | 34' | 35.9"] -> [196 | 43 | 59.2 | 36 | 34 | 35.9]
+      linha 248 BetaMuscae: [189° | 43' | 09.0" | 38° | 46' | 18.9"] -> [189 | 43 | 09.0 | 38 | 46 | 18.9]
+      linha 249 AlphaMuscae: [190° | 04' | 12.8" | 37° | 28' | 54.9"] -> [190 | 04 | 12.8 | 37 | 28 | 54.9]
+      linha 250 GammaMuscae: [188° | 44' | 52.2" | 34° | 39' | 24.5"] -> [188 | 44 | 52.2 | 34 | 39 | 24.5]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 279 LambdaMuscae: [198 | 40 | 21.9 | 34 | 52 | 12.4] -> [198 | 40 | 21.9 | 34 | 52 | 12.4]
+      linha 280 BetaMuscae: [192 | 09 | 20.0 | 37 | 42 | 21.3] -> [192 | 09 | 20.0 | 37 | 42 | 21.3]
+      linha 281 AlphaMuscae: [192 | 18 | 13.5 | 36 | 23 | 31.5] -> [192 | 18 | 13.5 | 36 | 23 | 31.5]
+      linha 282 GammaMuscae: [190 | 35 | 59.6 | 33 | 42 | 45.0] -> [190 | 35 | 59.6 | 33 | 42 | 45.0]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 235 LambdaMuscae: Az(sec): célula convertida pelo Excel em data (08/08/2026) -> reconstruída como '8.8'
+      linha 235 LambdaMuscae: Alt(sec): célula convertida pelo Excel em data (22/05/2026) -> reconstruída como '22.5'
+      linha 235 LambdaMuscae: [199 | 32 | 08/08/2026 | 33 | 57 | 22/05/2026] -> [199 | 32 | 8.8 | 33 | 57 | 22.5]
+      linha 236 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 236 BetaMuscae: [193 | 17 | 39.6 | 37 | 5 | 28/05/2026] -> [193 | 17 | 39.6 | 37 | 5 | 28.5]
+      linha 237 AlphaMuscae: Alt(sec): célula convertida pelo Excel em data (22/02/2026) -> reconstruída como '22.2'
+      linha 237 AlphaMuscae: [193 | 20 | 38.2 | 35 | 46 | 22/02/2026] -> [193 | 20 | 38.2 | 35 | 46 | 22.2]
+      linha 238 GammaMuscae: [191 | 27 | 57.2 | 33 | 10 | 45.1] -> [191 | 27 | 57.2 | 33 | 10 | 45.1]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 328 LambdaMuscae: [200 | 19 | 37.5 | 32 | 58 | 35.9] -> [200 | 19 | 37.5 | 32 | 58 | 35.9]
+      linha 329 BetaMuscae: [194 | 22 | 32.1 | 36 | 23 | 57.6] -> [194 | 22 | 32.1 | 36 | 23 | 57.6]
+      linha 330 AlphaMuscae: [194 | 19 | 45.5 | 35 | 4 | 47.3] -> [194 | 19 | 45.5 | 35 | 4 | 47.3]
+      linha 331 GammaMuscae: Az(sec): célula convertida pelo Excel em data (16/08/2026) -> reconstruída como '16.8'
+      linha 331 GammaMuscae: [192 | 17 | 16/08/2026 | 32 | 34 | 38.2] -> [192 | 17 | 16.8 | 32 | 34 | 38.2]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 233 LambdaMuscae: [201 | 2 | 48.3 | 32 | 0 | 46.7] -> [201 | 2 | 48.3 | 32 | 0 | 46.7]
+      linha 234 BetaMuscae: [195 | 23 | 48.2 | 35 | 42 | 08.0] -> [195 | 23 | 48.2 | 35 | 42 | 08.0]
+      linha 235 AlphaMuscae: Az(sec): célula convertida pelo Excel em data (27/03/2026) -> reconstruída como '27.3'
+      linha 235 AlphaMuscae: Alt(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 235 AlphaMuscae: [195 | 15 | 27/03/2026 | 34 | 23 | 17/06/2026] -> [195 | 15 | 27.3 | 34 | 23 | 17.6]
+      linha 236 GammaMuscae: Alt(sec): célula convertida pelo Excel em data (18/06/2026) -> reconstruída como '18.6'
+      linha 236 GammaMuscae: [193 | 3 | 54.1 | 31 | 59 | 18/06/2026] -> [193 | 3 | 54.1 | 31 | 59 | 18.6]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 220 LambdaMuscae: [201 | 41 | 42.6 | 30 | 59 | 35.6] -> [201 | 41 | 42.6 | 30 | 59 | 35.6]
+      linha 221 BetaMuscae: Az(sec): célula convertida pelo Excel em data (19/09/2026) -> reconstruída como '19.9'
+      linha 221 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (11/04/2026) -> reconstruída como '11.4'
+      linha 221 BetaMuscae: [196 | 21 | 19/09/2026 | 34 | 56 | 11/04/2026] -> [196 | 21 | 19.9 | 34 | 56 | 11.4]
+      linha 222 AlphaMuscae: [196 | 7 | 37.0 | 33 | 37 | 52.3] -> [196 | 7 | 37.0 | 33 | 37 | 52.3]
+      linha 223 GammaMuscae: Alt(sec): célula convertida pelo Excel em data (18/07/2026) -> reconstruída como '18.7'
+      linha 223 GammaMuscae: [193 | 47 | 42.0 | 31 | 20 | 18/07/2026] -> [193 | 47 | 42.0 | 31 | 20 | 18.7]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 420 LambdaMuscae: Az(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 420 LambdaMuscae: [202 | 16 | 22/06/2026 | 29 | 55 | 1.3] -> [202 | 16 | 22.6 | 29 | 55 | 1.3]
+      linha 421 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (10/06/2026) -> reconstruída como '10.6'
+      linha 421 BetaMuscae: [197 | 15 | 1.5 | 34 | 6 | 10/06/2026] -> [197 | 15 | 1.5 | 34 | 6 | 10.6]
+      linha 422 AlphaMuscae: [196 | 56 | 9.8 | 32 | 48 | 33.1] -> [196 | 56 | 9.8 | 32 | 48 | 33.1]
+      linha 423 GammaMuscae: [194 | 28 | 35.3 | 30 | 37 | 38.0] -> [194 | 28 | 35.3 | 30 | 37 | 38.0]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 297 LambdaMuscae: [202 | 46 | 51.5 | 28 | 52 | 13.6] -> [202 | 46 | 51.5 | 28 | 52 | 13.6]
+      linha 298 BetaMuscae: [198 | 04 | 49.0 | 33 | 16 | 30.9] -> [198 | 04 | 49.0 | 33 | 16 | 30.9]
+      linha 299 AlphaMuscae: [197 | 41 | 02.5 | 31 | 59 | 57.1] -> [197 | 41 | 02.5 | 31 | 59 | 57.1]
+      linha 300 GammaMuscae: [195 | 06 | 30.4 | 29 | 56 | 15.0] -> [195 | 06 | 30.4 | 29 | 56 | 15.0]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 216 LambdaMuscae: Az(sec): célula convertida pelo Excel em data (13/06/2026) -> reconstruída como '13.6'
+      linha 216 LambdaMuscae: [203 | 13 | 13/06/2026 | 27 | 46 | 48.0] -> [203 | 13 | 13.6 | 27 | 46 | 48.0]
+      linha 217 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 217 BetaMuscae: [198 | 50 | 40.3 | 32 | 23 | 28/05/2026] -> [198 | 50 | 40.3 | 32 | 23 | 28.5]
+      linha 218 AlphaMuscae: Az(sec): célula convertida pelo Excel em data (13/02/2026) -> reconstruída como '13.2'
+      linha 218 AlphaMuscae: [198 | 22 | 13/02/2026 | 31 | 8 | 8.0] -> [198 | 22 | 13.2 | 31 | 8 | 8.0]
+      linha 219 GammaMuscae: Az(sec): célula convertida pelo Excel em data (24/06/2026) -> reconstruída como '24.6'
+      linha 219 GammaMuscae: [195 | 41 | 24/06/2026 | 29 | 11 | 49.6] -> [195 | 41 | 24.6 | 29 | 11 | 49.6]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 217 LambdaMuscae: Alt(sec): célula convertida pelo Excel em data (06/01/2026) -> reconstruída como '6.1'
+      linha 217 LambdaMuscae: [203 | 35 | 33.1 | 26 | 40 | 06/01/2026] -> [203 | 35 | 33.1 | 26 | 40 | 6.1]
+      linha 218 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (15/01/2026) -> reconstruída como '15.1'
+      linha 218 BetaMuscae: [199 | 32 | 34.3 | 31 | 28 | 15/01/2026] -> [199 | 32 | 34.3 | 31 | 28 | 15.1]
+      linha 219 AlphaMuscae: Alt(sec): célula convertida pelo Excel em data (19/09/2026) -> reconstruída como '19.9'
+      linha 219 AlphaMuscae: [198 | 59 | 41.1 | 30 | 14 | 19/09/2026] -> [198 | 59 | 41.1 | 30 | 14 | 19.9]
+      linha 220 GammaMuscae: [196 | 13 | 16.0 | 28 | 25 | 39.5] -> [196 | 13 | 16.0 | 28 | 25 | 39.5]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 294 LambdaMuscae: [203 | 53 | 54.2 | 25 | 32 | 19.2] -> [203 | 53 | 54.2 | 25 | 32 | 19.2]
+      linha 295 BetaMuscae: [200 | 10 | 30.9 | 30 | 31 | 03.0] -> [200 | 10 | 30.9 | 30 | 31 | 03.0]
+      linha 296 AlphaMuscae: [199 | 33 | 26.1 | 29 | 18 | 44.2] -> [199 | 33 | 26.1 | 29 | 18 | 44.2]
+      linha 297 GammaMuscae: [196 | 42 | 03.0 | 27 | 37 | 54.4] -> [196 | 42 | 03.0 | 27 | 37 | 54.4]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 216 LambdaMuscae: Az(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 216 LambdaMuscae: Alt(sec): célula convertida pelo Excel em data (11/03/2026) -> reconstruída como '11.3'
+      linha 216 LambdaMuscae: [204 | 8 | 21/07/2026 | 24 | 24 | 11/03/2026] -> [204 | 8 | 21.7 | 24 | 24 | 11.3]
+      linha 217 BetaMuscae: Az(sec): célula convertida pelo Excel em data (31/01/2026) -> reconstruída como '31.1'
+      linha 217 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 217 BetaMuscae: [200 | 44 | 31/01/2026 | 29 | 32 | 30/05/2026] -> [200 | 44 | 31.1 | 29 | 32 | 30.5]
+      linha 218 AlphaMuscae: [200 | 3 | 29.0 | 28 | 21 | 59.8] -> [200 | 3 | 29.0 | 28 | 21 | 59.8]
+      linha 219 GammaMuscae: Alt(sec): célula convertida pelo Excel em data (13/07/2026) -> reconstruída como '13.7'
+      linha 219 GammaMuscae: [197 | 7 | 45.2 | 26 | 49 | 13/07/2026] -> [197 | 7 | 45.2 | 26 | 49 | 13.7]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 367 LambdaMuscae: [204 | 19 | 00.8 | 23 | 13 | 03.80] -> [204 | 19 | 00.8 | 23 | 13 | 03.80]
+      linha 368 BetaMuscae: [201 | 14 | 36.9 | 28 | 30 | 33.7] -> [201 | 14 | 36.9 | 28 | 30 | 33.7]
+      linha 369 AlphaMuscae: [200 | 29 | 51.7 | 27 | 21 | 55.8] -> [200 | 29 | 51.7 | 27 | 21 | 55.8]
+      linha 370 GammaMuscae: Az(sec): célula convertida pelo Excel em data (22/07/2026) -> reconstruída como '22.7'
+      linha 370 GammaMuscae: Alt(sec): célula convertida pelo Excel em data (15/05/2026) -> reconstruída como '15.5'
+      linha 370 GammaMuscae: [197 | 30 | 22/07/2026 | 25 | 57 | 15/05/2026] -> [197 | 30 | 22.7 | 25 | 57 | 15.5]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 292 LambdaMuscae: [204 | 25 | 56.5 | 22 | 05 | 51.7] -> [204 | 25 | 56.5 | 22 | 05 | 51.7]
+      linha 293 BetaMuscae: [201 | 40 | 51.1 | 27 | 30 | 45.3] -> [201 | 40 | 51.1 | 27 | 30 | 45.3]
+      linha 294 AlphaMuscae: [200 | 52 | 36.6 | 26 | 24 | 19.6] -> [200 | 52 | 36.6 | 26 | 24 | 19.6]
+      linha 295 GammaMuscae: [197 | 49 | 56.5 | 25 | 08 | 07.1] -> [197 | 49 | 56.5 | 25 | 08 | 07.1]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 293 LambdaMuscae: [204 | 29 | 13.7 | 20 | 56 | 37.1] -> [204 | 29 | 13.7 | 20 | 56 | 37.1]
+      linha 294 BetaMuscae: [202 | 03 | 16.7 | 26 | 28 | 23.8] -> [202 | 03 | 16.7 | 26 | 28 | 23.8]
+      linha 295 AlphaMuscae: [201 | 11 | 46.2 | 25 | 24 | 14.9] -> [201 | 11 | 46.2 | 25 | 24 | 14.9]
+      linha 296 GammaMuscae: [198 | 06 | 27.6 | 24 | 16 | 31.4] -> [198 | 06 | 27.6 | 24 | 16 | 31.4]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 287 LambdaMuscae: [204 | 28 | 57.0 | 19 | 47 | 07.5] -> [204 | 28 | 57.0 | 19 | 47 | 07.5]
+      linha 288 BetaMuscae: [202 | 21 | 57.0 | 25 | 24 | 57.5] -> [202 | 21 | 57.0 | 25 | 24 | 57.5]
+      linha 289 AlphaMuscae: [201 | 27 | 23.5 | 24 | 23 | 13.3] -> [201 | 27 | 23.5 | 24 | 23 | 13.3]
+      linha 290 GammaMuscae: [198 | 19 | 57.3 | 23 | 24 | 03.8] -> [198 | 19 | 57.3 | 23 | 24 | 03.8]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 286 LambdaMuscae: [204 | 25 | 11.2 | 18 | 37 | 27.3] -> [204 | 25 | 11.2 | 18 | 37 | 27.3]
+      linha 287 BetaMuscae: [202 | 36 | 55.7 | 24 | 20 | 33.2] -> [202 | 36 | 55.7 | 24 | 20 | 33.2]
+      linha 288 AlphaMuscae: [201 | 39 | 31.7 | 23 | 21 | 20.9] -> [201 | 39 | 31.7 | 23 | 21 | 20.9]
+      linha 289 GammaMuscae: [198 | 30 | 27.4 | 22 | 30 | 49.3] -> [198 | 30 | 27.4 | 22 | 30 | 49.3]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 291 LambdaMuscae: [204 | 18 | 01.2 | 17 | 28 | 34.3] -> [204 | 18 | 01.2 | 17 | 28 | 34.3]
+      linha 292 BetaMuscae: [202 | 48 | 17.2 | 23 | 15 | 57.4] -> [202 | 48 | 17.2 | 23 | 15 | 57.4]
+      linha 293 AlphaMuscae: [201 | 48 | 14.6 | 22 | 19 | 25.4] -> [201 | 48 | 14.6 | 22 | 19 | 25.4]
+      linha 294 GammaMuscae: [198 | 38 | 00.4 | 21 | 37 | 35.9] -> [198 | 38 | 00.4 | 21 | 37 | 35.9]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 359 LambdaMuscae: [204 | 7 | 31.6 | 16 | 16 | 34.6] -> [204 | 7 | 31.6 | 16 | 16 | 34.6]
+      linha 360 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (22/02/2026) -> reconstruída como '22.2'
+      linha 360 BetaMuscae: [202 | 56 | 05.60 | 22 | 8 | 22/02/2026] -> [202 | 56 | 05.60 | 22 | 8 | 22.2]
+      linha 361 AlphaMuscae: Alt(sec): célula convertida pelo Excel em data (30/01/2026) -> reconstruída como '30.1'
+      linha 361 AlphaMuscae: [201 | 53 | 36.1 | 21 | 14 | 30/01/2026] -> [201 | 53 | 36.1 | 21 | 14 | 30.1]
+      linha 362 GammaMuscae: Alt(sec): célula convertida pelo Excel em data (20/01/2026) -> reconstruída como '20.1'
+      linha 362 GammaMuscae: [198 | 42 | 38.8 | 20 | 41 | 20/01/2026] -> [198 | 42 | 38.8 | 20 | 41 | 20.1]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 252 LambdaMuscae: [203 | 53 | 52.6 | 15 | 8 | 32.0] -> [203 | 53 | 52.6 | 15 | 8 | 32.0]
+      linha 253 MuMuscae: [203 | 51 | 57.8 | 15 | 24 | 55.0] -> [203 | 51 | 57.8 | 15 | 24 | 55.0]
+      linha 254 BetaMuscae: Az(sec): célula convertida pelo Excel em data (22/03/2026) -> reconstruída como '22.3'
+      linha 254 BetaMuscae: Alt(sec): célula convertida pelo Excel em data (06/02/2026) -> reconstruída como '6.2'
+      linha 254 BetaMuscae: [203 | 0 | 22/03/2026 | 21 | 3 | 06/02/2026] -> [203 | 0 | 22.3 | 21 | 3 | 6.2]
+      linha 255 AlphaMuscae: Alt(sec): célula convertida pelo Excel em data (05/02/2026) -> reconstruída como '5.2'
+      linha 255 AlphaMuscae: [201 | 55 | 38.0 | 20 | 12 | 05/02/2026] -> [201 | 55 | 38.0 | 20 | 12 | 5.2]
+      linha 256 GammaMuscae: Az(sec): célula convertida pelo Excel em data (23/05/2026) -> reconstruída como '23.5'
+      linha 256 GammaMuscae: [198 | 44 | 23/05/2026 | 19 | 47 | 36.5] -> [198 | 44 | 23.5 | 19 | 47 | 36.5]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 276 LambdaMuscae: [203 | 36 | 50.8 | 14 | 04 | 16.2] -> [203 | 36 | 50.8 | 14 | 04 | 16.2]
+      linha 277 BetaMuscae: [203 | 01 | 19.7 | 19 | 59 | 42.5] -> [203 | 01 | 19.7 | 19 | 59 | 42.5]
+      linha 278 AlphaMuscae: [201 | 54 | 29.1 | 19 | 11 | 48.3] -> [201 | 54 | 29.1 | 19 | 11 | 48.3]
+      linha 279 GammaMuscae: [198 | 43 | 21.4 | 18 | 56 | 12.1] -> [198 | 43 | 21.4 | 18 | 56 | 12.1]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 272 LambdaMuscae: [203 | 16 | 48.0 | 12 | 57 | 43.4] -> [203 | 16 | 48.0 | 12 | 57 | 43.4]
+      linha 273 BetaMuscae: [202 | 58 | 53.8 | 18 | 54 | 11.9] -> [202 | 58 | 53.8 | 18 | 54 | 11.9]
+      linha 274 AlphaMuscae: [201 | 50 | 08.4 | 18 | 09 | 21.8] -> [201 | 50 | 08.4 | 18 | 09 | 21.8]
+      linha 275 GammaMuscae: [198 | 39 | 31.2 | 18 | 02 | 29.4] -> [198 | 39 | 31.2 | 18 | 02 | 29.4]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 325 LambdaMuscae: [202 | 53 | 42.7 | 11 | 51 | 45.0] -> [202 | 53 | 42.7 | 11 | 51 | 45.0]
+      linha 326 BetaMuscae: [202 | 53 | 11.7 | 17 | 48 | 35.5] -> [202 | 53 | 11.7 | 17 | 48 | 35.5]
+      linha 327 AlphaMuscae: [201 | 42 | 41.4 | 17 | 06 | 53.9] -> [201 | 42 | 41.4 | 17 | 06 | 53.9]
+      linha 328 GammaMuscae: [198 | 32 | 57.5 | 17 | 08 | 43.5] -> [198 | 32 | 57.5 | 17 | 08 | 43.5]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 329 LambdaMuscae: [202 | 27 | 39.1 | 10 | 47 | 46.0] -> [202 | 27 | 39.1 | 10 | 47 | 46.0]
+      linha 330 BetaMuscae: [202 | 44 | 17.7 | 16 | 43 | 53.2] -> [202 | 44 | 17.7 | 16 | 43 | 53.2]
+      linha 331 AlphaMuscae: [201 | 32 | 12.2 | 16 | 05 | 26.1] -> [201 | 32 | 12.2 | 16 | 05 | 26.1]
+      linha 332 GammaMuscae: [198 | 23 | 43.6 | 16 | 15 | 54.8] -> [198 | 23 | 43.6 | 16 | 15 | 54.8]

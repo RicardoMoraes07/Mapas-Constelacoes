@@ -1,0 +1,5 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+GammaMuscae	16/07/2026	195	41	24.6	29	11	49.6
+AlphaMuscae	16/07/2026	198	22	13.2	31	8	8.0
+BetaMuscae	16/07/2026	198	50	40.3	32	23	28.5
+LambdaMuscae	16/07/2026	203	13	13.6	27	46	48.0
