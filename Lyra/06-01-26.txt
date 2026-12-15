@@ -1,0 +1,6 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Vega	01/06/2026	-90	-90	-90	-90	-90	-90
+ZetaLyrae	01/06/2026	-90	-90	-90	-90	-90	-90
+Sheliak	01/06/2026	-90	-90	-90	-90	-90	-90
+Sulafat	01/06/2026	-90	-90	-90	-90	-90	-90
+DeltaLyrae	01/06/2026	-90	-90	-90	-90	-90	-90

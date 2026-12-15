@@ -1,0 +1,7 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Vega	07/07/2026	37	44	53.4	16	32	05.6
+ZetaLyrae	07/07/2026	39	43	34.9	16	8	44.2
+Sheliak	07/07/2026	43	53	06.8	17	58	13.9
+Sulafat	07/07/2026	45	37	21.3	16	53	56.3
+DeltaLyrae	07/07/2026	41	33	41.0	15	5	21.7
+Delta1Lyrae	07/07/2026	41	24	08.3	15	9	59.6

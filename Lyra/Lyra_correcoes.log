@@ -1,0 +1,28 @@
+CORREÇÕES DE COORDENADAS — Lyra
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+06-28-26.txt | Vega | 42 11 16.9 / 38 9 34.4 -> 42 12 45.2 / 11 10 04.8 | desvio de 27.0° em relação ao Stellarium
+08-24-26.txt | Sheliak | 08 11 04.9 / 37 41 59.8 -> 5 11 04.9 / 37 42 01.0 | desvio de 2.4° em relação ao Stellarium
+
+Total: 2 linha(s) corrigida(s) em 2 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-10-26.txt | Vega | -90 -90 -90 / -90 -90 -90 -> 48 59 46.7 / -0 19 32.9 | constelação ausente da aba 10/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-10-26.txt | ZetaLyrae | -90 -90 -90 / -90 -90 -90 -> 50 40 45.1 / -1 11 07.1 | constelação ausente da aba 10/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-10-26.txt | Sheliak | -90 -90 -90 / -90 -90 -90 -> 55 01 16.0 / -0 39 20.2 | constelação ausente da aba 10/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-10-26.txt | Sulafat | -90 -90 -90 / -90 -90 -90 -> 56 18 47.9 / -2 16 35.8 | constelação ausente da aba 10/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-10-26.txt | DeltaLyrae | -90 -90 -90 / -90 -90 -90 -> 52 02 44.2 / -3 07 11.6 | constelação ausente da aba 10/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | Vega | -90 -90 -90 / -90 -90 -90 -> 44 46 03.4 / 7 20 58.2 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | ZetaLyrae | -90 -90 -90 / -90 -90 -90 -> 46 34 28.9 / 6 37 35.0 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | Sheliak | -90 -90 -90 / -90 -90 -90 -> 50 50 36.6 / 7 42 49.7 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | Sulafat | -90 -90 -90 / -90 -90 -90 -> 52 18 35.3 / 6 23 51.0 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | DeltaLyrae | -90 -90 -90 / -90 -90 -90 -> 48 07 57.4 / 5 17 37.7 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+06-22-26.txt | Delta1Lyrae | -90 -90 -90 / -90 -90 -90 -> 47 59 39.8 / 5 23 41.3 | constelação ausente da aba 22/06 na planilha (dia entre dias observados); preenchido com Stellarium
+07-01-26.txt | Delta1Lyrae | (estrela ausente no arquivo) -> 44 17 41.3 / 11 23 00.2 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+07-28-26.txt | Delta1Lyrae | (estrela ausente no arquivo) -> 28 34 13.1 / 26 28 34.0 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+
+Total: 13 linha(s) preenchida(s) em 4 arquivo(s).

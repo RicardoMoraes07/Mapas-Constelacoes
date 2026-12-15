@@ -1,0 +1,268 @@
+LOG DA CONSTELAÇÃO: Lyra
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Lyra   |   Arquivos gerados: 31  (27 com dados da planilha, 4 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Lyra' (41 linhas), 'Lyra ' (114 linhas)  -> padronizado como 'Lyra' / pasta 'Lyra'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Lyra. Lista de estrelas copiada do dia 07/06/2026: Vega, ZetaLyrae, Sheliak, Sulafat, DeltaLyrae
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Lyra. Lista de estrelas copiada do dia 07/06/2026: Vega, ZetaLyrae, Sheliak, Sulafat, DeltaLyrae
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Lyra. Lista de estrelas copiada do dia 07/06/2026: Vega, ZetaLyrae, Sheliak, Sulafat, DeltaLyrae
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Lyra. Lista de estrelas copiada do dia 19/06/2026: Vega, ZetaLyrae, Sheliak, Sulafat, DeltaLyrae, Delta1Lyrae
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'Delta1Lyrae' ausente em 7 de 27 dias: 07/06/2026, 13/06/2026, 16/06/2026, 01/07/2026, 28/07/2026, 15/08/2026, 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [13/06/2026] aba '13062026 - Concluído'
+      - linha 430 DeltaLyrae: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [28/06/2026] aba '28062026 - concluído'
+      - linha 427 Vega: Altitude (38.16°) destoa da trajetória da estrela nos dias vizinhos em ~27° — possível erro de digitação
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 144 ZetaLyrae: Alt(sec): segundos com 2 casas decimais ('01.30') — esperado 1
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 117 DeltaLyrae: Az(sec): segundos com 2 casas decimais ('08.30') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 273 Vega: [49 | 56 | 35.4 | -2 | 45 | 37.4] -> [49 | 56 | 35.4 | -2 | 45 | 37.4]
+      linha 274 ZetaLyrae: Alt(sec): célula convertida pelo Excel em data (05/04/2026) -> reconstruída como '5.4'
+      linha 274 ZetaLyrae: [51 | 35 | 40.0 | -4 | 5 | 05/04/2026] -> [51 | 35 | 40.0 | -4 | 5 | 5.4]
+      linha 275 Sheliak: [55 | 57 | 41.9 | -3 | 32 | 48.9] -> [55 | 57 | 41.9 | -3 | 32 | 48.9]
+      linha 276 Sulafat: Alt(sec): célula convertida pelo Excel em data (03/09/2026) -> reconstruída como '3.9'
+      linha 276 Sulafat: [57 | 12 | 37.2 | -5 | 19 | 03/09/2026] -> [57 | 12 | 37.2 | -5 | 19 | 3.9]
+      linha 277 DeltaLyrae: [52 | 54 | 40.4 | -5 | 48 | 13.0] -> [52 | 54 | 40.4 | -5 | 48 | 13.0]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 428 Vega: [48° | 02' | 38.9" | 01° | 28' | 50.0"] -> [48 | 02 | 38.9 | 01 | 28 | 50.0]
+      linha 429 ZetaLyrae: [49° | 45' | 23.4" | 00° | 40' | 12.6"] -> [49 | 45 | 23.4 | 00 | 40 | 12.6]
+      linha 430 DeltaLyrae: [51° | 10' | 06.1" | -00° | 36' | 00.3"] -> [51 | 10 | 06.1 | -00 | 36 | 00.3]
+      linha 431 Sulafat: [55° | 24' | 37.3" | 00° | 01' | 28.5"] -> [55 | 24 | 37.3 | 00 | 01 | 28.5]
+      linha 432 Sheliak: [54° | 04' | 40.4" | 01° | 17' | 34.3"] -> [54 | 04 | 40.4 | 01 | 17 | 34.3]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 268 Vega: [47 | 01 | 23.5 | 03 | 12 | 29.3] -> [47 | 01 | 23.5 | 03 | 12 | 29.3]
+      linha 269 ZetaLyrae: [48 | 45 | 58.0 | 02 | 21 | 18.8] -> [48 | 45 | 58.0 | 02 | 21 | 18.8]
+      linha 270 Sheliak: [53 | 04 | 08.1 | 03 | 11 | 18.7] -> [53 | 04 | 08.1 | 03 | 11 | 18.7]
+      linha 271 Sulafat: [54 | 26 | 37.7 | 01 | 46 | 05.7] -> [54 | 26 | 37.7 | 01 | 46 | 05.7]
+      linha 272 DeltaLyrae: [50 | 13 | 30.0 | 00 | 53 | 54.6] -> [50 | 13 | 30.0 | 00 | 53 | 54.6]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 428 Vega: [45° | 54' | 57.7" | 05° | 23' | 11.1"] -> [45 | 54 | 57.7 | 05 | 23 | 11.1]
+      linha 429 ZetaLyrae: [47° | 41' | 18.9" | 04° | 36' | 47.2"] -> [47 | 41 | 18.9 | 04 | 36 | 47.2]
+      linha 430 Sheliak: [51° | 58' | 23.2" | 05° | 33' | 40.3"] -> [51 | 58 | 23.2 | 05 | 33 | 40.3]
+      linha 431 Sulafat: [53° | 23' | 38.4" | 04° | 13' | 06.7"] -> [53 | 23 | 38.4 | 04 | 13 | 06.7]
+      linha 432 DeltaLyrae: [49° | 11' | 51.2" | 03° | 15' | 14.9"] -> [49 | 11 | 51.2 | 03 | 15 | 14.9]
+      linha 433 Delta1Lyrae: [49° | 03' | 47.2" | 03° | 21' | 25.9"] -> [49 | 03 | 47.2 | 03 | 21 | 25.9]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 265 Vega: [43 | 31 | 43.0 | 09 | 16 | 02.6] -> [43 | 31 | 43.0 | 09 | 16 | 02.6]
+      linha 266 ZetaLyrae: [45 | 22 | 09.0 | 08 | 36 | 07.8] -> [45 | 22 | 09.0 | 08 | 36 | 07.8]
+      linha 267 Sheliak: [49 | 37 | 15.5 | 09 | 50 | 02.6] -> [49 | 37 | 15.5 | 09 | 50 | 02.6]
+      linha 268 Sulafat: [51 | 08 | 11.4 | 08 | 33 | 17.2] -> [51 | 08 | 11.4 | 08 | 33 | 17.2]
+      linha 269 DeltaLyrae: [46 | 58 | 44.6 | 07 | 18 | 37.5] -> [46 | 58 | 44.6 | 07 | 18 | 37.5]
+      linha 270 Delta1Lyrae: [46 | 50 | 13.2 | 07 | 24 | 28.5] -> [46 | 50 | 13.2 | 07 | 24 | 28.5]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 427 Vega: Az(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 427 Vega: [42 | 11 | 16/09/2026 | 38 | 9 | 34.4] -> [42 | 11 | 16.9 | 38 | 9 | 34.4]
+      linha 428 ZetaLyrae: [44 | 3 | 47.7 | 10 | 33 | 36.1] -> [44 | 3 | 47.7 | 10 | 33 | 36.1]
+      linha 429 Sheliak: Alt(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 429 Sheliak: [48 | 17 | 43.3 | 11 | 56 | 21/08/2026] -> [48 | 17 | 43.3 | 11 | 56 | 21.8]
+      linha 430 Sulafat: [49 | 51 | 49.8 | 10 | 42 | 27.0] -> [49 | 51 | 49.8 | 10 | 42 | 27.0]
+      linha 431 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (19/04/2026) -> reconstruída como '19.4'
+      linha 431 DeltaLyrae: [45 | 43 | 41.4 | 9 | 19 | 19/04/2026] -> [45 | 43 | 41.4 | 9 | 19 | 19.4]
+      linha 432 Delta1Lyrae: [45 | 34 | 55.0 | 9 | 24 | 53.7] -> [45 | 34 | 55.0 | 9 | 24 | 53.7]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 99 Vega: [40 | 49 | 1.5 | 12 | 56 | 36.7] -> [40 | 49 | 1.5 | 12 | 56 | 36.7]
+      linha 100 ZetaLyrae: Alt(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 100 ZetaLyrae: [42 | 43 | 34.2 | 12 | 24 | 21/07/2026] -> [42 | 43 | 34.2 | 12 | 24 | 21.7]
+      linha 101 DeltaLyrae: [44 | 26 | 42.4 | 11 | 12 | 55.1] -> [44 | 26 | 42.4 | 11 | 12 | 55.1]
+      linha 102 Sulafat: [48 | 33 | 38.0 | 12 | 44 | 41.8] -> [48 | 33 | 38.0 | 12 | 44 | 41.8]
+      linha 103 Sheliak: Az(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 103 Sheliak: [46 | 56 | 21/08/2026 | 13 | 56 | 5.5] -> [46 | 56 | 21.8 | 13 | 56 | 5.5]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 408 Vega: Az(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 408 Vega: Alt(sec): célula convertida pelo Excel em data (25/07/2026) -> reconstruída como '25.7'
+      linha 408 Vega: [39 | 20 | 23/02/2026 | 14 | 48 | 25/07/2026] -> [39 | 20 | 23.2 | 14 | 48 | 25.7]
+      linha 409 ZetaLyrae: [41 | 17 | 00.3 | 14 | 20 | 33.4] -> [41 | 17 | 00.3 | 14 | 20 | 33.4]
+      linha 410 Sheliak: Az(sec): célula convertida pelo Excel em data (22/04/2026) -> reconstruída como '22.4'
+      linha 410 Sheliak: [45 | 28 | 22/04/2026 | 16 | 0 | 44.4] -> [45 | 28 | 22.4 | 16 | 0 | 44.4]
+      linha 411 Sulafat: Az(sec): célula convertida pelo Excel em data (01/06/2026) -> reconstruída como '1.6'
+      linha 411 Sulafat: [47 | 9 | 01/06/2026 | 14 | 52 | 53.8] -> [47 | 9 | 1.6 | 14 | 52 | 53.8]
+      linha 412 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 412 DeltaLyrae: [43 | 3 | 33.2 | 13 | 13 | 10/07/2026] -> [43 | 3 | 33.2 | 13 | 13 | 10.7]
+      linha 413 Delta1Lyrae: Az(sec): célula convertida pelo Excel em data (16/06/2026) -> reconstruída como '16.6'
+      linha 413 Delta1Lyrae: Alt(sec): célula convertida pelo Excel em data (09/03/2026) -> reconstruída como '9.3'
+      linha 413 Delta1Lyrae: [42 | 54 | 16/06/2026 | 13 | 18 | 09/03/2026] -> [42 | 54 | 16.6 | 13 | 18 | 9.3]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 434 Vega: [37 | 44 | 53.4 | 16 | 32 | 05.6"] -> [37 | 44 | 53.4 | 16 | 32 | 05.6]
+      linha 435 ZetaLyrae: [39 | 43 | 34.9 | 16 | 8 | 44.2] -> [39 | 43 | 34.9 | 16 | 8 | 44.2]
+      linha 436 Sheliak: Alt(sec): célula convertida pelo Excel em data (13/09/2026) -> reconstruída como '13.9'
+      linha 436 Sheliak: [43 | 53 | 06.8" | 17 | 58 | 13/09/2026] -> [43 | 53 | 06.8 | 17 | 58 | 13.9]
+      linha 437 Sulafat: Az(sec): célula convertida pelo Excel em data (21/03/2026) -> reconstruída como '21.3'
+      linha 437 Sulafat: [45 | 37 | 21/03/2026 | 16 | 53 | 56.3] -> [45 | 37 | 21.3 | 16 | 53 | 56.3]
+      linha 438 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (21/07/2026) -> reconstruída como '21.7'
+      linha 438 DeltaLyrae: [41 | 33 | 41.0 | 15 | 5 | 21/07/2026] -> [41 | 33 | 41.0 | 15 | 5 | 21.7]
+      linha 439 Delta1Lyrae: [41 | 24 | 08.3" | 15 | 9 | 59.6] -> [41 | 24 | 08.3 | 15 | 9 | 59.6]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 180 Vega: [36 | 7 | 50.1 | 18 | 10 | 34.0] -> [36 | 7 | 50.1 | 18 | 10 | 34.0]
+      linha 181 ZetaLyrae: Az(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 181 ZetaLyrae: [38 | 8 | 30/09/2026 | 17 | 51 | 37.5] -> [38 | 8 | 30.9 | 17 | 51 | 37.5]
+      linha 182 Sheliak: Alt(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 182 Sheliak: [42 | 16 | 6.7 | 19 | 50 | 22/06/2026] -> [42 | 16 | 6.7 | 19 | 50 | 22.6]
+      linha 183 Sulafat: Alt(sec): célula convertida pelo Excel em data (30/05/2026) -> reconstruída como '30.5'
+      linha 183 Sulafat: [44 | 3 | 55.7 | 18 | 49 | 30/05/2026] -> [44 | 3 | 55.7 | 18 | 49 | 30.5]
+      linha 184 DeltaLyrae: [40 | 2 | 6 | 16 | 52 | 5.8] -> [40 | 2 | 6 | 16 | 52 | 5.8]
+      linha 185 Delta1Lyrae: Az(sec): célula convertida pelo Excel em data (17/05/2026) -> reconstruída como '17.5'
+      linha 185 Delta1Lyrae: Alt(sec): célula convertida pelo Excel em data (23/09/2026) -> reconstruída como '23.9'
+      linha 185 Delta1Lyrae: [39 | 52 | 17/05/2026 | 16 | 56 | 23/09/2026] -> [39 | 52 | 17.5 | 16 | 56 | 23.9]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 283 Vega: [34 | 23 | 40.5 | 19 | 50 | 01.1] -> [34 | 23 | 40.5 | 19 | 50 | 01.1]
+      linha 284 ZetaLyrae: [36 | 26 | 17.2 | 19 | 35 | 54.0] -> [36 | 26 | 17.2 | 19 | 35 | 54.0]
+      linha 285 Sheliak: [40 | 31 | 21.5 | 21 | 43 | 42.3] -> [40 | 31 | 21.5 | 21 | 43 | 42.3]
+      linha 286 Sulafat: [42 | 22 | 55.7 | 20 | 46 | 54.6] -> [42 | 22 | 55.7 | 20 | 46 | 54.6]
+      linha 287 DeltaLyrae: [38 | 23 | 27.6 | 18 | 40 | 55.6] -> [38 | 23 | 27.6 | 18 | 40 | 55.6]
+      linha 288 Delta1Lyrae: [38 | 13 | 22.9 | 18 | 44 | 50.5] -> [38 | 13 | 22.9 | 18 | 44 | 50.5]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 427 Vega: [32 | 34 | 51.7 | 21 | 21 | 57.7] -> [32 | 34 | 51.7 | 21 | 21 | 57.7]
+      linha 428 ZetaLyrae: Az(sec): célula convertida pelo Excel em data (16/02/2026) -> reconstruída como '16.2'
+      linha 428 ZetaLyrae: [34 | 39 | 16/02/2026 | 21 | 12 | 46.6] -> [34 | 39 | 16.2 | 21 | 12 | 46.6]
+      linha 429 Sheliak: Az(sec): célula convertida pelo Excel em data (16/04/2026) -> reconstruída como '16.4'
+      linha 429 Sheliak: [38 | 41 | 16/04/2026 | 23 | 29 | 57.1] -> [38 | 41 | 16.4 | 23 | 29 | 57.1]
+      linha 430 Sulafat: [40 | 36 | 39.3 | 22 | 37 | 20.0] -> [40 | 36 | 39.3 | 22 | 37 | 20.0]
+      linha 431 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (26/08/2026) -> reconstruída como '26.8'
+      linha 431 DeltaLyrae: [36 | 40 | 01.2" | 20 | 22 | 26/08/2026] -> [36 | 40 | 01.2 | 20 | 22 | 26.8]
+      linha 432 Delta1Lyrae: [36 | 29 | 40.4 | 20 | 25 | 57.2] -> [36 | 29 | 40.4 | 20 | 25 | 57.2]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 392 Vega: Az(sec): célula convertida pelo Excel em data (09/02/2026) -> reconstruída como '9.2'
+      linha 392 Vega: [30 | 39 | 09/02/2026 | 22 | 50 | 41.1] -> [30 | 39 | 9.2 | 22 | 50 | 41.1]
+      linha 393 ZetaLyrae: Az(sec): célula convertida pelo Excel em data (13/07/2026) -> reconstruída como '13.7'
+      linha 393 ZetaLyrae: [32 | 45 | 13/07/2026 | 22 | 46 | 40.3] -> [32 | 45 | 13.7 | 22 | 46 | 40.3]
+      linha 394 Sheliak: Az(sec): célula convertida pelo Excel em data (28/03/2026) -> reconstruída como '28.3'
+      linha 394 Sheliak: [36 | 43 | 28/03/2026 | 25 | 13 | 27.0] -> [36 | 43 | 28.3 | 25 | 13 | 27.0]
+      linha 395 Sulafat: Alt(sec): célula convertida pelo Excel em data (18/08/2026) -> reconstruída como '18.8'
+      linha 395 Sulafat: [38 | 42 | 46.4 | 24 | 25 | 18/08/2026] -> [38 | 42 | 46.4 | 24 | 25 | 18.8]
+      linha 396 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (15/02/2026) -> reconstruída como '15.2'
+      linha 396 DeltaLyrae: [34 | 49 | 34.9 | 22 | 1 | 15/02/2026] -> [34 | 49 | 34.9 | 22 | 1 | 15.2]
+      linha 397 Delta1Lyrae: Alt(sec): célula convertida pelo Excel em data (21/06/2026) -> reconstruída como '21.6'
+      linha 397 Delta1Lyrae: [34 | 38 | 57.9 | 22 | 4 | 21/06/2026] -> [34 | 38 | 57.9 | 22 | 4 | 21.6]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 280 Vega: [28 | 38 | 42.0 | 24 | 13 | 27.9] -> [28 | 38 | 42.0 | 24 | 13 | 27.9]
+      linha 281 ZetaLyrae: [30 | 46 | 13.1 | 24 | 14 | 46.2] -> [30 | 46 | 13.1 | 24 | 14 | 46.2]
+      linha 282 Sheliak: [34 | 39 | 56.0 | 26 | 51 | 10.6] -> [34 | 39 | 56.0 | 26 | 51 | 10.6]
+      linha 283 Sulafat: [36 | 43 | 08.7 | 26 | 07 | 46.2] -> [36 | 43 | 08.7 | 26 | 07 | 46.2]
+      linha 284 DeltaLyrae: [32 | 54 | 04.9 | 23 | 34 | 30.5] -> [32 | 54 | 04.9 | 23 | 34 | 30.5]
+      linha 285 Delta1Lyrae: [32 | 43 | 12.2 | 23 | 37 | 10.8] -> [32 | 43 | 12.2 | 23 | 37 | 10.8]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 427 Vega: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 427 Vega: [26 | 30 | 27/05/2026 | 25 | 30 | 02.0] -> [26 | 30 | 27.5 | 25 | 30 | 02.0]
+      linha 428 ZetaLyrae: [28 | 39 | 07.7" | 25 | 36 | 57.0] -> [28 | 39 | 07.7 | 25 | 36 | 57.0]
+      linha 429 Sheliak: Az(sec): célula convertida pelo Excel em data (10/06/2026) -> reconstruída como '10.6'
+      linha 429 Sheliak: Alt(sec): célula convertida pelo Excel em data (10/05/2026) -> reconstruída como '10.5'
+      linha 429 Sheliak: [32 | 27 | 10/06/2026 | 28 | 23 | 10/05/2026] -> [32 | 27 | 10.6 | 28 | 23 | 10.5]
+      linha 430 Sulafat: Az(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 430 Sulafat: [34 | 34 | 17/06/2026 | 27 | 44 | 55.3] -> [34 | 34 | 17.6 | 27 | 44 | 55.3]
+      linha 431 DeltaLyrae: Az(sec): célula convertida pelo Excel em data (24/04/2026) -> reconstruída como '24.4'
+      linha 431 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (14/06/2026) -> reconstruída como '14.6'
+      linha 431 DeltaLyrae: [30 | 50 | 24/04/2026 | 25 | 2 | 14/06/2026] -> [30 | 50 | 24.4 | 25 | 2 | 14.6]
+      linha 432 Delta1Lyrae: Az(sec): célula convertida pelo Excel em data (16/07/2026) -> reconstruída como '16.7'
+      linha 432 Delta1Lyrae: Alt(sec): célula convertida pelo Excel em data (26/09/2026) -> reconstruída como '26.9'
+      linha 432 Delta1Lyrae: [30 | 39 | 16/07/2026 | 25 | 4 | 26/09/2026] -> [30 | 39 | 16.7 | 25 | 4 | 26.9]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 143 Vega: [24 | 21 | 32.3 | 26 | 41 | 34.3] -> [24 | 21 | 32.3 | 26 | 41 | 34.3]
+      linha 144 ZetaLyrae: Az(sec): célula convertida pelo Excel em data (06/10/2026) -> reconstruída como '6.1'
+      linha 144 ZetaLyrae: [26 | 31 | 06/10/2026 | 26 | 54 | 01.30] -> [26 | 31 | 6.1 | 26 | 54 | 01.30]
+      linha 145 Sheliak: [30 | 12 | 57.3 | 29 | 49 | 49.7] -> [30 | 12 | 57.3 | 29 | 49 | 49.7]
+      linha 146 Sulafat: [32 | 23 | 49.4 | 29 | 16 | 43.3] -> [32 | 23 | 49.4 | 29 | 16 | 43.3]
+      linha 147 DeltaLyrae: [28 | 45 | 34.9 | 26 | 24 | 49.9] -> [28 | 45 | 34.9 | 26 | 24 | 49.9]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 278 Vega: [22 | 05 | 03.6 | 27 | 49 | 30.8] -> [22 | 05 | 03.6 | 27 | 49 | 30.8]
+      linha 279 ZetaLyrae: [24 | 15 | 06.6 | 28 | 07 | 43.5] -> [24 | 15 | 06.6 | 28 | 07 | 43.5]
+      linha 280 Sheliak: [27 | 49 | 24.2 | 31 | 12 | 49.3] -> [27 | 49 | 24.2 | 31 | 12 | 49.3]
+      linha 281 Sulafat: [30 | 03 | 53.3 | 30 | 45 | 20.9] -> [30 | 03 | 53.3 | 30 | 45 | 20.9]
+      linha 282 DeltaLyrae: [26 | 32 | 34.3 | 27 | 44 | 30.5] -> [26 | 32 | 34.3 | 27 | 44 | 30.5]
+      linha 283 Delta1Lyrae: [26 | 20 | 59.6 | 27 | 45 | 45.1] -> [26 | 20 | 59.6 | 27 | 45 | 45.1]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 279 Vega: [19 | 41 | 06.6 | 28 | 47 | 50.5] -> [19 | 41 | 06.6 | 28 | 47 | 50.5]
+      linha 280 ZetaLyrae: [21 | 51 | 08.7 | 29 | 12 | 03.6] -> [21 | 51 | 08.7 | 29 | 12 | 03.6]
+      linha 281 Sheliak: [25 | 16 | 21.6 | 32 | 26 | 38.7] -> [25 | 16 | 21.6 | 32 | 26 | 38.7]
+      linha 282 Sulafat: [27 | 34 | 12.6 | 32 | 05 | 11.5] -> [27 | 34 | 12.6 | 32 | 05 | 11.5]
+      linha 283 DeltaLyrae: [24 | 11 | 15.9 | 28 | 55 | 09.3] -> [24 | 11 | 15.9 | 28 | 55 | 09.3]
+      linha 284 Delta1Lyrae: [23 | 59 | 30.1 | 28 | 55 | 52.2] -> [23 | 59 | 30.1 | 28 | 55 | 52.2]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 273 Vega: [17 | 17 | 24.9 | 29 | 42 | 51.6] -> [17 | 17 | 24.9 | 29 | 42 | 51.6]
+      linha 274 ZetaLyrae: [19 | 27 | 04.1 | 30 | 12 | 56.3] -> [19 | 27 | 04.1 | 30 | 12 | 56.3]
+      linha 275 Sheliak: [22 | 42 | 30.3 | 33 | 36 | 24.0] -> [22 | 42 | 30.3 | 33 | 36 | 24.0]
+      linha 276 Sulafat: [25 | 03 | 23.7 | 33 | 20 | 58.5] -> [25 | 03 | 23.7 | 33 | 20 | 58.5]
+      linha 277 DeltaLyrae: [21 | 49 | 29.7 | 30 | 02 | 18.2] -> [21 | 49 | 29.7 | 30 | 02 | 18.2]
+      linha 278 Delta1Lyrae: [21 | 37 | 34.5 | 30 | 02 | 29.9] -> [21 | 37 | 34.5 | 30 | 02 | 29.9]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 272 Vega: [14 | 46 | 55.9 | 30 | 29 | 04.5] -> [14 | 46 | 55.9 | 30 | 29 | 04.5]
+      linha 273 ZetaLyrae: [16 | 55 | 35.7 | 31 | 05 | 11.1] -> [16 | 55 | 35.7 | 31 | 05 | 11.1]
+      linha 274 Sheliak: [19 | 59 | 36.2 | 34 | 37 | 23.9] -> [19 | 59 | 36.2 | 34 | 37 | 23.9]
+      linha 275 Sulafat: [22 | 23 | 05.6 | 34 | 28 | 23.2] -> [22 | 23 | 05.6 | 34 | 28 | 23.2]
+      linha 276 DeltaLyrae: [19 | 19 | 51.1 | 31 | 01 | 09.2] -> [19 | 19 | 51.1 | 31 | 01 | 09.2]
+      linha 277 Delta1Lyrae: [19 | 07 | 48.9 | 31 | 00 | 48.0] -> [19 | 07 | 48.9 | 31 | 00 | 48.0]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 277 Vega: [12 | 13 | 53.6 | 31 | 08 | 43.4] -> [12 | 13 | 53.6 | 31 | 08 | 43.4]
+      linha 278 ZetaLyrae: [14 | 21 | 00.5 | 31 | 50 | 49.5] -> [14 | 21 | 00.5 | 31 | 50 | 49.5]
+      linha 279 Sheliak: [17 | 12 | 21.4 | 35 | 31 | 14.9] -> [17 | 12 | 21.4 | 35 | 31 | 14.9]
+      linha 280 Sulafat: [19 | 37 | 54.9 | 35 | 28 | 49.1] -> [19 | 37 | 54.9 | 35 | 28 | 49.1]
+      linha 281 DeltaLyrae: [16 | 46 | 34.0 | 31 | 53 | 30.4] -> [16 | 46 | 34.0 | 31 | 53 | 30.4]
+      linha 282 Delta1Lyrae: [16 | 34 | 37.6 | 31 | 52 | 35.9] -> [16 | 34 | 37.6 | 31 | 52 | 35.9]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 113 Vega: [9 | 35 | 00.7 | 31 | 38 | 33.5] -> [9 | 35 | 00.7 | 31 | 38 | 33.5]
+      linha 114 ZetaLyrae: [11 | 39 | 53.7 | 32 | 26 | 46.9] -> [11 | 39 | 53.7 | 32 | 26 | 46.9]
+      linha 115 Sheliak: Alt(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 115 Sheliak: [14 | 16 | 57.9 | 36 | 15 | 15/03/2026] -> [14 | 16 | 57.9 | 36 | 15 | 15.3]
+      linha 116 Sulafat: [16 | 43 | 57.2 | 36 | 19 | 43.5] -> [16 | 43 | 57.2 | 36 | 19 | 43.5]
+      linha 117 DeltaLyrae: Alt(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 117 DeltaLyrae: [14 | 6 | 08.30 | 32 | 36 | 26/04/2026] -> [14 | 6 | 08.30 | 32 | 36 | 26.4]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 246 Sheliak: [11 | 19 | 51.1 | 36 | 52 | 24.0] -> [11 | 19 | 51.1 | 36 | 52 | 24.0]
+      linha 247 Sulafat: [13 | 47 | 33.3 | 37 | 3 | 48.2] -> [13 | 47 | 33.3 | 37 | 3 | 48.2]
+      linha 248 DeltaLyrae: [11 | 24 | 21.0 | 33 | 13 | 26.0] -> [11 | 24 | 21.0 | 33 | 13 | 26.0]
+      linha 249 ZetaLyrae: Az(sec): célula convertida pelo Excel em data (04/02/2026) -> reconstruída como '4.2'
+      linha 249 ZetaLyrae: [8 | 58 | 04/02/2026 | 32 | 56 | 49.4] -> [8 | 58 | 4.2 | 32 | 56 | 49.4]
+      linha 250 Vega: [6 | 56 | 00.0 | 32 | 2 | 41.3] -> [6 | 56 | 00.0 | 32 | 2 | 41.3]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 262 Vega: [04 | 12 | 31.7 | 32 | 20 | 30.8] -> [04 | 12 | 31.7 | 32 | 20 | 30.8]
+      linha 263 ZetaLyrae: [06 | 11 | 05.3 | 33 | 20 | 28.9] -> [06 | 11 | 05.3 | 33 | 20 | 28.9]
+      linha 264 Sheliak: [08 | 16 | 09.5 | 37 | 22 | 21.2] -> [08 | 16 | 09.5 | 37 | 22 | 21.2]
+      linha 265 Sulafat: [10 | 43 | 46.3 | 37 | 40 | 53.0] -> [10 | 43 | 46.3 | 37 | 40 | 53.0]
+      linha 266 DeltaLyrae: [08 | 36 | 40.8 | 33 | 44 | 10.6] -> [08 | 36 | 40.8 | 33 | 44 | 10.6]
+      linha 267 Delta1Lyrae: [08 | 24 | 41.2 | 33 | 41 | 32.1] -> [08 | 24 | 41.2 | 33 | 41 | 32.1]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 258 Vega: [01 | 29 | 07.8 | 32 | 28 | 49.3] -> [01 | 29 | 07.8 | 32 | 28 | 49.3]
+      linha 259 ZetaLyrae: [03 | 23 | 35.1 | 33 | 34 | 28.0] -> [03 | 23 | 35.1 | 33 | 34 | 28.0]
+      linha 260 Sheliak: [08 | 11 | 04.9 | 37 | 41 | 59.8] -> [08 | 11 | 04.9 | 37 | 41 | 59.8]
+      linha 261 Sulafat: [07 | 37 | 45.3 | 38 | 07 | 38.8] -> [07 | 37 | 45.3 | 38 | 07 | 38.8]
+      linha 262 DeltaLyrae: [05 | 47 | 45.4 | 34 | 05 | 12.1] -> [05 | 47 | 45.4 | 34 | 05 | 12.1]
+      linha 263 Delta1Lyrae: [05 | 35 | 55.3 | 34 | 01 | 58.9] -> [05 | 35 | 55.3 | 34 | 01 | 58.9]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 311 Vega: [358 | 45 | 17.0 | 32 | 29 | 01.3] -> [358 | 45 | 17.0 | 32 | 29 | 01.3]
+      linha 312 ZetaLyrae: [00 | 35 | 02.6 | 33 | 40 | 09.0] -> [00 | 35 | 02.6 | 33 | 40 | 09.0]
+      linha 313 Sheliak: [02 | 04 | 10.5 | 37 | 52 | 29.9] -> [02 | 04 | 10.5 | 37 | 52 | 29.9]
+      linha 314 Sulafat: [04 | 29 | 01.5 | 38 | 25 | 14.9] -> [04 | 29 | 01.5 | 38 | 25 | 14.9]
+      linha 315 DeltaLyrae: [02 | 57 | 03.0 | 34 | 17 | 52.0] -> [02 | 57 | 03.0 | 34 | 17 | 52.0]
+      linha 316 Delta1Lyrae: [02 | 45 | 26.1 | 34 | 14 | 04.5] -> [02 | 45 | 26.1 | 34 | 14 | 04.5]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 315 Vega: [356 | 01 | 46.8 | 32 | 21 | 32.7] -> [356 | 01 | 46.8 | 32 | 21 | 32.7]
+      linha 316 ZetaLyrae: [357 | 46 | 18.5 | 33 | 37 | 53.9] -> [357 | 46 | 18.5 | 33 | 37 | 53.9]
+      linha 317 Sheliak: [358 | 56 | 31.1 | 37 | 54 | 07.1] -> [358 | 56 | 31.1 | 37 | 54 | 07.1]
+      linha 318 Sulafat: [01 | 18 | 39.9 | 38 | 33 | 52.4] -> [01 | 18 | 39.9 | 38 | 33 | 52.4]
+      linha 319 DeltaLyrae: [00 | 05 | 25.0 | 34 | 22 | 28.6] -> [00 | 05 | 25.0 | 34 | 22 | 28.6]
+      linha 320 Delta1Lyrae: [359 | 54 | 05.1 | 34 | 18 | 07.6] -> [359 | 54 | 05.1 | 34 | 18 | 07.6]

@@ -1,0 +1,7 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Vega	30/08/2026	356	01	46.8	32	21	32.7
+ZetaLyrae	30/08/2026	357	46	18.5	33	37	53.9
+Sheliak	30/08/2026	358	56	31.1	37	54	07.1
+Sulafat	30/08/2026	01	18	39.9	38	33	52.4
+DeltaLyrae	30/08/2026	00	05	25.0	34	22	28.6
+Delta1Lyrae	30/08/2026	359	54	05.1	34	18	07.6
