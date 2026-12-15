@@ -1,0 +1,8 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Naos	22/06/2026	230	27	21.8	8	30	33.1
+SigmaPuppis	22/06/2026	225	9	50.6	3	34	43.7
+TauPuppis	22/06/2026	215	40	38.2	0	42	7
+NuPuppis	22/06/2026	221	2	34.3	-4	49	51.4
+PiPuppis	22/06/2026	229	56	28.8	-1	0	7.9
+XiPuppis	22/06/2026	243	51	42.1	0	45	35.2
+Tureis	22/06/2026	245	45	29.4	4	29	31.8
