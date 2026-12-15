@@ -1,0 +1,13 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+MuSerpentis	01/07/2026	41	45	36.6	70	6	13.3
+EpsilonSerpentis	01/07/2026	31	3	57.9	63	22	48.0
+Unukalhai	01/07/2026	25	56	3.6	62	23	17.7
+DeltaSerpentis	01/07/2026	18	22	32.9	59	23	59.4
+BetaSerpentis	01/07/2026	20	16	23.2	53	52	52.5
+KappaSerpentis	01/07/2026	19	41	47.3	51	6	58.6
+GammaSerpentis	01/07/2026	23	58	27.2	52	44	44.6
+ThetaSerpentis	01/07/2026	74	58	55.1	26	52	16.9
+EtaSerpentis	01/07/2026	78	48	27.5	37	39	13.0
+OmicronSerpentis	01/07/2026	87	49	11.0	50	6	39.3
+XiSerpentis	01/07/2026	91	24	52.7	51	33	5.7
+NuSerpentis	01/07/2026	85	47	16.0	54	58	25.9

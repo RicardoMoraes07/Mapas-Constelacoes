@@ -1,0 +1,581 @@
+LOG DA CONSTELAÇÃO: Serpens
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Serpens   |   Arquivos gerados: 31  (31 com dados da planilha, 0 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Serpens' (380 linhas)  -> padronizado como 'Serpens' / pasta 'Serpens'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   Nenhum — a constelação aparece em todos os dias.
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'DeltaSerpentis' (30 dia(s)) e 'DeltaSerpentisA' (1 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'DeltaSerpentis': 01/06/2026, 07/06/2026, 10/06/2026, 13/06/2026, 16/06/2026, 19/06/2026, 22/06/2026, 25/06/2026, 28/06/2026, 01/07/2026, 04/07/2026, 07/07/2026, 10/07/2026, 13/07/2026, 16/07/2026, 19/07/2026, 22/07/2026, 25/07/2026, 28/07/2026, 31/07/2026, 03/08/2026, 06/08/2026, 09/08/2026, 12/08/2026, 15/08/2026, 18/08/2026, 21/08/2026, 24/08/2026, 27/08/2026, 30/08/2026
+        'DeltaSerpentisA': 04/06/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'Alya' aparece só em 1 de 31 dias: 04/06/2026
+   'DeltaSerpentis' ausente em 1 de 31 dias: 04/06/2026
+   'DeltaSerpentisA' aparece só em 1 de 31 dias: 04/06/2026
+   'EtaSerpentis' ausente em 1 de 31 dias: 18/08/2026
+   'NuSerpentis' ausente em 1 de 31 dias: 18/08/2026
+   'OmegaSerpentis' aparece só em 12 de 31 dias: 01/06/2026, 10/06/2026, 19/06/2026, 25/06/2026, 28/06/2026, 07/07/2026, 13/07/2026, 16/07/2026, 22/07/2026, 25/07/2026, 03/08/2026, 12/08/2026
+   'OmicronSerpentis' ausente em 1 de 31 dias: 18/08/2026
+   'ThetaSerpentis' ausente em 1 de 31 dias: 18/08/2026
+   'XiSerpentis' ausente em 1 de 31 dias: 18/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [04/06/2026] aba '04062026-Concluído'
+      - linha 107 Alya: Az(deg) vazio — preenchido com -90 (verificar)
+      - linha 107 Alya: Az(min) vazio — preenchido com -90 (verificar)
+      - linha 107 Alya: Az(sec) vazio — preenchido com -90 (verificar)
+      - linha 107 Alya: Alt(deg) vazio — preenchido com -90 (verificar)
+      - linha 107 Alya: Alt(min) vazio — preenchido com -90 (verificar)
+      - linha 107 Alya: Alt(sec) vazio — preenchido com -90 (verificar)
+   [28/07/2026] aba '28072026- Concluído'
+      - linha 72 EtaSerpentis: Az(sec): segundos com 2 casas decimais ('08.40') — esperado 1
+      - linha 75 NuSerpentis: Alt(sec): segundos com 2 casas decimais ('02.70') — esperado 1
+   [06/08/2026] aba '06082026 - concluído'
+      - linha 400 OmicronSerpentis: Altitude (32.06°) destoa da trajetória da estrela nos dias vizinhos em ~50° — possível erro de digitação
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 39 DeltaSerpentis: Az(sec): segundos com 2 casas decimais ('05.60') — esperado 1
+      - linha 40 BetaSerpentis: Az(sec): segundos com 2 casas decimais ('02.60') — esperado 1
+      - linha 43 ThetaSerpentis: Alt(sec): segundos com 2 casas decimais ('02.40') — esperado 1
+      - linha 46 XiSerpentis: Azimute (308.75°) destoa da trajetória da estrela nos dias vizinhos em ~13° — possível erro de digitação
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 442 MuSerpentis: [75° | 15' | 00.7" | 45 | 38' | 29.6"] -> [75 | 15 | 00.7 | 45 | 38 | 29.6]
+      linha 443 OmegaSerpentis: [68° | 16' | 07.0" | 43 | 02' | 25.6"] -> [68 | 16 | 07.0 | 43 | 02 | 25.6]
+      linha 444 EpsilonSerpentis: [65° | 39' | 14.3" | 41 | 49' | 00.5"] -> [65 | 39 | 14.3 | 41 | 49 | 00.5]
+      linha 445 Unukalhai: [62° | 16' | 35.7" | 42 | 12' | 10.2"] -> [62 | 16 | 35.7 | 42 | 12 | 10.2]
+      linha 446 DeltaSerpentis: [55° | 55' | 59.4" | 41 | 47' | 19.8"] -> [55 | 55 | 59.4 | 41 | 47 | 19.8]
+      linha 447 BetaSerpentis: [53° | 07' | 21.7" | 36 | 36' | 56.8"] -> [53 | 07 | 21.7 | 36 | 36 | 56.8]
+      linha 448 KappaSerpentis: [50° | 58' | 54.7" | 34 | 26' | 32.7"] -> [50 | 58 | 54.7 | 34 | 26 | 32.7]
+      linha 449 GammaSerpentis: [54° | 44' | 24.1" | 34 | 30' | 33.5"] -> [54 | 44 | 24.1 | 34 | 30 | 33.5]
+      linha 450 ThetaSerpentis: [85° | 45' | 30.9" | 0 | 06' | 45.8] -> [85 | 45 | 30.9 | 0 | 06 | 45.8]
+      linha 451 EtaSerpentis: [89° | 43' | 10.7" | 9 | 56' | 29.2"] -> [89 | 43 | 10.7 | 9 | 56 | 29.2]
+      linha 452 OmicronSerpentis: [96° | 39' | 08.7" | 22 | 14' | 31.0"] -> [96 | 39 | 08.7 | 22 | 14 | 31.0]
+      linha 453 XiSerpentis: [99° | 03' | 10.6" | 23 | 46' | 11.8"] -> [99 | 03 | 10.6 | 23 | 46 | 11.8]
+      linha 454 NuSerpentis: [95° | 12' | 39.0" | 27 | 04' | 36.7"] -> [95 | 12 | 39.0 | 27 | 04 | 36.7]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 96 MuSerpentis: [73° | 33' | 50.9" | 48° | 18' | 43.7"] -> [73 | 33 | 50.9 | 48 | 18 | 43.7]
+      linha 97 EpsilonSerpentis: [63° | 38' | 59.1" | 44° | 19' | 48.7"] -> [63 | 38 | 59.1 | 44 | 19 | 48.7]
+      linha 98 Unukalhai: [60° | 07' | 04.1" | 44° | 38' | 34.7"] -> [60 | 07 | 04.1 | 44 | 38 | 34.7]
+      linha 99 DeltaSerpentisA: [53° | 32' | 51.6" | 44° | 04' | 06.2"] -> [53 | 32 | 51.6 | 44 | 04 | 06.2]
+      linha 100 BetaSerpentis: [50° | 53' | 56.3" | 38° | 49' | 05.7"] -> [50 | 53 | 56.3 | 38 | 49 | 05.7]
+      linha 101 KappaSerpentis: [48° | 48' | 01.3" | 36° | 34' | 54.0"] -> [48 | 48 | 01.3 | 36 | 34 | 54.0]
+      linha 102 GammaSerpentis: [52° | 39' | 27.0" | 36° | 45' | 34.6"] -> [52 | 39 | 27.0 | 36 | 45 | 34.6]
+      linha 103 NuSerpentis: [94° | 25' | 24.7" | 29° | 49' | 17.2"] -> [94 | 25 | 24.7 | 29 | 49 | 17.2]
+      linha 104 XiSerpentis: [98° | 19' | 56.0" | 26° | 29' | 19.5"] -> [98 | 19 | 56.0 | 26 | 29 | 19.5]
+      linha 105 OmicronSerpentis: [95° | 51' | 58.6" | 24° | 58' | 38.4"] -> [95 | 51 | 58.6 | 24 | 58 | 38.4]
+      linha 106 EtaSerpentis: [88° | 47' | 04.0" | 12° | 41' | 05.6"] -> [88 | 47 | 04.0 | 12 | 41 | 05.6]
+      linha 107 Alya: [ |  |  |  |  | ] -> [-90 | -90 | -90 | -90 | -90 | -90]
+      linha 108 ThetaSerpentis: [84° | 49' | 10.1" | 02° | 20' | 14.1"] -> [84 | 49 | 10.1 | 02 | 20 | 14.1]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 376 MuSerpentis: Az(sec): célula convertida pelo Excel em data (25/03/2026) -> reconstruída como '25.3'
+      linha 376 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 376 MuSerpentis: [71 | 53 | 25/03/2026 | 50 | 48 | 16/09/2026] -> [71 | 53 | 25.3 | 50 | 48 | 16.9]
+      linha 377 EpsilonSerpentis: [61 | 38 | 56.8 | 46 | 39 | 53.5] -> [61 | 38 | 56.8 | 46 | 39 | 53.5]
+      linha 378 Unukalhai: Az(sec): célula convertida pelo Excel em data (26/06/2026) -> reconstruída como '26.6'
+      linha 378 Unukalhai: Alt(sec): célula convertida pelo Excel em data (11/08/2026) -> reconstruída como '11.8'
+      linha 378 Unukalhai: [57 | 57 | 26/06/2026 | 46 | 54 | 11/08/2026] -> [57 | 57 | 26.6 | 46 | 54 | 11.8]
+      linha 379 DeltaSerpentis: Alt(sec): célula convertida pelo Excel em data (03/04/2026) -> reconstruída como '3.4'
+      linha 379 DeltaSerpentis: [51 | 9 | 38.6 | 46 | 10 | 03/04/2026] -> [51 | 9 | 38.6 | 46 | 10 | 3.4]
+      linha 380 BetaSerpentis: Az(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 380 BetaSerpentis: [48 | 41 | 29/04/2026 | 40 | 50 | 52.0] -> [48 | 41 | 29.4 | 40 | 50 | 52.0]
+      linha 381 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (28/02/2026) -> reconstruída como '28.2'
+      linha 381 KappaSerpentis: Alt(sec): célula convertida pelo Excel em data (06/05/2026) -> reconstruída como '6.5'
+      linha 381 KappaSerpentis: [46 | 38 | 28/02/2026 | 38 | 33 | 06/05/2026] -> [46 | 38 | 28.2 | 38 | 33 | 6.5]
+      linha 382 GammaSerpentis: Alt(sec): célula convertida pelo Excel em data (20/04/2026) -> reconstruída como '20.4'
+      linha 382 GammaSerpentis: [50 | 35 | 40.5 | 38 | 50 | 20/04/2026] -> [50 | 35 | 40.5 | 38 | 50 | 20.4]
+      linha 383 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 383 ThetaSerpentis: [83 | 56 | 11/05/2026 | 4 | 48 | 46.8] -> [83 | 56 | 11.5 | 4 | 48 | 46.8]
+      linha 384 EtaSerpentis: [87 | 54 | 53.1 | 15 | 15 | 30.2] -> [87 | 54 | 53.1 | 15 | 15 | 30.2]
+      linha 385 OmicronSerpentis: Alt(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 385 OmicronSerpentis: [95 | 9 | 32.0 | 27 | 32 | 13/01/2026] -> [95 | 9 | 32.0 | 27 | 32 | 13.1]
+      linha 386 XiSerpentis: [97 | 41 | 40.6 | 29 | 1 | 53.9] -> [97 | 41 | 40.6 | 29 | 1 | 53.9]
+      linha 387 NuSerpentis: Alt(sec): célula convertida pelo Excel em data (22/09/2026) -> reconstruída como '22.9'
+      linha 387 NuSerpentis: [93 | 42 | 51.1 | 32 | 23 | 22/09/2026] -> [93 | 42 | 51.1 | 32 | 23 | 22.9]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 417 MuSerpentis: [69° | 23' | 10.3" | 53° | 38' | 36.6"] -> [69 | 23 | 10.3 | 53 | 38 | 36.6]
+      linha 418 OmegaSerpentis: [61° | 36' | 38.9" | 50° | 39' | 03.2"] -> [61 | 36 | 38.9 | 50 | 39 | 03.2]
+      linha 419 EpsilonSerpentis: [58° | 48' | 11.8" | 49° | 15' | 04.1"] -> [58 | 48 | 11.8 | 49 | 15 | 04.1]
+      linha 420 Unukalhai: [54° | 54' | 47.1" | 49° | 22' | 33.6"] -> [54 | 54 | 47.1 | 49 | 22 | 33.6]
+      linha 421 DeltaSerpentis: [47° | 52' | 01.3" | 48° | 24' | 19.6"] -> [47 | 52 | 01.3 | 48 | 24 | 19.6]
+      linha 422 BetaSerpentis: [45° | 42' | 16.7" | 42° | 59' | 57.0"] -> [45 | 42 | 16.7 | 42 | 59 | 57.0]
+      linha 423 KappaSerpentis: [43° | 44' | 52.0" | 40° | 37' | 32.7"] -> [43 | 44 | 52.0 | 40 | 37 | 32.7]
+      linha 424 GammaSerpentis: [47° | 48' | 10.8" | 41° | 03' | 53.2"] -> [47 | 48 | 10.8 | 41 | 03 | 53.2]
+      linha 425 ThetaSerpentis: [82° | 50' | 59.2" | 07° | 46' | 47.5"] -> [82 | 50 | 59.2 | 07 | 46 | 47.5]
+      linha 426 EtaSerpentis: [86° | 47' | 52.3" | 18° | 17' | 45.1"] -> [86 | 47 | 52.3 | 18 | 17 | 45.1]
+      linha 427 OmicronSerpentis: [94° | 11' | 20.3" | 30° | 35' | 26.8"] -> [94 | 11 | 20.3 | 30 | 35 | 26.8]
+      linha 428 XiSerpentis: [96° | 48' | 35.2" | 32° | 04' | 38.8"] -> [96 | 48 | 35.2 | 32 | 04 | 38.8]
+      linha 429 NuSerpentis: [92° | 42' | 19.2" | 35° | 26' | 46.9"] -> [92 | 42 | 19.2 | 35 | 26 | 46.9]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 415 MuSerpentis: [67° | 02' | 54.1" | 56° | 13' | 24.9"] -> [67 | 02 | 54.1 | 56 | 13 | 24.9]
+      linha 416 EpsilonSerpentis: [56° | 06' | 52.9" | 51° | 36' | 08.6"] -> [56 | 06 | 52.9 | 51 | 36 | 08.6]
+      linha 417 Unukalhai: [52° | 01' | 32.8" | 51° | 37' | 15.4"] -> [52 | 01 | 32.8 | 51 | 37 | 15.4]
+      linha 418 DeltaSerpentis: [44° | 44' | 26.3" | 50° | 25' | 56.6"] -> [44 | 44 | 26.3 | 50 | 25 | 56.6]
+      linha 419 BetaSerpentis: [42° | 53' | 27.1" | 44° | 57' | 32.2"] -> [42 | 53 | 27.1 | 44 | 57 | 32.2]
+      linha 420 KappaSerpentis: [41° | 01' | 43.8" | 42° | 31' | 10.2"] -> [41 | 01 | 43.8 | 42 | 31 | 10.2]
+      linha 421 GammaSerpentis: [45° | 10' | 44.2" | 43° | 05' | 50.6"] -> [45 | 10 | 44.2 | 43 | 05 | 50.6]
+      linha 422 ThetaSerpentis: [81° | 51' | 40.7" | 10° | 29' | 46.8"] -> [81 | 51 | 40.7 | 10 | 29 | 46.8]
+      linha 423 EtaSerpentis: [85° | 48' | 47.7" | 21° | 02' | 52.1"] -> [85 | 48 | 47.7 | 21 | 02 | 52.1]
+      linha 424 OmicronSerpentis: [93° | 23' | 36.8" | 33° | 20' | 25.9"] -> [93 | 23 | 36.8 | 33 | 20 | 25.9]
+      linha 425 XiSerpentis: [96° | 06' | 25.4" | 34° | 48' | 50.0"] -> [96 | 06 | 25.4 | 34 | 48 | 50.0]
+      linha 426 NuSerpentis: [91° | 53' | 03.9" | 38° | 12' | 06.2"] -> [91 | 53 | 03.9 | 38 | 12 | 06.2]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 370 MuSerpentis: [64 | 17 | 18.7 | 58 | 45 | 53.3] -> [64 | 17 | 18.7 | 58 | 45 | 53.3]
+      linha 371 EpsilonSerpentis: [53 | 01 | 54.4 | 53 | 52 | 19.0] -> [53 | 01 | 54.4 | 53 | 52 | 19.0]
+      linha 372 Unukalhai: [48 | 43 | 58.4 | 53 | 45 | 56.8] -> [48 | 43 | 58.4 | 53 | 45 | 56.8]
+      linha 373 DeltaSerpentis: [41 | 13 | 36.7 | 52 | 19 | 44.0] -> [41 | 13 | 36.7 | 52 | 19 | 44.0]
+      linha 374 BetaSerpentis: [39 | 46 | 25.1 | 46 | 47 | 33.3] -> [39 | 46 | 25.1 | 46 | 47 | 33.3]
+      linha 375 KappaSerpentis: [38 | 02 | 13.8 | 44 | 17 | 04.9] -> [38 | 02 | 13.8 | 44 | 17 | 04.9]
+      linha 376 GammaSerpentis: [42 | 16 | 18.1 | 45 | 00 | 57.8] -> [42 | 16 | 18.1 | 45 | 00 | 57.8]
+      linha 377 ThetaSerpentis: [80 | 49 | 27.4 | 13 | 10 | 50.0] -> [80 | 49 | 27.4 | 13 | 10 | 50.0]
+      linha 378 EtaSerpentis: [84 | 46 | 10.3 | 23 | 47 | 48.0] -> [84 | 46 | 10.3 | 23 | 47 | 48.0]
+      linha 379 OmicronSerpentis: [92 | 32 | 42.7 | 36 | 06 | 44.5] -> [92 | 32 | 42.7 | 36 | 06 | 44.5]
+      linha 380 XiSerpentis: [95 | 21 | 46.4 | 37 | 34 | 36.5] -> [95 | 21 | 46.4 | 37 | 34 | 36.5]
+      linha 381 NuSerpentis: [90 | 59 | 37.2 | 40 | 58 | 49.8] -> [90 | 59 | 37.2 | 40 | 58 | 49.8]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 375 MuSerpentis: [60° | 59' | 42.9" | 61° | 16' | 31.0"] -> [60 | 59 | 42.9 | 61 | 16 | 31.0]
+      linha 376 OmegaSerpentis: [52° | 24' | 17.0" | 57° | 42' | 24.0"] -> [52 | 24 | 17.0 | 57 | 42 | 24.0]
+      linha 377 EpsilonSerpentis: [49° | 29' | 03.9" | 56° | 04' | 12.1"] -> [49 | 29 | 03.9 | 56 | 04 | 12.1]
+      linha 378 Unukalhai: [44° | 58' | 19.6" | 55° | 49' | 06.3"] -> [44 | 58 | 19.6 | 55 | 49 | 06.3]
+      linha 379 DeltaSerpentis: [37° | 17' | 08.3" | 54° | 06' | 12.3"] -> [37 | 17 | 08.3 | 54 | 06 | 12.3]
+      linha 380 BetaSerpentis: [36° | 19' | 37.9" | 48° | 31' | 20.2"] -> [36 | 19 | 37.9 | 48 | 31 | 20.2]
+      linha 381 KappaSerpentis: [34° | 45' | 10.9" | 45° | 56' | 58.6"] -> [34 | 45 | 10.9 | 45 | 56 | 58.6]
+      linha 382 GammaSerpentis: [39° | 03' | 14.2" | 46° | 50 | 52.6"] -> [39 | 03 | 14.2 | 46 | 50 | 52.6]
+      linha 383 ThetaSerpentis: [79° | 43' | 30.2" | 16° | 01' | 35.7] -> [79 | 43 | 30.2 | 16 | 01 | 35.7]
+      linha 384 EtaSerpentis: [83° | 39' | 02.8" | 26° | 38' | 55.5"] -> [83 | 39 | 02.8 | 26 | 38 | 55.5]
+      linha 385 OmicronSerpentis: [91° | 37' | 38.5 | 38° | 58' | 15.9"] -> [91 | 37 | 38.5 | 38 | 58 | 15.9]
+      linha 386 XiSerpentis: [94° | 33' | 43.2" | 40° | 25' | 40.5"] -> [94 | 33 | 43.2 | 40 | 25 | 40.5]
+      linha 387 NuSerpentis: Alt(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 387 NuSerpentis: [90° | 00' | 45.9" | 43° | 50' | 11/05/2026] -> [90 | 00 | 45.9 | 43 | 50 | 11.5]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 390 MuSerpentis: [57 | 25 | 8.6 | 63 | 39 | 43.6] -> [57 | 25 | 8.6 | 63 | 39 | 43.6]
+      linha 391 EpsilonSerpentis: Az(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 391 EpsilonSerpentis: [45 | 43 | 10/04/2026 | 58 | 7 | 45.0] -> [45 | 43 | 10.4 | 58 | 7 | 45.0]
+      linha 392 Unukalhai: Alt(sec): célula convertida pelo Excel em data (24/08/2026) -> reconstruída como '24.8'
+      linha 392 Unukalhai: [40 | 59 | 49.9 | 57 | 43 | 24/08/2026] -> [40 | 59 | 49.9 | 57 | 43 | 24.8]
+      linha 393 DeltaSerpentis: Az(sec): célula convertida pelo Excel em data (24/07/2026) -> reconstruída como '24.7'
+      linha 393 DeltaSerpentis: Alt(sec): célula convertida pelo Excel em data (18/02/2026) -> reconstruída como '18.2'
+      linha 393 DeltaSerpentis: [33 | 10 | 24/07/2026 | 55 | 43 | 18/02/2026] -> [33 | 10 | 24.7 | 55 | 43 | 18.2]
+      linha 394 BetaSerpentis: Az(sec): célula convertida pelo Excel em data (24/03/2026) -> reconstruída como '24.3'
+      linha 394 BetaSerpentis: [32 | 46 | 24/03/2026 | 50 | 6 | 40.3] -> [32 | 46 | 24.3 | 50 | 6 | 40.3]
+      linha 395 KappaSerpentis: [31 | 23 | 4.8 | 47 | 28 | 42.2] -> [31 | 23 | 4.8 | 47 | 28 | 42.2]
+      linha 396 GammaSerpentis: [35 | 44 | 8.3 | 48 | 32 | 44.1] -> [35 | 44 | 8.3 | 48 | 32 | 44.1]
+      linha 397 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (23/08/2026) -> reconstruída como '23.8'
+      linha 397 ThetaSerpentis: Alt(sec): célula convertida pelo Excel em data (29/07/2026) -> reconstruída como '29.7'
+      linha 397 ThetaSerpentis: [78 | 38 | 23/08/2026 | 18 | 41 | 29/07/2026] -> [78 | 38 | 23.8 | 18 | 41 | 29.7]
+      linha 398 EtaSerpentis: [82 | 33 | 40.0 | 29 | 21 | 47.5] -> [82 | 33 | 40.0 | 29 | 21 | 47.5]
+      linha 399 OmicronSerpentis: [90 | 46 | 38.8 | 41 | 42 | 38.8] -> [90 | 46 | 38.8 | 41 | 42 | 38.8]
+      linha 400 XiSerpentis: [93 | 50 | 47.6 | 43 | 9 | 34.5] -> [93 | 50 | 47.6 | 43 | 9 | 34.5]
+      linha 401 NuSerpentis: [89 | 5 | 56.7 | 46 | 34 | 52.7] -> [89 | 5 | 56.7 | 46 | 34 | 52.7]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 378 MuSerpentis: [53 | 04 | 26.6 | 65 | 58 | 15.2] -> [53 | 04 | 26.6 | 65 | 58 | 15.2]
+      linha 379 OmegaSerpentis: [44 | 12 | 41.5 | 61 | 53 | 40.5] -> [44 | 12 | 41.5 | 61 | 53 | 40.5]
+      linha 380 EpsilonSerpentis: [41 | 22 | 42.2 | 60 | 04 | 05.7] -> [41 | 22 | 42.2 | 60 | 04 | 05.7]
+      linha 381 Unukalhai: [36 | 28 | 03.6 | 59 | 29 | 08.2] -> [36 | 28 | 03.6 | 59 | 29 | 08.2]
+      linha 382 DeltaSerpentis: [28 | 36 | 00.0 | 57 | 10 | 11.4] -> [28 | 36 | 00.0 | 57 | 10 | 11.4]
+      linha 383 BetaSerpentis: [28 | 52 | 17.4 | 51 | 33 | 30.8] -> [28 | 52 | 17.4 | 51 | 33 | 30.8]
+      linha 384 KappaSerpentis: [27 | 42 | 46.1 | 48 | 52 | 22.8] -> [27 | 42 | 46.1 | 48 | 52 | 22.8]
+      linha 385 GammaSerpentis: [32 | 04 | 51.3 | 50 | 07 | 15.2] -> [32 | 04 | 51.3 | 50 | 07 | 15.2]
+      linha 386 ThetaSerpentis: [77 | 28 | 45.5 | 21 | 28 | 07.4] -> [77 | 28 | 45.5 | 21 | 28 | 07.4]
+      linha 387 EtaSerpentis: [81 | 22 | 45.6 | 32 | 09 | 35.0] -> [81 | 22 | 45.6 | 32 | 09 | 35.0]
+      linha 388 OmicronSerpentis: [89 | 50 | 33.6 | 44 | 31 | 34.8] -> [89 | 50 | 33.6 | 44 | 31 | 34.8]
+      linha 389 XiSerpentis: [93 | 03 | 49.8 | 45 | 58 | 09.7] -> [93 | 03 | 49.8 | 45 | 58 | 09.7]
+      linha 390 NuSerpentis: [88 | 04 | 24.3 | 49 | 23 | 37.4] -> [88 | 04 | 24.3 | 49 | 23 | 37.4]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 374 MuSerpentis: Az(sec): célula convertida pelo Excel em data (25/01/2026) -> reconstruída como '25.1'
+      linha 374 MuSerpentis: [47 | 45 | 25/01/2026 | 68 | 7 | 55.3] -> [47 | 45 | 25.1 | 68 | 7 | 55.3]
+      linha 375 OmegaSerpentis: [39 | 3 | 29.0 | 63 | 44 | 56.1] -> [39 | 3 | 29.0 | 63 | 44 | 56.1]
+      linha 376 EpsilonSerpentis: Az(sec): célula convertida pelo Excel em data (14/06/2026) -> reconstruída como '14.6'
+      linha 376 EpsilonSerpentis: [36 | 23 | 14/06/2026 | 61 | 49 | 01.5"] -> [36 | 23 | 14.6 | 61 | 49 | 01.5]
+      linha 377 Unukalhai: Az(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 377 Unukalhai: [31 | 20 | 11/07/2026 | 61 | 2 | 00.9] -> [31 | 20 | 11.7 | 61 | 2 | 00.9]
+      linha 378 DeltaSerpentis: [23 | 33 | 38.1 | 58 | 22 | 45.4] -> [23 | 33 | 38.1 | 58 | 22 | 45.4]
+      linha 379 BetaSerpentis: [24 | 37 | 01.4" | 52 | 47 | 51.2] -> [24 | 37 | 01.4 | 52 | 47 | 51.2]
+      linha 380 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 380 KappaSerpentis: [23 | 44 | 10/04/2026 | 50 | 3 | 58.8] -> [23 | 44 | 10.4 | 50 | 3 | 58.8]
+      linha 381 GammaSerpentis: Alt(sec): célula convertida pelo Excel em data (23/01/2026) -> reconstruída como '23.1'
+      linha 381 GammaSerpentis: [28 | 4 | 38.0 | 51 | 30 | 23/01/2026] -> [28 | 4 | 38.0 | 51 | 30 | 23.1]
+      linha 382 ThetaSerpentis: Alt(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 382 ThetaSerpentis: [76 | 13 | 34.7 | 24 | 13 | 17/08/2026] -> [76 | 13 | 34.7 | 24 | 13 | 17.8]
+      linha 383 EtaSerpentis: Alt(sec): célula convertida pelo Excel em data (14/05/2026) -> reconstruída como '14.5'
+      linha 383 EtaSerpentis: [80 | 5 | 02.3" | 34 | 57 | 14/05/2026] -> [80 | 5 | 02.3 | 34 | 57 | 14.5]
+      linha 384 OmicronSerpentis: [88 | 47 | 55.6 | 47 | 21 | 51.5] -> [88 | 47 | 55.6 | 47 | 21 | 51.5]
+      linha 385 XiSerpentis: Alt(sec): célula convertida pelo Excel em data (25/06/2026) -> reconstruída como '25.6'
+      linha 385 XiSerpentis: [92 | 11 | 38.0 | 48 | 48 | 25/06/2026] -> [92 | 11 | 38.0 | 48 | 48 | 25.6]
+      linha 386 NuSerpentis: Az(sec): célula convertida pelo Excel em data (11/05/2026) -> reconstruída como '11.5'
+      linha 386 NuSerpentis: [86 | 54 | 11/05/2026 | 52 | 13 | 39.9] -> [86 | 54 | 11.5 | 52 | 13 | 39.9]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 222 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (13/03/2026) -> reconstruída como '13.3'
+      linha 222 MuSerpentis: [41 | 45 | 36.6 | 70 | 6 | 13/03/2026] -> [41 | 45 | 36.6 | 70 | 6 | 13.3]
+      linha 223 EpsilonSerpentis: [31 | 3 | 57.9 | 63 | 22 | 48.0] -> [31 | 3 | 57.9 | 63 | 22 | 48.0]
+      linha 224 Unukalhai: Az(sec): célula convertida pelo Excel em data (03/06/2026) -> reconstruída como '3.6'
+      linha 224 Unukalhai: Alt(sec): célula convertida pelo Excel em data (17/07/2026) -> reconstruída como '17.7'
+      linha 224 Unukalhai: [25 | 56 | 03/06/2026 | 62 | 23 | 17/07/2026] -> [25 | 56 | 3.6 | 62 | 23 | 17.7]
+      linha 225 DeltaSerpentis: [18 | 22 | 32.9 | 59 | 23 | 59.4] -> [18 | 22 | 32.9 | 59 | 23 | 59.4]
+      linha 226 BetaSerpentis: Az(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 226 BetaSerpentis: [20 | 16 | 23/02/2026 | 53 | 52 | 52.5] -> [20 | 16 | 23.2 | 53 | 52 | 52.5]
+      linha 227 KappaSerpentis: [19 | 41 | 47.3 | 51 | 6 | 58.6] -> [19 | 41 | 47.3 | 51 | 6 | 58.6]
+      linha 228 GammaSerpentis: Az(sec): célula convertida pelo Excel em data (27/02/2026) -> reconstruída como '27.2'
+      linha 228 GammaSerpentis: [23 | 58 | 27/02/2026 | 52 | 44 | 44.6] -> [23 | 58 | 27.2 | 52 | 44 | 44.6]
+      linha 229 ThetaSerpentis: Alt(sec): célula convertida pelo Excel em data (16/09/2026) -> reconstruída como '16.9'
+      linha 229 ThetaSerpentis: [74 | 58 | 55.1 | 26 | 52 | 16/09/2026] -> [74 | 58 | 55.1 | 26 | 52 | 16.9]
+      linha 230 EtaSerpentis: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 230 EtaSerpentis: [78 | 48 | 27/05/2026 | 37 | 39 | 13.0] -> [78 | 48 | 27.5 | 37 | 39 | 13.0]
+      linha 231 OmicronSerpentis: [87 | 49 | 11.0 | 50 | 6 | 39.3] -> [87 | 49 | 11.0 | 50 | 6 | 39.3]
+      linha 232 XiSerpentis: Alt(sec): célula convertida pelo Excel em data (05/07/2026) -> reconstruída como '5.7'
+      linha 232 XiSerpentis: [91 | 24 | 52.7 | 51 | 33 | 05/07/2026] -> [91 | 24 | 52.7 | 51 | 33 | 5.7]
+      linha 233 NuSerpentis: Alt(sec): célula convertida pelo Excel em data (25/09/2026) -> reconstruída como '25.9'
+      linha 233 NuSerpentis: [85 | 47 | 16.0 | 54 | 58 | 25/09/2026] -> [85 | 47 | 16.0 | 54 | 58 | 25.9]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 358 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (22/06/2026) -> reconstruída como '22.6'
+      linha 358 MuSerpentis: [34 | 24 | 57.9 | 71 | 50 | 22/06/2026] -> [34 | 24 | 57.9 | 71 | 50 | 22.6]
+      linha 359 EpsilonSerpentis: Az(sec): célula convertida pelo Excel em data (16/08/2026) -> reconstruída como '16.8'
+      linha 359 EpsilonSerpentis: Alt(sec): célula convertida pelo Excel em data (22/07/2026) -> reconstruída como '22.7'
+      linha 359 EpsilonSerpentis: [25 | 2 | 16/08/2026 | 64 | 42 | 22/07/2026] -> [25 | 2 | 16.8 | 64 | 42 | 22.7]
+      linha 360 Unukalhai: Az(sec): célula convertida pelo Excel em data (05/05/2026) -> reconstruída como '5.5'
+      linha 360 Unukalhai: Alt(sec): célula convertida pelo Excel em data (20/04/2026) -> reconstruída como '20.4'
+      linha 360 Unukalhai: [19 | 56 | 05/05/2026 | 63 | 29 | 20/04/2026] -> [19 | 56 | 5.5 | 63 | 29 | 20.4]
+      linha 361 DeltaSerpentis: [12 | 47 | 38.1 | 60 | 9 | 44.6] -> [12 | 47 | 38.1 | 60 | 9 | 44.6]
+      linha 362 BetaSerpentis: Alt(sec): célula convertida pelo Excel em data (22/02/2026) -> reconstruída como '22.2'
+      linha 362 BetaSerpentis: [15 | 36 | 46.9 | 54 | 45 | 22/02/2026] -> [15 | 36 | 46.9 | 54 | 45 | 22.2]
+      linha 363 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (04/01/2026) -> reconstruída como '4.1'
+      linha 363 KappaSerpentis: [15 | 23 | 04/01/2026 | 51 | 58 | 25.0] -> [15 | 23 | 4.1 | 51 | 58 | 25.0]
+      linha 364 GammaSerpentis: Az(sec): célula convertida pelo Excel em data (19/04/2026) -> reconstruída como '19.4'
+      linha 364 GammaSerpentis: [19 | 32 | 19/04/2026 | 53 | 47 | 47.1] -> [19 | 32 | 19.4 | 53 | 47 | 47.1]
+      linha 365 ThetaSerpentis: [73 | 37 | 34.9 | 29 | 35 | 46.3] -> [73 | 37 | 34.9 | 29 | 35 | 46.3]
+      linha 366 EtaSerpentis: Az(sec): célula convertida pelo Excel em data (25/09/2026) -> reconstruída como '25.9'
+      linha 366 EtaSerpentis: [77 | 23 | 25/09/2026 | 40 | 24 | 47.9] -> [77 | 23 | 25.9 | 40 | 24 | 47.9]
+      linha 367 OmicronSerpentis: Alt(sec): célula convertida pelo Excel em data (14/04/2026) -> reconstruída como '14.4'
+      linha 367 OmicronSerpentis: [86 | 42 | 09.0 | 52 | 55 | 14/04/2026] -> [86 | 42 | 09.0 | 52 | 55 | 14.4]
+      linha 368 XiSerpentis: [90 | 31 | 43.3 | 54 | 21 | 48.6] -> [90 | 31 | 43.3 | 54 | 21 | 48.6]
+      linha 369 NuSerpentis: [84 | 28 | 54.2 | 57 | 46 | 29.0] -> [84 | 28 | 54.2 | 57 | 46 | 29.0]
+   [07/07/2026] aba '07072026 - concluído' -> 07-07-26.txt
+      linha 381 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (22/09/2026) -> reconstruída como '22.9'
+      linha 381 MuSerpentis: [25 | 33 | 48.9 | 73 | 13 | 22/09/2026] -> [25 | 33 | 48.9 | 73 | 13 | 22.9]
+      linha 382 OmegaSerpentis: Alt(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 382 OmegaSerpentis: [19 | 49 | 02.3" | 67 | 55 | 24/01/2026] -> [19 | 49 | 02.3 | 67 | 55 | 24.1]
+      linha 383 EpsilonSerpentis: [18 | 19 | 32.2 | 65 | 42 | 53.0] -> [18 | 19 | 32.2 | 65 | 42 | 53.0]
+      linha 384 Unukalhai: [13 | 23 | 56.3 | 64 | 15 | 40.3] -> [13 | 23 | 56.3 | 64 | 15 | 40.3]
+      linha 385 DeltaSerpentis: Alt(sec): célula convertida pelo Excel em data (14/08/2026) -> reconstruída como '14.8'
+      linha 385 DeltaSerpentis: [6 | 53 | 46.7 | 60 | 36 | 14/08/2026] -> [6 | 53 | 46.7 | 60 | 36 | 14.8]
+      linha 386 BetaSerpentis: Alt(sec): célula convertida pelo Excel em data (30/07/2026) -> reconstruída como '30.7'
+      linha 386 BetaSerpentis: [10 | 40 | 44.1 | 55 | 21 | 30/07/2026] -> [10 | 40 | 44.1 | 55 | 21 | 30.7]
+      linha 387 KappaSerpentis: Alt(sec): célula convertida pelo Excel em data (26/08/2026) -> reconstruída como '26.8'
+      linha 387 KappaSerpentis: [10 | 50 | 04.5" | 52 | 34 | 26/08/2026] -> [10 | 50 | 04.5 | 52 | 34 | 26.8]
+      linha 388 GammaSerpentis: Alt(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 388 GammaSerpentis: [14 | 47 | 51.0 | 54 | 35 | 30/09/2026] -> [14 | 47 | 51.0 | 54 | 35 | 30.9]
+      linha 389 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 389 ThetaSerpentis: [72 | 8 | 13/08/2026 | 32 | 17 | 35.3] -> [72 | 8 | 13.8 | 32 | 17 | 35.3]
+      linha 390 EtaSerpentis: [75 | 48 | 02.8" | 43 | 9 | 45.2] -> [75 | 48 | 02.8 | 43 | 9 | 45.2]
+      linha 391 OmicronSerpentis: Az(sec): célula convertida pelo Excel em data (19/01/2026) -> reconstruída como '19.1'
+      linha 391 OmicronSerpentis: [85 | 24 | 19/01/2026 | 55 | 44 | 54.3] -> [85 | 24 | 19.1 | 55 | 44 | 54.3]
+      linha 392 XiSerpentis: [89 | 30 | 04.2" | 57 | 12 | 03.9"] -> [89 | 30 | 04.2 | 57 | 12 | 03.9]
+      linha 393 NuSerpentis: Az(sec): célula convertida pelo Excel em data (20/07/2026) -> reconstruída como '20.7'
+      linha 393 NuSerpentis: Alt(sec): célula convertida pelo Excel em data (25/06/2026) -> reconstruída como '25.6'
+      linha 393 NuSerpentis: [82 | 55 | 20/07/2026 | 60 | 35 | 25/06/2026] -> [82 | 55 | 20.7 | 60 | 35 | 25.6]
+   [10/07/2026] aba '10072026- concluído' -> 07-10-26.txt
+      linha 215 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (19/02/2026) -> reconstruída como '19.2'
+      linha 215 MuSerpentis: [15 | 49 | 7 | 74 | 14 | 19/02/2026] -> [15 | 49 | 7 | 74 | 14 | 19.2]
+      linha 216 EpsilonSerpentis: Az(sec): célula convertida pelo Excel em data (28/08/2026) -> reconstruída como '28.8'
+      linha 216 EpsilonSerpentis: [11 | 23 | 28/08/2026 | 66 | 27 | 34.7] -> [11 | 23 | 28.8 | 66 | 27 | 34.7]
+      linha 217 Unukalhai: Az(sec): célula convertida pelo Excel em data (11/03/2026) -> reconstruída como '11.3'
+      linha 217 Unukalhai: [6 | 46 | 11/03/2026 | 64 | 46 | 52.9] -> [6 | 46 | 11.3 | 64 | 46 | 52.9]
+      linha 218 DeltaSerpentis: [1 | 3 | 0.9 | 60 | 49 | 50.9] -> [1 | 3 | 0.9 | 60 | 49 | 50.9]
+      linha 219 BetaSerpentis: Alt(sec): célula convertida pelo Excel em data (11/01/2026) -> reconstruída como '11.1'
+      linha 219 BetaSerpentis: [5 | 45 | 45.4 | 55 | 47 | 11/01/2026] -> [5 | 45 | 45.4 | 55 | 47 | 11.1]
+      linha 220 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 220 KappaSerpentis: [6 | 18 | 30/09/2026 | 53 | 1 | 2.7] -> [6 | 18 | 30.9 | 53 | 1 | 2.7]
+      linha 221 GammaSerpentis: [10 | 2 | 6.5 | 55 | 13 | 4.5] -> [10 | 2 | 6.5 | 55 | 13 | 4.5]
+      linha 222 ThetaSerpentis: [70 | 38 | 34.4 | 34 | 53 | 55.3] -> [70 | 38 | 34.4 | 34 | 53 | 55.3]
+      linha 223 EtaSerpentis: Az(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 223 EtaSerpentis: [74 | 12 | 14/03/2026 | 45 | 49 | 27.0] -> [74 | 12 | 14.3 | 45 | 49 | 27.0]
+      linha 224 OmicronSerpentis: Alt(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 224 OmicronSerpentis: [84 | 8 | 52.8 | 58 | 29 | 29/03/2026] -> [84 | 8 | 52.8 | 58 | 29 | 29.3]
+      linha 225 XiSerpentis: [88 | 33 | 38.3 | 59 | 57 | 9] -> [88 | 33 | 38.3 | 59 | 57 | 9]
+      linha 226 NuSerpentis: Alt(sec): célula convertida pelo Excel em data (22/08/2026) -> reconstruída como '22.8'
+      linha 226 NuSerpentis: [81 | 21 | 33.6 | 63 | 19 | 22/08/2026] -> [81 | 21 | 33.6 | 63 | 19 | 22.8]
+   [13/07/2026] aba '13072026 - concluído' -> 07-13-26.txt
+      linha 388 MuSerpentis: [04 | 55 | 36.6 | 74 | 44 | 56.1] -> [04 | 55 | 36.6 | 74 | 44 | 56.1]
+      linha 389 OmegaSerpentis: [04 | 04 | 51.2 | 69 | 07 | 37.2] -> [04 | 04 | 51.2 | 69 | 07 | 37.2]
+      linha 390 EpsilonSerpentis: [04 | 00 | 33.9 | 66 | 50 | 30.7] -> [04 | 00 | 33.9 | 66 | 50 | 30.7]
+      linha 391 Unukalhai: [359 | 51 | 29.9 | 64 | 57 | 01.4] -> [359 | 51 | 29.9 | 64 | 57 | 01.4]
+      linha 392 DeltaSerpentis: [355 | 05 | 37.1 | 60 | 44 | 41.0] -> [355 | 05 | 37.1 | 60 | 44 | 41.0]
+      linha 393 BetaSerpentis: [00 | 41 | 14.1 | 55 | 57 | 14.6] -> [00 | 41 | 14.1 | 55 | 57 | 14.6]
+      linha 394 KappaSerpentis: [01 | 38 | 06.1 | 53 | 13 | 21.2] -> [01 | 38 | 06.1 | 53 | 13 | 21.2]
+      linha 395 GammaSerpentis: [05 | 03 | 34.4 | 55 | 35 | 46.2] -> [05 | 03 | 34.4 | 55 | 35 | 46.2]
+      linha 396 ThetaSerpentis: [68 | 59 | 10.0 | 37 | 32 | 47.6] -> [68 | 59 | 10.0 | 37 | 32 | 47.6]
+      linha 397 EtaSerpentis: [72 | 23 | 11.4 | 48 | 31 | 11.1] -> [72 | 23 | 11.4 | 48 | 31 | 11.1]
+      linha 398 OmicronSerpentis: [82 | 38 | 37.1 | 61 | 16 | 53.9] -> [82 | 38 | 37.1 | 61 | 16 | 53.9]
+      linha 399 XiSerpentis: [87 | 25 | 56.6 | 62 | 45 | 32.5] -> [87 | 25 | 56.6 | 62 | 45 | 32.5]
+      linha 400 NuSerpentis: [79 | 25 | 15.1 | 66 | 05 | 27.7] -> [79 | 25 | 15.1 | 66 | 05 | 27.7]
+   [16/07/2026] aba '16072026 - concluído' -> 07-16-26.txt
+      linha 374 MuSerpentis: [353 | 47 | 08.3" | 74 | 43 | 51.0] -> [353 | 47 | 08.3 | 74 | 43 | 51.0]
+      linha 375 OmegaSerpentis: Alt(sec): célula convertida pelo Excel em data (18/09/2026) -> reconstruída como '18.9'
+      linha 375 OmegaSerpentis: [355 | 50 | 40.2 | 69 | 8 | 18/09/2026] -> [355 | 50 | 40.2 | 69 | 8 | 18.9]
+      linha 376 EpsilonSerpentis: [356 | 33 | 48.5 | 66 | 52 | 09.3"] -> [356 | 33 | 48.5 | 66 | 52 | 09.3]
+      linha 377 Unukalhai: Alt(sec): célula convertida pelo Excel em data (26/01/2026) -> reconstruída como '26.1'
+      linha 377 Unukalhai: [352 | 59 | 58.4 | 64 | 47 | 26/01/2026] -> [352 | 59 | 58.4 | 64 | 47 | 26.1]
+      linha 378 DeltaSerpentis: [349 | 16 | 09.4" | 60 | 22 | 47.6] -> [349 | 16 | 09.4 | 60 | 22 | 47.6]
+      linha 379 BetaSerpentis: Az(sec): célula convertida pelo Excel em data (22/09/2026) -> reconstruída como '22.9'
+      linha 379 BetaSerpentis: [355 | 38 | 22/09/2026 | 55 | 52 | 43.5] -> [355 | 38 | 22.9 | 55 | 52 | 43.5]
+      linha 380 KappaSerpentis: Alt(sec): célula convertida pelo Excel em data (10/02/2026) -> reconstruída como '10.2'
+      linha 380 KappaSerpentis: [356 | 58 | 36.9 | 53 | 12 | 10/02/2026] -> [356 | 58 | 36.9 | 53 | 12 | 10.2]
+      linha 381 GammaSerpentis: Az(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 381 GammaSerpentis: [0 | 3 | 14/03/2026 | 55 | 44 | 02.5"] -> [0 | 3 | 14.3 | 55 | 44 | 02.5]
+      linha 382 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (12/06/2026) -> reconstruída como '12.6'
+      linha 382 ThetaSerpentis: [67 | 13 | 12/06/2026 | 40 | 7 | 49.3] -> [67 | 13 | 12.6 | 40 | 7 | 49.3]
+      linha 383 EtaSerpentis: Alt(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 383 EtaSerpentis: [70 | 24 | 33.1 | 51 | 9 | 29/04/2026] -> [70 | 24 | 33.1 | 51 | 9 | 29.4]
+      linha 384 OmicronSerpentis: [80 | 57 | 37.6 | 64 | 2 | 03.5"] -> [80 | 57 | 37.6 | 64 | 2 | 03.5]
+      linha 385 XiSerpentis: [86 | 11 | 56.0 | 65 | 32 | 04.5"] -> [86 | 11 | 56.0 | 65 | 32 | 04.5]
+      linha 386 NuSerpentis: [77 | 9 | 02.5" | 68 | 48 | 54.1] -> [77 | 9 | 02.5 | 68 | 48 | 54.1]
+   [19/07/2026] aba '19072026 - concluído' -> 07-19-26.txt
+      linha 342 MuSerpentis: Az(sec): célula convertida pelo Excel em data (08/04/2026) -> reconstruída como '8.4'
+      linha 342 MuSerpentis: [342 | 54 | 08/04/2026 | 74 | 8 | 45.3] -> [342 | 54 | 8.4 | 74 | 8 | 45.3]
+      linha 343 EpsilonSerpentis: Alt(sec): célula convertida pelo Excel em data (14/04/2026) -> reconstruída como '14.4'
+      linha 343 EpsilonSerpentis: [349 | 6 | 39.0 | 66 | 30 | 14/04/2026] -> [349 | 6 | 39.0 | 66 | 30 | 14.4]
+      linha 344 Unukalhai: Az(sec): célula convertida pelo Excel em data (09/03/2026) -> reconstruída como '9.3'
+      linha 344 Unukalhai: Alt(sec): célula convertida pelo Excel em data (05/08/2026) -> reconstruída como '5.8'
+      linha 344 Unukalhai: [346 | 13 | 09/03/2026 | 64 | 16 | 05/08/2026] -> [346 | 13 | 9.3 | 64 | 16 | 5.8]
+      linha 345 DeltaSerpentis: Az(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 345 DeltaSerpentis: Alt(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 345 DeltaSerpentis: [343 | 33 | 30/09/2026 | 59 | 42 | 14/01/2026] -> [343 | 33 | 30.9 | 59 | 42 | 14.1]
+      linha 346 BetaSerpentis: [350 | 34 | 41.6 | 55 | 31 | 37.7] -> [350 | 34 | 41.6 | 55 | 31 | 37.7]
+      linha 347 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (07/02/2026) -> reconstruída como '7.2'
+      linha 347 KappaSerpentis: [352 | 17 | 07/02/2026 | 52 | 55 | 32.8] -> [352 | 17 | 7.2 | 52 | 55 | 32.8]
+      linha 348 GammaSerpentis: Az(sec): célula convertida pelo Excel em data (14/07/2026) -> reconstruída como '14.7'
+      linha 348 GammaSerpentis: [354 | 58 | 14/07/2026 | 55 | 35 | 54.8] -> [354 | 58 | 14.7 | 55 | 35 | 54.8]
+      linha 349 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (03/09/2026) -> reconstruída como '3.9'
+      linha 349 ThetaSerpentis: [65 | 15 | 03/09/2026 | 42 | 42 | 23.0] -> [65 | 15 | 3.9 | 42 | 42 | 23.0]
+      linha 350 EtaSerpentis: Az(sec): célula convertida pelo Excel em data (15/01/2026) -> reconstruída como '15.1'
+      linha 350 EtaSerpentis: [68 | 8 | 15/01/2026 | 53 | 47 | 31.4] -> [68 | 8 | 15.1 | 53 | 47 | 31.4]
+      linha 351 OmicronSerpentis: [78 | 53 | 53.5 | 66 | 48 | 35.6] -> [78 | 53 | 53.5 | 66 | 48 | 35.6]
+      linha 352 XiSerpentis: [84 | 41 | 11.0 | 68 | 20 | 45.1] -> [84 | 41 | 11.0 | 68 | 20 | 45.1]
+      linha 353 NuSerpentis: Az(sec): célula convertida pelo Excel em data (29/03/2026) -> reconstruída como '29.3'
+      linha 353 NuSerpentis: [74 | 13 | 29/03/2026 | 71 | 32 | 45.5] -> [74 | 13 | 29.3 | 71 | 32 | 45.5]
+   [22/07/2026] aba '22072026 - concluído' -> 07-22-26.txt
+      linha 400 MuSerpentis: [333 | 06 | 39.1 | 73 | 05 | 36.6] -> [333 | 06 | 39.1 | 73 | 05 | 36.6]
+      linha 401 OmegaSerpentis: [339 | 55 | 15.8 | 67 | 56 | 07.6] -> [339 | 55 | 15.8 | 67 | 56 | 07.6]
+      linha 402 EpsilonSerpentis: [342 | 01 | 24.4 | 65 | 48 | 15.3] -> [342 | 01 | 24.4 | 65 | 48 | 15.3]
+      linha 403 Unukalhai: [339 | 48 | 41.4 | 63 | 26 | 54.5] -> [339 | 48 | 41.4 | 63 | 26 | 54.5]
+      linha 404 DeltaSerpentis: [338 | 09 | 46.8 | 58 | 47 | 02.8] -> [338 | 09 | 46.8 | 58 | 47 | 02.8]
+      linha 405 BetaSerpentis: [345 | 40 | 48.6 | 54 | 56 | 58.6] -> [345 | 40 | 48.6 | 54 | 56 | 58.6]
+      linha 406 KappaSerpentis: [347 | 43 | 06.2 | 52 | 26 | 17.1] -> [347 | 43 | 06.2 | 52 | 26 | 17.1]
+      linha 407 GammaSerpentis: [349 | 59 | 40.7 | 55 | 13 | 50.9] -> [349 | 59 | 40.7 | 55 | 13 | 50.9]
+      linha 408 ThetaSerpentis: [63 | 07 | 34.7 | 45 | 13 | 28.8] -> [63 | 07 | 34.7 | 45 | 13 | 28.8]
+      linha 409 EtaSerpentis: [65 | 36 | 48.0 | 56 | 21 | 56.8] -> [65 | 36 | 48.0 | 56 | 21 | 56.8]
+      linha 410 OmicronSerpentis: [76 | 27 | 23.9 | 69 | 32 | 41.1] -> [76 | 27 | 23.9 | 69 | 32 | 41.1]
+      linha 411 XiSerpentis: [82 | 55 | 06.3 | 71 | 07 | 43.5] -> [82 | 55 | 06.3 | 71 | 07 | 43.5]
+      linha 412 NuSerpentis: [70 | 31 | 20.6 | 74 | 12 | 52.8] -> [70 | 31 | 20.6 | 74 | 12 | 52.8]
+   [25/07/2026] aba '25072026 - concluído' -> 07-25-26.txt
+      linha 374 MuSerpentis: [324 | 39 | 30.2 | 71 | 39 | 48.2] -> [324 | 39 | 30.2 | 71 | 39 | 48.2]
+      linha 375 OmegaSerpentis: Az(sec): célula convertida pelo Excel em data (20/09/2026) -> reconstruída como '20.9'
+      linha 375 OmegaSerpentis: [332 | 51 | 20/09/2026 | 66 | 49 | 49.8] -> [332 | 51 | 20.9 | 66 | 49 | 49.8]
+      linha 376 EpsilonSerpentis: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 376 EpsilonSerpentis: Alt(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 376 EpsilonSerpentis: [335 | 26 | 27/05/2026 | 64 | 48 | 17/08/2026] -> [335 | 26 | 27.5 | 64 | 48 | 17.8]
+      linha 377 Unukalhai: [333 | 52 | 02.0 | 62 | 21 | 51.7] -> [333 | 52 | 02.0 | 62 | 21 | 51.7]
+      linha 378 DeltaSerpentis: [333 | 7 | 44.7 | 57 | 38 | 50.9] -> [333 | 7 | 44.7 | 57 | 38 | 50.9]
+      linha 379 BetaSerpentis: [340 | 59 | 40.8 | 54 | 9 | 46.7] -> [340 | 59 | 40.8 | 54 | 9 | 46.7]
+      linha 380 KappaSerpentis: Alt(sec): célula convertida pelo Excel em data (13/01/2026) -> reconstruída como '13.1'
+      linha 380 KappaSerpentis: [343 | 19 | 05.4" | 51 | 45 | 13/01/2026] -> [343 | 19 | 05.4 | 51 | 45 | 13.1]
+      linha 381 GammaSerpentis: [345 | 10 | 59.2 | 54 | 38 | 38.1] -> [345 | 10 | 59.2 | 54 | 38 | 38.1]
+      linha 382 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (14/01/2026) -> reconstruída como '14.1'
+      linha 382 ThetaSerpentis: [60 | 49 | 14/01/2026 | 47 | 40 | 58.2] -> [60 | 49 | 14.1 | 47 | 40 | 58.2]
+      linha 383 EtaSerpentis: Alt(sec): célula convertida pelo Excel em data (20/07/2026) -> reconstruída como '20.7'
+      linha 383 EtaSerpentis: [62 | 46 | 42.7 | 58 | 52 | 20/07/2026] -> [62 | 46 | 42.7 | 58 | 52 | 20.7]
+      linha 384 OmicronSerpentis: [73 | 27 | 41.1 | 72 | 13 | 52.7] -> [73 | 27 | 41.1 | 72 | 13 | 52.7]
+      linha 385 XiSerpentis: [80 | 45 | 22.0 | 73 | 52 | 51.1] -> [80 | 45 | 22.0 | 73 | 52 | 51.1]
+      linha 386 NuSerpentis: [65 | 35 | 56.8 | 76 | 47 | 50.6] -> [65 | 35 | 56.8 | 76 | 47 | 50.6]
+   [28/07/2026] aba '28072026- Concluído' -> 07-28-26.txt
+      linha 64 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (21/08/2026) -> reconstruída como '21.8'
+      linha 64 MuSerpentis: [317 | 25 | 31.2 | 69 | 52 | 21/08/2026] -> [317 | 25 | 31.2 | 69 | 52 | 21.8]
+      linha 65 EpsilonSerpentis: [329 | 19 | 56.1 | 63 | 28 | 43.3] -> [329 | 19 | 56.1 | 63 | 28 | 43.3]
+      linha 66 Unukalhai: [328 | 20 | 4.8 | 60 | 58 | 54.4] -> [328 | 20 | 4.8 | 60 | 58 | 54.4]
+      linha 67 DeltaSerpentis: [328 | 23 | 40.8 | 56 | 14 | 55.8] -> [328 | 23 | 40.8 | 56 | 14 | 55.8]
+      linha 68 BetaSerpentis: Az(sec): célula convertida pelo Excel em data (12/02/2026) -> reconstruída como '12.2'
+      linha 68 BetaSerpentis: [336 | 28 | 12/02/2026 | 53 | 7 | 2.6] -> [336 | 28 | 12.2 | 53 | 7 | 2.6]
+      linha 69 KappaSerpentis: [339 | 1 | 57.6 | 50 | 49 | 12.0] -> [339 | 1 | 57.6 | 50 | 49 | 12.0]
+      linha 70 GammaSerpentis: Az(sec): célula convertida pelo Excel em data (20/03/2026) -> reconstruída como '20.3'
+      linha 70 GammaSerpentis: Alt(sec): célula convertida pelo Excel em data (21/03/2026) -> reconstruída como '21.3'
+      linha 70 GammaSerpentis: [340 | 29 | 20/03/2026 | 53 | 47 | 21/03/2026] -> [340 | 29 | 20.3 | 53 | 47 | 21.3]
+      linha 71 ThetaSerpentis: [58 | 12 | 51.2 | 50 | 5 | 43.6] -> [58 | 12 | 51.2 | 50 | 5 | 43.6]
+      linha 72 EtaSerpentis: [59 | 26 | 08.40 | 61 | 19 | 45.8] -> [59 | 26 | 08.40 | 61 | 19 | 45.8]
+      linha 73 OmicronSerpentis: [69 | 25 | 42.9 | 74 | 53 | 58.6] -> [69 | 25 | 42.9 | 74 | 53 | 58.6]
+      linha 74 XiSerpentis: [77 | 45 | 48.6 | 76 | 38 | 51.7] -> [77 | 45 | 48.6 | 76 | 38 | 51.7]
+      linha 75 NuSerpentis: Az(sec): célula convertida pelo Excel em data (11/02/2026) -> reconstruída como '11.2'
+      linha 75 NuSerpentis: [58 | 20 | 11/02/2026 | 79 | 17 | 02.70] -> [58 | 20 | 11.2 | 79 | 17 | 02.70]
+   [31/07/2026] aba '31072026 - concluído' -> 07-31-26.txt
+      linha 401 MuSerpentis: [311 | 24 | 06.4 | 67 | 52 | 33.6] -> [311 | 24 | 06.4 | 67 | 52 | 33.6]
+      linha 402 EpsilonSerpentis: [323 | 51 | 00.9 | 61 | 56 | 35.0] -> [323 | 51 | 00.9 | 61 | 56 | 35.0]
+      linha 403 Unukalhai: [323 | 20 | 18.7 | 59 | 24 | 59.6] -> [323 | 20 | 18.7 | 59 | 24 | 59.6]
+      linha 404 DeltaSerpentis: [324 | 03 | 39.5 | 54 | 42 | 05.4] -> [324 | 03 | 39.5 | 54 | 42 | 05.4]
+      linha 405 BetaSerpentis: [332 | 13 | 42.5 | 51 | 54 | 57.2] -> [332 | 13 | 42.5 | 51 | 54 | 57.2]
+      linha 406 KappaSerpentis: [334 | 58 | 49.0 | 49 | 44 | 16.4] -> [334 | 58 | 49.0 | 49 | 44 | 16.4]
+      linha 407 GammaSerpentis: [336 | 03 | 07.6 | 52 | 45 | 46.6] -> [336 | 03 | 07.6 | 52 | 45 | 46.6]
+      linha 408 ThetaSerpentis: [55 | 21 | 07.2 | 52 | 27 | 01.0] -> [55 | 21 | 07.2 | 52 | 27 | 01.0]
+      linha 409 EtaSerpentis: [55 | 35 | 42.0 | 63 | 42 | 00.1] -> [55 | 35 | 42.0 | 63 | 42 | 00.1]
+      linha 410 OmicronSerpentis: [63 | 58 | 19.1 | 77 | 28 | 38.1] -> [63 | 58 | 19.1 | 77 | 28 | 38.1]
+      linha 411 XiSerpentis: [73 | 32 | 51.6 | 79 | 21 | 53.9] -> [73 | 32 | 51.6 | 79 | 21 | 53.9]
+      linha 412 NuSerpentis: [47 | 22 | 06.6 | 81 | 31 | 38.7] -> [47 | 22 | 06.6 | 81 | 31 | 38.7]
+   [03/08/2026] aba '03082026-concluído' -> 08-03-26.txt
+      linha 399 MuSerpentis: [306 | 22 | 10.4 | 65 | 38 | 16.7] -> [306 | 22 | 10.4 | 65 | 38 | 16.7]
+      linha 400 OmegaSerpentis: [315 | 42 | 20.0 | 61 | 48 | 13.3] -> [315 | 42 | 20.0 | 61 | 48 | 13.3]
+      linha 401 EpsilonSerpentis: [318 | 55 | 43.1 | 60 | 08 | 12.6] -> [318 | 55 | 43.1 | 60 | 08 | 12.6]
+      linha 402 Unukalhai: [318 | 48 | 57.1 | 57 | 35 | 55.5] -> [318 | 48 | 57.1 | 57 | 35 | 55.5]
+      linha 403 DeltaSerpentis: [320 | 04 | 29.5 | 52 | 55 | 19.8] -> [320 | 04 | 29.5 | 52 | 55 | 19.8]
+      linha 404 BetaSerpentis: [328 | 13 | 45.2 | 50 | 28 | 07.2] -> [328 | 13 | 45.2 | 50 | 28 | 07.2]
+      linha 405 KappaSerpentis: [331 | 07 | 19.3 | 48 | 24 | 46.2] -> [331 | 07 | 19.3 | 48 | 24 | 46.2]
+      linha 406 GammaSerpentis: [331 | 50 | 09.7 | 51 | 28 | 36.7] -> [331 | 50 | 09.7 | 51 | 28 | 36.7]
+      linha 407 ThetaSerpentis: [52 | 03 | 46.6 | 54 | 42 | 45.9] -> [52 | 03 | 46.6 | 54 | 42 | 45.9]
+      linha 408 EtaSerpentis: [50 | 56 | 37.2 | 65 | 56 | 59.6] -> [50 | 56 | 37.2 | 65 | 56 | 59.6]
+      linha 409 OmicronSerpentis: [55 | 40 | 22.8 | 79 | 54 | 49.3] -> [55 | 40 | 22.8 | 79 | 54 | 49.3]
+      linha 410 XiSerpentis: [66 | 23 | 37.8 | 82 | 01 | 13.3] -> [66 | 23 | 37.8 | 82 | 01 | 13.3]
+      linha 411 NuSerpentis: [29 | 27 | 49.2 | 83 | 16 | 31.8] -> [29 | 27 | 49.2 | 83 | 16 | 31.8]
+   [06/08/2026] aba '06082026 - concluído' -> 08-06-26.txt
+      linha 391 MuSerpentis: [302 | 05 | 49.0 | 63 | 22 | 45.6] -> [302 | 05 | 49.0 | 63 | 22 | 45.6]
+      linha 392 EpsilonSerpentis: [314 | 33 | 55.8 | 58 | 16 | 35.2] -> [314 | 33 | 55.8 | 58 | 16 | 35.2]
+      linha 393 Unukalhai: [314 | 46 | 18.9 | 55 | 44 | 24.8] -> [314 | 46 | 18.9 | 55 | 44 | 24.8]
+      linha 394 DeltaSerpentis: [316 | 27 | 38.2 | 51 | 07 | 01.5] -> [316 | 27 | 38.2 | 51 | 07 | 01.5]
+      linha 395 BetaSerpentis: [324 | 32 | 58.0 | 48 | 58 | 37.1] -> [324 | 32 | 58.0 | 48 | 58 | 37.1]
+      linha 396 KappaSerpentis: [327 | 32 | 50.9 | 47 | 02 | 33.5] -> [327 | 32 | 50.9 | 47 | 02 | 33.5]
+      linha 397 GammaSerpentis: [327 | 56 | 33.1 | 50 | 07 | 47.2] -> [327 | 56 | 33.1 | 50 | 07 | 47.2]
+      linha 398 ThetaSerpentis: [48 | 34 | 59.2 | 56 | 51 | 59.2] -> [48 | 34 | 59.2 | 56 | 51 | 59.2]
+      linha 399 EtaSerpentis: [45 | 45 | 41.6 | 68 | 02 | 38.4] -> [45 | 45 | 41.6 | 68 | 02 | 38.4]
+      linha 400 OmicronSerpentis: [43 | 40 | 01.3 | 32 | 03 | 26.6] -> [43 | 40 | 01.3 | 32 | 03 | 26.6]
+      linha 401 XiSerpentis: [54 | 13 | 58.0 | 84 | 27 | 09.7] -> [54 | 13 | 58.0 | 84 | 27 | 09.7]
+      linha 402 NuSerpentis: [04 | 30 | 36.5 | 84 | 08 | 37.6] -> [04 | 30 | 36.5 | 84 | 08 | 37.6]
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 404 MuSerpentis: [298 | 28 | 21.9 | 60 | 57 | 36.2] -> [298 | 28 | 21.9 | 60 | 57 | 36.2]
+      linha 405 EpsilonSerpentis: [310 | 40 | 08.7 | 56 | 12 | 51.4] -> [310 | 40 | 08.7 | 56 | 12 | 51.4]
+      linha 406 Unukalhai: [311 | 07 | 36.0 | 53 | 41 | 20.9] -> [311 | 07 | 36.0 | 53 | 41 | 20.9]
+      linha 407 DeltaSerpentis: [313 | 08 | 59.0 | 49 | 07 | 44.0] -> [313 | 08 | 59.0 | 49 | 07 | 44.0]
+      linha 408 BetaSerpentis: [321 | 06 | 39.7 | 47 | 17 | 01.0] -> [321 | 06 | 39.7 | 47 | 17 | 01.0]
+      linha 409 KappaSerpentis: [324 | 10 | 37.3 | 45 | 28 | 10.6] -> [324 | 10 | 37.3 | 45 | 28 | 10.6]
+      linha 410 GammaSerpentis: [324 | 17 | 10.8 | 48 | 34 | 01.1] -> [324 | 17 | 10.8 | 48 | 34 | 01.1]
+      linha 411 ThetaSerpentis: [44 | 34 | 02.2 | 58 | 53 | 58.5] -> [44 | 34 | 02.2 | 58 | 53 | 58.5]
+      linha 412 EtaSerpentis: [39 | 26 | 34.5 | 69 | 56 | 27.0] -> [39 | 26 | 34.5 | 69 | 56 | 27.0]
+      linha 413 OmicronSerpentis: [24 | 06 | 29.6 | 83 | 38 | 21.5] -> [24 | 06 | 29.6 | 83 | 38 | 21.5]
+      linha 414 XiSerpentis: [26 | 37 | 56.0 | 86 | 19 | 08.0] -> [26 | 37 | 56.0 | 86 | 19 | 08.0]
+      linha 415 NuSerpentis: [337 | 22 | 51.9 | 83 | 41 | 28.0] -> [337 | 22 | 51.9 | 83 | 41 | 28.0]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 397 MuSerpentis: [295 | 22 | 44.6 | 58 | 24 | 36.0] -> [295 | 22 | 44.6 | 58 | 24 | 36.0]
+      linha 398 OmegaSerpentis: [304 | 01 | 04.6 | 55 | 20 | 06.2] -> [304 | 01 | 04.6 | 55 | 20 | 06.2]
+      linha 399 EpsilonSerpentis: [307 | 11 | 55.8 | 53 | 58 | 45.3] -> [307 | 11 | 55.8 | 53 | 58 | 45.3]
+      linha 400 Unukalhai: [307 | 50 | 57.3 | 51 | 28 | 16.9] -> [307 | 50 | 57.3 | 51 | 28 | 16.9]
+      linha 401 DeltaSerpentis: [310 | 07 | 30.9 | 46 | 58 | 46.1] -> [310 | 07 | 30.9 | 46 | 58 | 46.1]
+      linha 402 BetaSerpentis: [317 | 54 | 56.5 | 45 | 24 | 30.1] -> [317 | 54 | 56.5 | 45 | 24 | 30.1]
+      linha 403 KappaSerpentis: [321 | 01 | 04.7 | 43 | 42 | 42.5] -> [321 | 01 | 04.7 | 43 | 42 | 42.5]
+      linha 404 GammaSerpentis: [320 | 52 | 35.8 | 46 | 48 | 29.6] -> [320 | 52 | 35.8 | 46 | 48 | 29.6]
+      linha 405 ThetaSerpentis: [39 | 56 | 12.1 | 60 | 46 | 36.4] -> [39 | 56 | 12.1 | 60 | 46 | 36.4]
+      linha 406 EtaSerpentis: [31 | 47 | 37.5 | 71 | 33 | 39.3] -> [31 | 47 | 37.5 | 71 | 33 | 39.3]
+      linha 407 OmicronSerpentis: [356 | 47 | 49.4 | 84 | 07 | 24.4] -> [356 | 47 | 49.4 | 84 | 07 | 24.4]
+      linha 408 XiSerpentis: [339 | 36 | 45.4 | 86 | 26 | 19.4] -> [339 | 36 | 45.4 | 86 | 26 | 19.4]
+      linha 409 NuSerpentis: [317 | 20 | 31.0 | 82 | 06 | 03.4] -> [317 | 20 | 31.0 | 82 | 06 | 03.4]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 36 MuSerpentis: Az(sec): célula convertida pelo Excel em data (18/08/2026) -> reconstruída como '18.8'
+      linha 36 MuSerpentis: [292 | 38 | 18/08/2026 | 55 | 53 | 41.0] -> [292 | 38 | 18.8 | 55 | 53 | 41.0]
+      linha 37 EpsilonSerpentis: Az(sec): célula convertida pelo Excel em data (19/05/2026) -> reconstruída como '19.5'
+      linha 37 EpsilonSerpentis: [304 | 5 | 19/05/2026 | 51 | 44 | 53.8] -> [304 | 5 | 19.5 | 51 | 44 | 53.8]
+      linha 38 Unukalhai: [304 | 53 | 30.0 | 49 | 15 | 37.2] -> [304 | 53 | 30.0 | 49 | 15 | 37.2]
+      linha 39 DeltaSerpentis: Alt(sec): célula convertida pelo Excel em data (15/03/2026) -> reconstruída como '15.3'
+      linha 39 DeltaSerpentis: [307 | 22 | 05.60 | 44 | 50 | 15/03/2026] -> [307 | 22 | 05.60 | 44 | 50 | 15.3]
+      linha 40 BetaSerpentis: Alt(sec): célula convertida pelo Excel em data (15/09/2026) -> reconstruída como '15.9'
+      linha 40 BetaSerpentis: [314 | 59 | 02.60 | 43 | 31 | 15/09/2026] -> [314 | 59 | 02.60 | 43 | 31 | 15.9]
+      linha 41 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (22/02/2026) -> reconstruída como '22.2'
+      linha 41 KappaSerpentis: [318 | 6 | 22/02/2026 | 41 | 56 | 12.0] -> [318 | 6 | 22.2 | 41 | 56 | 12.0]
+      linha 42 GammaSerpentis: Alt(sec): célula convertida pelo Excel em data (31/08/2026) -> reconstruída como '31.8'
+      linha 42 GammaSerpentis: [317 | 44 | 50.6 | 45 | 1 | 31/08/2026] -> [317 | 44 | 50.6 | 45 | 1 | 31.8]
+      linha 43 ThetaSerpentis: Az(sec): célula convertida pelo Excel em data (22/07/2026) -> reconstruída como '22.7'
+      linha 43 ThetaSerpentis: [34 | 59 | 22/07/2026 | 62 | 29 | 02.40] -> [34 | 59 | 22.7 | 62 | 29 | 02.40]
+      linha 44 EtaSerpentis: Alt(sec): célula convertida pelo Excel em data (29/04/2026) -> reconstruída como '29.4'
+      linha 44 EtaSerpentis: [23 | 16 | 46.5 | 72 | 52 | 29/04/2026] -> [23 | 16 | 46.5 | 72 | 52 | 29.4]
+      linha 45 OmicronSerpentis: Alt(sec): célula convertida pelo Excel em data (18/03/2026) -> reconstruída como '18.3'
+      linha 45 OmicronSerpentis: [331 | 17 | 22.0 | 83 | 23 | 18/03/2026] -> [331 | 17 | 22.0 | 83 | 23 | 18.3]
+      linha 46 XiSerpentis: Alt(sec): célula convertida pelo Excel em data (07/10/2026) -> reconstruída como '7.1'
+      linha 46 XiSerpentis: [308 | 45 | 11.0 | 84 | 48 | 07/10/2026] -> [308 | 45 | 11.0 | 84 | 48 | 7.1]
+      linha 47 NuSerpentis: [304 | 38 | 40.5 | 80 | 1 | 56.1] -> [304 | 38 | 40.5 | 80 | 1 | 56.1]
+   [18/08/2026] aba '18082026 - Concluído' -> 08-18-26.txt
+      linha 373 MuSerpentis: Alt(sec): célula convertida pelo Excel em data (30/09/2026) -> reconstruída como '30.9'
+      linha 373 MuSerpentis: [290 | 15 | 44.5 | 53 | 18 | 30/09/2026] -> [290 | 15 | 44.5 | 53 | 18 | 30.9]
+      linha 374 EpsilonSerpentis: [301 | 19 | 00.5 | 49 | 24 | 38.0] -> [301 | 19 | 00.5 | 49 | 24 | 38.0]
+      linha 375 Unukalhai: Az(sec): célula convertida pelo Excel em data (02/08/2026) -> reconstruída como '2.8'
+      linha 375 Unukalhai: [302 | 14 | 02/08/2026 | 46 | 56 | 43.8] -> [302 | 14 | 2.8 | 46 | 56 | 43.8]
+      linha 376 DeltaSerpentis: Az(sec): célula convertida pelo Excel em data (27/05/2026) -> reconstruída como '27.5'
+      linha 376 DeltaSerpentis: [304 | 51 | 27/05/2026 | 42 | 35 | 36.7] -> [304 | 51 | 27.5 | 42 | 35 | 36.7]
+      linha 377 BetaSerpentis: [312 | 16 | 53.7 | 41 | 30 | 39.5] -> [312 | 16 | 53.7 | 41 | 30 | 39.5]
+      linha 378 GammaSerpentis: Az(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 378 GammaSerpentis: [314 | 51 | 29/05/2026 | 43 | 6 | 25.0] -> [314 | 51 | 29.5 | 43 | 6 | 25.0]
+      linha 379 KappaSerpentis: Az(sec): célula convertida pelo Excel em data (11/07/2026) -> reconstruída como '11.7'
+      linha 379 KappaSerpentis: Alt(sec): célula convertida pelo Excel em data (02/08/2026) -> reconstruída como '2.8'
+      linha 379 KappaSerpentis: [315 | 24 | 11/07/2026 | 40 | 2 | 02/08/2026] -> [315 | 24 | 11.7 | 40 | 2 | 2.8]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 394 MuSerpentis: [288 | 07 | 22.3 | 50 | 39 | 19.5] -> [288 | 07 | 22.3 | 50 | 39 | 19.5]
+      linha 395 EpsilonSerpentis: [298 | 46 | 58.7 | 46 | 58 | 51.9] -> [298 | 46 | 58.7 | 46 | 58 | 51.9]
+      linha 396 Unukalhai: [299 | 47 | 17.4 | 44 | 32 | 29.2] -> [299 | 47 | 17.4 | 44 | 32 | 29.2]
+      linha 397 DeltaSerpentis: [302 | 31 | 19.5 | 40 | 15 | 45.7] -> [302 | 31 | 19.5 | 40 | 15 | 45.7]
+      linha 398 BetaSerpentis: [309 | 44 | 52.7 | 39 | 23 | 56.9] -> [309 | 44 | 52.7 | 39 | 23 | 56.9]
+      linha 399 KappaSerpentis: [312 | 51 | 20.9 | 38 | 01 | 37.0] -> [312 | 51 | 20.9 | 38 | 01 | 37.0]
+      linha 400 GammaSerpentis: [312 | 08 | 56.1 | 41 | 04 | 34.5] -> [312 | 08 | 56.1 | 41 | 04 | 34.5]
+      linha 401 ThetaSerpentis: [23 | 05 | 44.4 | 65 | 13 | 22.7] -> [23 | 05 | 44.4 | 65 | 13 | 22.7]
+      linha 402 EtaSerpentis: [02 | 50 | 38.5 | 74 | 09 | 47.6] -> [02 | 50 | 38.5 | 74 | 09 | 47.6]
+      linha 403 OmicronSerpentis: [302 | 07 | 05.9 | 79 | 26 | 13.7] -> [302 | 07 | 05.9 | 79 | 26 | 13.7]
+      linha 404 XiSerpentis: [287 | 17 | 44.5 | 79 | 47 | 11.3] -> [287 | 17 | 44.5 | 79 | 47 | 11.3]
+      linha 405 NuSerpentis: [290 | 54 | 05.3 | 75 | 03 | 10.6] -> [290 | 54 | 05.3 | 75 | 03 | 10.6]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 390 MuSerpentis: [286 | 12 | 46.5 | 47 | 58 | 50.9] -> [286 | 12 | 46.5 | 47 | 58 | 50.9]
+      linha 391 EpsilonSerpentis: [296 | 30 | 05.3 | 44 | 30 | 04.3] -> [296 | 30 | 05.3 | 44 | 30 | 04.3]
+      linha 392 Unukalhai: [297 | 34 | 22.4 | 42 | 05 | 08.2] -> [297 | 34 | 22.4 | 42 | 05 | 08.2]
+      linha 393 DeltaSerpentis: [300 | 23 | 15.7 | 37 | 52 | 29.9] -> [300 | 23 | 15.7 | 37 | 52 | 29.9]
+      linha 394 BetaSerpentis: [307 | 25 | 13.4 | 37 | 12 | 39.8] -> [307 | 25 | 13.4 | 37 | 12 | 39.8]
+      linha 395 KappaSerpentis: [310 | 30 | 19.9 | 35 | 56 | 11.0] -> [310 | 30 | 19.9 | 35 | 56 | 11.0]
+      linha 396 GammaSerpentis: [309 | 39 | 40.4 | 38 | 57 | 37.8] -> [309 | 39 | 40.4 | 38 | 57 | 37.8]
+      linha 397 ThetaSerpentis: [16 | 18 | 26.2 | 66 | 10 | 04.0] -> [16 | 18 | 26.2 | 66 | 10 | 04.0]
+      linha 398 EtaSerpentis: [352 | 03 | 46.3 | 74 | 02 | 17.2] -> [352 | 03 | 46.3 | 74 | 02 | 17.2]
+      linha 399 OmicronSerpentis: [294 | 46 | 46.4 | 76 | 58 | 17.8] -> [294 | 46 | 46.4 | 76 | 58 | 17.8]
+      linha 400 XiSerpentis: [282 | 47 | 43.6 | 77 | 04 | 53.4] -> [282 | 47 | 43.6 | 77 | 04 | 53.4]
+      linha 401 NuSerpentis: [286 | 50 | 58.2 | 72 | 24 | 10.3] -> [286 | 50 | 58.2 | 72 | 24 | 10.3]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 462 MuSerpentis: [284 | 28 | 46.3 | 45 | 16 | 47.0] -> [284 | 28 | 46.3 | 45 | 16 | 47.0]
+      linha 463 EpsilonSerpentis: [294 | 25 | 14.8 | 41 | 58 | 19.4] -> [294 | 25 | 14.8 | 41 | 58 | 19.4]
+      linha 464 Unukalhai: [295 | 32 | 32.1 | 39 | 34 | 47.8] -> [295 | 32 | 32.1 | 39 | 34 | 47.8]
+      linha 465 DeltaSerpentis: [298 | 24 | 58.0 | 35 | 26 | 04.3] -> [298 | 24 | 58.0 | 35 | 26 | 04.3]
+      linha 466 BetaSerpentis: [305 | 15 | 45.3 | 34 | 57 | 15.9] -> [305 | 15 | 45.3 | 34 | 57 | 15.9]
+      linha 467 KappaSerpentis: [308 | 19 | 08.2 | 33 | 46 | 18.5] -> [308 | 19 | 08.2 | 33 | 46 | 18.5]
+      linha 468 GammaSerpentis: [307 | 21 | 25.6 | 36 | 46 | 05.3] -> [307 | 21 | 25.6 | 36 | 46 | 05.3]
+      linha 469 ThetaSerpentis: [09 | 04 | 46.4 | 66 | 47 | 00.0] -> [09 | 04 | 46.4 | 66 | 47 | 00.0]
+      linha 470 EtaSerpentis: [341 | 45 | 48.7 | 73 | 24 | 05.2] -> [341 | 45 | 48.7 | 73 | 24 | 05.2]
+      linha 471 OmicronSerpentis: [289 | 40 | 50.6 | 74 | 22 | 39.5] -> [289 | 40 | 50.6 | 74 | 22 | 39.5]
+      linha 472 XiSerpentis: [279 | 42 | 06.7 | 74 | 20 | 04.1] -> [279 | 42 | 06.7 | 74 | 20 | 04.1]
+      linha 473 NuSerpentis: [283 | 44 | 53.1 | 69 | 42 | 04.1] -> [283 | 44 | 53.1 | 69 | 42 | 04.1]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 466 MuSerpentis: [282 | 53 | 32.5 | 42 | 33 | 41.3] -> [282 | 53 | 32.5 | 42 | 33 | 41.3]
+      linha 467 EpsilonSerpentis: [292 | 30 | 46.7 | 39 | 24 | 22.3] -> [292 | 30 | 46.7 | 39 | 24 | 22.3]
+      linha 468 Unukalhai: [293 | 40 | 19.7 | 37 | 02 | 13.6] -> [293 | 40 | 19.7 | 37 | 02 | 13.6]
+      linha 469 DeltaSerpentis: [296 | 35 | 19.2 | 32 | 57 | 16.3] -> [296 | 35 | 19.2 | 32 | 57 | 16.3]
+      linha 470 BetaSerpentis: [303 | 15 | 30.8 | 32 | 38 | 37.6] -> [303 | 15 | 30.8 | 32 | 38 | 37.6]
+      linha 471 KappaSerpentis: [306 | 16 | 57.0 | 31 | 32 | 53.5] -> [306 | 16 | 57.0 | 31 | 32 | 53.5]
+      linha 472 GammaSerpentis: [305 | 13 | 11.9 | 34 | 30 | 51.7] -> [305 | 13 | 11.9 | 34 | 30 | 51.7]
+      linha 473 ThetaSerpentis: [01 | 35 | 05.6 | 67 | 02 | 41.7] -> [01 | 35 | 05.6 | 67 | 02 | 41.7]
+      linha 474 EtaSerpentis: [332 | 26 | 35.8 | 72 | 18 | 34.5] -> [332 | 26 | 35.8 | 72 | 18 | 34.5]
+      linha 475 OmicronSerpentis: [285 | 55 | 20.3 | 71 | 42 | 40.4] -> [285 | 55 | 20.3 | 71 | 42 | 40.4]
+      linha 476 XiSerpentis: [277 | 23 | 40.8 | 71 | 33 | 56.5] -> [277 | 23 | 40.8 | 71 | 33 | 56.5]
+      linha 477 NuSerpentis: [281 | 16 | 17.0 | 66 | 58 | 04.4] -> [281 | 16 | 17.0 | 66 | 58 | 04.4]

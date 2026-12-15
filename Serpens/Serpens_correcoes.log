@@ -1,0 +1,23 @@
+CORREÇÕES DE COORDENADAS — Serpens
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+08-06-26.txt | OmicronSerpentis | 43 40 01.3 / 32 03 26.6 -> 43 40 01.3 / 82 03 26.7 | desvio de 50.0° em relação ao Stellarium
+
+Total: 1 linha(s) corrigida(s) em 1 arquivo(s).
+
+
+ESTRELAS / DADOS FALTANTES PREENCHIDOS — revisão de 15/11/2026
+Referência: Stellarium Web, Nova Venécia, 20:00 (UTC-3). Formato: ARQUIVO | ESTRELA | ANTES -> DEPOIS (Az ° ' " / Alt ° ' ") | MOTIVO
+
+06-22-26.txt | OmegaSerpentis | (estrela ausente no arquivo) -> 48 37 35.8 / 59 51 59.4 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+07-10-26.txt | OmegaSerpentis | (estrela ausente no arquivo) -> 12 13 44.8 / 68 43 46.9 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+07-19-26.txt | OmegaSerpentis | (estrela ausente no arquivo) -> 347 38 25.1 / 68 43 11.3 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | ThetaSerpentis | (estrela ausente no arquivo) -> 29 20 19.3 / 63 59 03.8 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | EtaSerpentis | (estrela ausente no arquivo) -> 13 27 01.4 / 73 45 53.3 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | OmicronSerpentis | (estrela ausente no arquivo) -> 313 22 57.0 / 81 39 37.1 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | XiSerpentis | (estrela ausente no arquivo) -> 294 38 50.3 / 82 24 19.1 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+08-18-26.txt | NuSerpentis | (estrela ausente no arquivo) -> 296 28 53.8 / 77 37 09.5 | estrela presente nos dias vizinhos mas faltando na planilha; inserida com Stellarium
+06-04-26.txt | Alya | -90 -90 -90 / -90 -90 -90 -> 84 49 10.2 / 2 20 31.9 | linha sem dados na planilha; preenchido com Stellarium (obs.: Alya = Theta¹ Serpentis, mesma estrela da linha ThetaSerpentis deste arquivo — linha duplicada na planilha)
+
+Total: 9 linha(s) preenchida(s) em 5 arquivo(s).
