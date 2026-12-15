@@ -1,0 +1,243 @@
+LOG DA CONSTELAÇÃO: Pisces
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Pisces   |   Arquivos gerados: 31  (6 com dados da planilha, 25 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Pisces' (108 linhas)  -> padronizado como 'Pisces' / pasta 'Pisces'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Pisces. Lista de estrelas copiada do dia 12/08/2026: ThetaPiscium, GammaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, Alrescha, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Pisces. Lista de estrelas copiada do dia 15/08/2026: GammaPiscium, ThetaPiscium, KappaPiscium, LambdaPiscium, IotaPiscium, OmegaPiscium, 41Piscium, DeltaPiscium, EpsilonPiscium, MuPiscium, NuPiscium, XiPiscium, AlreschaPiscium, OmicronPiscium, EtaPiscium, PhiPiscium, SigmaPiscium, UpsilonPiscium
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   'UpsilonPIscium' (2 dia(s)) e 'UpsilonPiscium' (4 dia(s)) parecem ser a MESMA estrela escrita de formas diferentes — os nomes NÃO foram alterados; padronize se for o caso.
+        'UpsilonPIscium': 27/08/2026, 30/08/2026
+        'UpsilonPiscium': 12/08/2026, 15/08/2026, 21/08/2026, 24/08/2026
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   'Alrescha' ausente em 1 de 6 dias: 15/08/2026
+   'AlreschaPiscium' aparece só em 1 de 6 dias: 15/08/2026
+   'UpsilonPIscium' aparece só em 2 de 6 dias: 27/08/2026, 30/08/2026
+   'UpsilonPiscium' ausente em 2 de 6 dias: 27/08/2026, 30/08/2026
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [12/08/2026] aba '12082026 - concluído'
+      - linha 515 IotaPiscium: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 195 EpsilonPiscium: Alt(sec): segundos com 2 casas decimais ('02.30') — esperado 1
+      - linha 197 NuPiscium: Az(sec): segundos com 2 casas decimais ('03.70') — esperado 1
+      - linha 197 NuPiscium: Alt(sec): segundos com 2 casas decimais ('03.60') — esperado 1
+      - linha 201 EtaPiscium: Alt(sec): segundos com 2 casas decimais ('06.90') — esperado 1
+      - linha 204 UpsilonPiscium: Alt(sec): segundos com 2 casas decimais ('05.30') — esperado 1
+   [30/08/2026] aba '30082026 - concluído'
+      - linha 394 DeltaPiscium: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 511 ThetaPiscium: [82 | 38 | 14.6 | 01 | 41 | 21.4] -> [82 | 38 | 14.6 | 01 | 41 | 21.4]
+      linha 512 GammaPiscium: [84 | 41 | 24.5 | 05 | 04 | 31.9] -> [84 | 41 | 24.5 | 05 | 04 | 31.9]
+      linha 513 KappaPiscium: [87 | 24 | 18.5 | 03 | 28 | 56.7] -> [87 | 24 | 18.5 | 03 | 28 | 56.7]
+      linha 514 LambdaPiscium: [88 | 07 | 23.1 | 00 | 04 | 19.4] -> [88 | 07 | 23.1 | 00 | 04 | 19.4]
+      linha 515 IotaPiscium: [84 | 18 | 54.0 | -00 |  32 | 47.3] -> [84 | 18 | 54.0 | -00 | 32 | 47.3]
+      linha 516 OmegaPiscium: [84 | 39 | 36.5 | -06 | 09 | 58.0] -> [84 | 39 | 36.5 | -06 | 09 | 58.0]
+      linha 517 41Piscium: [85 | 01 | 04.5 | -11 | 35 | 37.0] -> [85 | 01 | 04.5 | -11 | 35 | 37.0]
+      linha 518 DeltaPiscium: [87 | 45 | 51.6 | -18 | 03 | 02.8] -> [87 | 45 | 51.6 | -18 | 03 | 02.8]
+      linha 519 EpsilonPiscium: [88 | 33 | 40.5 | -21 | 30 | 54.3] -> [88 | 33 | 40.5 | -21 | 30 | 54.3]
+      linha 520 MuPiscium: [92 | 37 | 10.8 | -27 | 26 | 35.7] -> [92 | 37 | 10.8 | -27 | 26 | 35.7]
+      linha 521 NuPiscium: [94 | 19 | 22.3 | -29 | 53 | 38.9] -> [94 | 19 | 22.3 | -29 | 53 | 38.9]
+      linha 522 XiPiscium: [98 | 00 | 59.3 | -31 | 59 | 21.6] -> [98 | 00 | 59.3 | -31 | 59 | 21.6]
+      linha 523 Alrescha: [99 | 22 | 14.5 | -33 | 49 | 41.6] -> [99 | 22 | 14.5 | -33 | 49 | 41.6]
+      linha 524 OmicronPiscium: [90 | 35 | 03.7 | -31 | 55 | 53.6] -> [90 | 35 | 03.7 | -31 | 55 | 53.6]
+      linha 525 EtaPiscium: [82 | 35 | 27.3 | -30 | 12 | 30.9] -> [82 | 35 | 27.3 | -30 | 12 | 30.9]
+      linha 526 PhiPiscium: [71 | 18 | 39.3 | -27 | 52 | 10.5] -> [71 | 18 | 39.3 | -27 | 52 | 10.5]
+      linha 527 SigmaPiscium: [62 | 54 | 18.9 | -26 | 27 | 10.6] -> [62 | 54 | 18.9 | -26 | 27 | 10.6]
+      linha 528 UpsilonPiscium: [68 | 29 | 26.6 | -29 | 31 | 03.7] -> [68 | 29 | 26.6 | -29 | 31 | 03.7]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 187 GammaPiscium: Az(sec): célula convertida pelo Excel em data (15/06/2026) -> reconstruída como '15.6'
+      linha 187 GammaPiscium: Alt(sec): célula convertida pelo Excel em data (03/10/2026) -> reconstruída como '3.1'
+      linha 187 GammaPiscium: [83 | 42 | 15/06/2026 | 7 | 43 | 03/10/2026] -> [83 | 42 | 15.6 | 7 | 43 | 3.1]
+      linha 188 ThetaPiscium: Alt(sec): célula convertida pelo Excel em data (26/04/2026) -> reconstruída como '26.4'
+      linha 188 ThetaPiscium: [81 | 39 | 52.5 | 4 | 9 | 26/04/2026] -> [81 | 39 | 52.5 | 4 | 9 | 26.4]
+      linha 189 KappaPiscium: Az(sec): célula convertida pelo Excel em data (18/07/2026) -> reconstruída como '18.7'
+      linha 189 KappaPiscium: [86 | 26 | 18/07/2026 | 6 | 4 | 59.9] -> [86 | 26 | 18.7 | 6 | 4 | 59.9]
+      linha 190 LambdaPiscium: Az(sec): célula convertida pelo Excel em data (01/10/2026) -> reconstruída como '1.1'
+      linha 190 LambdaPiscium: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 190 LambdaPiscium: [87 | 10 | 01/10/2026 | 2 | 20 | 29/05/2026] -> [87 | 10 | 1.1 | 2 | 20 | 29.5]
+      linha 191 IotaPiscium: Alt(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 191 IotaPiscium: [83 | 21 | 35.1 | 1 | 35 | 16/05/2026] -> [83 | 21 | 35.1 | 1 | 35 | 16.5]
+      linha 192 OmegaPiscium: [83 | 43 | 46.9 | -3 | 21 | 52.4] -> [83 | 43 | 46.9 | -3 | 21 | 52.4]
+      linha 193 41Piscium: [84 | 6 | 42.2 | -8 | 47 | 25.0] -> [84 | 6 | 42.2 | -8 | 47 | 25.0]
+      linha 194 DeltaPiscium: Alt(sec): célula convertida pelo Excel em data (16/05/2026) -> reconstruída como '16.5'
+      linha 194 DeltaPiscium: [86 | 50 | 59.3 | -15 | 14 | 16/05/2026] -> [86 | 50 | 59.3 | -15 | 14 | 16.5]
+      linha 195 EpsilonPiscium: Az(sec): célula convertida pelo Excel em data (28/09/2026) -> reconstruída como '28.9'
+      linha 195 EpsilonPiscium: [87 | 38 | 28/09/2026 | -18 | 42 | 02.30] -> [87 | 38 | 28.9 | -18 | 42 | 02.30]
+      linha 196 MuPiscium: [91 | 36 | 53.4 | -24 | 37 | 45.1] -> [91 | 36 | 53.4 | -24 | 37 | 45.1]
+      linha 197 NuPiscium: [93 | 16 | 03.70 | -27 | 5 | 03.60] -> [93 | 16 | 03.70 | -27 | 5 | 03.60]
+      linha 198 XiPiscium: [96 | 50 | 49.7 | -29 | 11 | 49.1] -> [96 | 50 | 49.7 | -29 | 11 | 49.1]
+      linha 199 AlreschaPiscium: [98 | 8 | 39.3 | -31 | 2 | 42.1] -> [98 | 8 | 39.3 | -31 | 2 | 42.1]
+      linha 200 OmicronPiscium: [89 | 37 | 38.4 | -29 | 6 | 56.1] -> [89 | 37 | 38.4 | -29 | 6 | 56.1]
+      linha 201 EtaPiscium: [81 | 50 | 48.0 | -27 | 25 | 06.90] -> [81 | 50 | 48.0 | -27 | 25 | 06.90]
+      linha 202 PhiPiscium: Alt(sec): célula convertida pelo Excel em data (21/09/2026) -> reconstruída como '21.9'
+      linha 202 PhiPiscium: [70 | 48 | 48.1 | -25 | 12 | 21/09/2026] -> [70 | 48 | 48.1 | -25 | 12 | 21.9]
+      linha 203 SigmaPiscium: Az(sec): célula convertida pelo Excel em data (30/03/2026) -> reconstruída como '30.3'
+      linha 203 SigmaPiscium: [62 | 33 | 30/03/2026 | -23 | 56 | 59.9] -> [62 | 33 | 30.3 | -23 | 56 | 59.9]
+      linha 204 UpsilonPiscium: [68 | 5 | 43.7 | -26 | 54 | 05.30] -> [68 | 5 | 43.7 | -26 | 54 | 05.30]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 499 ThetaPiscium: Az(sec): célula convertida pelo Excel em data (18/02/2026) -> reconstruída como '18.2'
+      linha 499 ThetaPiscium: Alt(sec): célula convertida pelo Excel em data (29/05/2026) -> reconstruída como '29.5'
+      linha 499 ThetaPiscium: [79 | 39 | 18/02/2026 | 9 | 46 | 29/05/2026] -> [79 | 39 | 18.2 | 9 | 46 | 29.5]
+      linha 500 GammaPiscium: Az(sec): célula convertida pelo Excel em data (23/02/2026) -> reconstruída como '23.2'
+      linha 500 GammaPiscium: Alt(sec): célula convertida pelo Excel em data (25/08/2026) -> reconstruída como '25.8'
+      linha 500 GammaPiscium: [81 | 40 | 23/02/2026 | 13 | 20 | 25/08/2026] -> [81 | 40 | 23.2 | 13 | 20 | 25.8]
+      linha 501 KappaPiscium: Az(sec): célula convertida pelo Excel em data (12/03/2026) -> reconstruída como '12.3'
+      linha 501 KappaPiscium: [84 | 28 | 12/03/2026 | 11 | 44 | 34.8] -> [84 | 28 | 12.3 | 11 | 44 | 34.8]
+      linha 502 LambdaPiscium: Az(sec): célula convertida pelo Excel em data (04/03/2026) -> reconstruída como '4.3'
+      linha 502 LambdaPiscium: Alt(sec): célula convertida pelo Excel em data (18/07/2026) -> reconstruída como '18.7'
+      linha 502 LambdaPiscium: [85 | 14 | 04/03/2026 | 8 | 2 | 18/07/2026] -> [85 | 14 | 4.3 | 8 | 2 | 18.7]
+      linha 503 IotaPiscium: Az(sec): célula convertida pelo Excel em data (14/03/2026) -> reconstruída como '14.3'
+      linha 503 IotaPiscium: [81 | 24 | 14/03/2026 | 7 | 15 | 29.0] -> [81 | 24 | 14.3 | 7 | 15 | 29.0]
+      linha 504 OmegaPiscium: Az(sec): célula convertida pelo Excel em data (16/01/2026) -> reconstruída como '16.1'
+      linha 504 OmegaPiscium: [81 | 50 | 16/01/2026 | 2 | 27 | 22.0] -> [81 | 50 | 16.1 | 2 | 27 | 22.0]
+      linha 505 41Piscium: Alt(sec): célula convertida pelo Excel em data (17/08/2026) -> reconstruída como '17.8'
+      linha 505 41Piscium: [82 | 16 | 57.1 | -2 | 48 | 17/08/2026] -> [82 | 16 | 57.1 | -2 | 48 | 17.8]
+      linha 506 DeltaPiscium: Az(sec): célula convertida pelo Excel em data (17/06/2026) -> reconstruída como '17.6'
+      linha 506 DeltaPiscium: Alt(sec): célula convertida pelo Excel em data (04/04/2026) -> reconstruída como '4.4'
+      linha 506 DeltaPiscium: [85 | 2 | 17/06/2026 | -9 | 39 | 04/04/2026] -> [85 | 2 | 17.6 | -9 | 39 | 4.4]
+      linha 507 EpsilonPiscium: [85 | 49 | 59.4 | -13 | 6 | 32.6] -> [85 | 49 | 59.4 | -13 | 6 | 32.6]
+      linha 508 MuPiscium: Az(sec): célula convertida pelo Excel em data (24/07/2026) -> reconstruída como '24.7'
+      linha 508 MuPiscium: [89 | 41 | 24/07/2026 | -19 | 1 | 44.2] -> [89 | 41 | 24.7 | -19 | 1 | 44.2]
+      linha 509 NuPiscium: Az(sec): célula convertida pelo Excel em data (06/07/2026) -> reconstruída como '6.7'
+      linha 509 NuPiscium: Alt(sec): célula convertida pelo Excel em data (17/02/2026) -> reconstruída como '17.2'
+      linha 509 NuPiscium: [91 | 16 | 06/07/2026 | -21 | 29 | 17/02/2026] -> [91 | 16 | 6.7 | -21 | 29 | 17.2]
+      linha 510 XiPiscium: Az(sec): célula convertida pelo Excel em data (07/06/2026) -> reconstruída como '7.6'
+      linha 510 XiPiscium: Alt(sec): célula convertida pelo Excel em data (28/05/2026) -> reconstruída como '28.5'
+      linha 510 XiPiscium: [94 | 40 | 07/06/2026 | -23 | 37 | 28/05/2026] -> [94 | 40 | 7.6 | -23 | 37 | 28.5]
+      linha 511 Alrescha: Alt(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 511 Alrescha: [95 | 52 | 38.4 | -25 | 29 | 10/04/2026] -> [95 | 52 | 38.4 | -25 | 29 | 10.4]
+      linha 512 OmicronPiscium: Az(sec): célula convertida pelo Excel em data (26/05/2026) -> reconstruída como '26.5'
+      linha 512 OmicronPiscium: [87 | 47 | 26/05/2026 | -23 | 30 | 59.1] -> [87 | 47 | 26.5 | -23 | 30 | 59.1]
+      linha 513 EtaPiscium: [80 | 20 | 44.4 | -21 | 53 | 07.2] -> [80 | 20 | 44.4 | -21 | 53 | 07.2]
+      linha 514 PhiPiscium: [69 | 42 | 04.1 | -19 | 56 | 02.6] -> [69 | 42 | 04.1 | -19 | 56 | 02.6]
+      linha 515 SigmaPiscium: [61 | 41 | 24.6 | -18 | 59 | 53.4] -> [61 | 41 | 24.6 | -18 | 59 | 53.4]
+      linha 516 UpsilonPiscium: [67 | 09 | 36.3 | -21 | 43 | 17.8] -> [67 | 09 | 36.3 | -21 | 43 | 17.8]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 487 ThetaPiscium: nome da estrela 'Theta Piscium' -> 'ThetaPiscium' (espaços removidos)
+      linha 487 ThetaPiscium: Az(sec): célula convertida pelo Excel em data (10/06/2026) -> reconstruída como '10.6'
+      linha 487 ThetaPiscium: Alt(sec): célula convertida pelo Excel em data (18/04/2026) -> reconstruída como '18.4'
+      linha 487 ThetaPiscium: [78 | 36 | 10/06/2026 | 12 | 30 | 18/04/2026] -> [78 | 36 | 10.6 | 12 | 30 | 18.4]
+      linha 488 GammaPiscium: nome da estrela 'Gamma Piscium' -> 'GammaPiscium' (espaços removidos)
+      linha 488 GammaPiscium: [80 | 36 | 41.2 | 16 | 5 | 42.5] -> [80 | 36 | 41.2 | 16 | 5 | 42.5]
+      linha 489 KappaPiscium: nome da estrela 'Kappa Piscium' -> 'KappaPiscium' (espaços removidos)
+      linha 489 KappaPiscium: Az(sec): célula convertida pelo Excel em data (10/04/2026) -> reconstruída como '10.4'
+      linha 489 KappaPiscium: [83 | 27 | 10/04/2026 | 14 | 30 | 45.7] -> [83 | 27 | 10.4 | 14 | 30 | 45.7]
+      linha 490 LambdaPiscium: nome da estrela 'Lambda Piscium' -> 'LambdaPiscium' (espaços removidos)
+      linha 490 LambdaPiscium: [84 | 14 | 36.6 | 10 | 48 | 01.0] -> [84 | 14 | 36.6 | 10 | 48 | 01.0]
+      linha 491 IotaPiscium: nome da estrela 'Iota Piscium' -> 'IotaPiscium' (espaços removidos)
+      linha 491 IotaPiscium: Az(sec): célula convertida pelo Excel em data (19/03/2026) -> reconstruída como '19.3'
+      linha 491 IotaPiscium: [80 | 23 | 19/03/2026 | 9 | 59 | 32.3] -> [80 | 23 | 19.3 | 9 | 59 | 32.3]
+      linha 492 OmegaPiscium: nome da estrela 'Omega Piscium' -> 'OmegaPiscium' (espaços removidos)
+      linha 492 OmegaPiscium: Alt(sec): célula convertida pelo Excel em data (02/05/2026) -> reconstruída como '2.5'
+      linha 492 OmegaPiscium: [80 | 51 | 45.4 | 5 | 7 | 02/05/2026] -> [80 | 51 | 45.4 | 5 | 7 | 2.5]
+      linha 493 41Piscium: nome da estrela '41 Piscium' -> '41Piscium' (espaços removidos)
+      linha 493 41Piscium: [81 | 20 | 47.5 | 0 | 4 | 48.5] -> [81 | 20 | 47.5 | 0 | 4 | 48.5]
+      linha 494 DeltaPiscium: nome da estrela 'Delta Piscium' -> 'DeltaPiscium' (espaços removidos)
+      linha 494 DeltaPiscium: [84 | 7 | 40.0 | -6 | 51 | 49.7] -> [84 | 7 | 40.0 | -6 | 51 | 49.7]
+      linha 495 EpsilonPiscium: nome da estrela 'Epsilon Piscium' -> 'EpsilonPiscium' (espaços removidos)
+      linha 495 EpsilonPiscium: Alt(sec): célula convertida pelo Excel em data (05/06/2026) -> reconstruída como '5.6'
+      linha 495 EpsilonPiscium: [84 | 55 | 52.0 | -10 | 19 | 05/06/2026] -> [84 | 55 | 52.0 | -10 | 19 | 5.6]
+      linha 496 MuPiscium: nome da estrela 'Mu Piscium' -> 'MuPiscium' (espaços removidos)
+      linha 496 MuPiscium: Az(sec): célula convertida pelo Excel em data (12/07/2026) -> reconstruída como '12.7'
+      linha 496 MuPiscium: [88 | 45 | 12/07/2026 | -16 | 13 | 45.5] -> [88 | 45 | 12.7 | -16 | 13 | 45.5]
+      linha 497 NuPiscium: nome da estrela 'Nu Piscium' -> 'NuPiscium' (espaços removidos)
+      linha 497 NuPiscium: Az(sec): célula convertida pelo Excel em data (20/05/2026) -> reconstruída como '20.5'
+      linha 497 NuPiscium: Alt(sec): célula convertida pelo Excel em data (18/05/2026) -> reconstruída como '18.5'
+      linha 497 NuPiscium: [90 | 18 | 20/05/2026 | -18 | 41 | 18/05/2026] -> [90 | 18 | 20.5 | -18 | 41 | 18.5]
+      linha 498 XiPiscium: nome da estrela 'Xi Piscium' -> 'XiPiscium' (espaços removidos)
+      linha 498 XiPiscium: Az(sec): célula convertida pelo Excel em data (13/08/2026) -> reconstruída como '13.8'
+      linha 498 XiPiscium: [93 | 38 | 13/08/2026 | -20 | 49 | 55.3] -> [93 | 38 | 13.8 | -20 | 49 | 55.3]
+      linha 499 Alrescha: [94 | 48 | 43.1 | -22 | 41 | 54.6] -> [94 | 48 | 43.1 | -22 | 41 | 54.6]
+      linha 500 OmicronPiscium: nome da estrela 'Omicron Piscium' -> 'OmicronPiscium' (espaços removidos)
+      linha 500 OmicronPiscium: Alt(sec): célula convertida pelo Excel em data (10/03/2026) -> reconstruída como '10.3'
+      linha 500 OmicronPiscium: [86 | 53 | 40.9 | -20 | 43 | 10/03/2026] -> [86 | 53 | 40.9 | -20 | 43 | 10.3]
+      linha 501 EtaPiscium: nome da estrela 'Eta Piscium' -> 'EtaPiscium' (espaços removidos)
+      linha 501 EtaPiscium: [79 | 34 | 46.0 | -19 | 7 | 41.9] -> [79 | 34 | 46.0 | -19 | 7 | 41.9]
+      linha 502 PhiPiscium: nome da estrela 'Phi Piscium' -> 'PhiPiscium' (espaços removidos)
+      linha 502 PhiPiscium: [69 | 05 | 04.2 | -17 | 18 | 47.9] -> [69 | 05 | 04.2 | -17 | 18 | 47.9]
+      linha 503 SigmaPiscium: nome da estrela 'Sigma Piscium' -> 'SigmaPiscium' (espaços removidos)
+      linha 503 SigmaPiscium: [61 | 10 | 13.8 | -16 | 32 | 20.9] -> [61 | 10 | 13.8 | -16 | 32 | 20.9]
+      linha 504 UpsilonPiscium: nome da estrela 'Upsilon Piscium' -> 'UpsilonPiscium' (espaços removidos)
+      linha 504 UpsilonPiscium: [66 | 37 | 14.8 | -19 | 08 | 46.9] -> [66 | 37 | 14.8 | -19 | 08 | 46.9]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 383 GammaPiscium: [79 | 30 | 39.0 | 18 | 50 | 26.8] -> [79 | 30 | 39.0 | 18 | 50 | 26.8]
+      linha 384 KappaPiscium: [82 | 24 | 22.1 | 17 | 16 | 37.1] -> [82 | 24 | 22.1 | 17 | 16 | 37.1]
+      linha 385 LambdaPiscium: [83 | 13 | 44.5 | 13 | 33 | 41.7] -> [83 | 13 | 44.5 | 13 | 33 | 41.7]
+      linha 386 ThetaPiscium: [77 | 30 | 41.7 | 15 | 13 | 36.5] -> [77 | 30 | 41.7 | 15 | 13 | 36.5]
+      linha 387 IotaPiscium: [79 | 20 | 29.2 | 12 | 43 | 27.4] -> [79 | 20 | 29.2 | 12 | 43 | 27.4]
+      linha 388 OmegaPiscium: [79 | 51 | 41.7 | 07 | 49 | 13.9] -> [79 | 51 | 41.7 | 07 | 49 | 13.9]
+      linha 389 41Piscium: [80 | 23 | 25.5 | 02 | 32 | 18.7] -> [80 | 23 | 25.5 | 02 | 32 | 18.7]
+      linha 390 DeltaPiscium: [83 | 12 | 30.4 | -03 | 56 | 12.1] -> [83 | 12 | 30.4 | -03 | 56 | 12.1]
+      linha 391 EpsilonPiscium: [84 | 01 | 28.3 | -07 | 31 | 51.4] -> [84 | 01 | 28.3 | -07 | 31 | 51.4]
+      linha 392 MuPiscium: [87 | 49 | 36.3 | -13 | 25 | 49.1] -> [87 | 49 | 36.3 | -13 | 25 | 49.1]
+      linha 393 NuPiscium: [89 | 21 | 33.7 | -15 | 53 | 17.6] -> [89 | 21 | 33.7 | -15 | 53 | 17.6]
+      linha 394 XiPiscium: [92 | 38 | 03.2 | -18 | 02 | 09.5] -> [92 | 38 | 03.2 | -18 | 02 | 09.5]
+      linha 395 Alrescha: [93 | 46 | 52.5 | -19 | 54 | 22.1] -> [93 | 46 | 52.5 | -19 | 54 | 22.1]
+      linha 396 OmicronPiscium: [86 | 00 | 23.7 | -17 | 55 | 28.8] -> [86 | 00 | 23.7 | -17 | 55 | 28.8]
+      linha 397 EtaPiscium: [78 | 47 | 55.4 | -16 | 22 | 39.8] -> [78 | 47 | 55.4 | -16 | 22 | 39.8]
+      linha 398 PhiPiscium: [68 | 25 | 36.1 | -14 | 42 | 11.8] -> [68 | 25 | 36.1 | -14 | 42 | 11.8]
+      linha 399 SigmaPiscium: [60 | 35 | 41.4 | -14 | 05 | 33.5] -> [60 | 35 | 41.4 | -14 | 05 | 33.5]
+      linha 400 UpsilonPIscium: [66 | 02 | 03.2 | -16 | 34 | 53.9] -> [66 | 02 | 03.2 | -16 | 34 | 53.9]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 387 GammaPiscium: [78 | 21 | 52.0 | 21 | 35 | 16.9] -> [78 | 21 | 52.0 | 21 | 35 | 16.9]
+      linha 388 KappaPiscium: [81 | 19 | 25.3 | 20 | 02 | 50.7] -> [81 | 19 | 25.3 | 20 | 02 | 50.7]
+      linha 389 LambdaPiscium: [82 | 11 | 07.9 | 16 | 20 | 06.8] -> [82 | 11 | 07.9 | 16 | 20 | 06.8]
+      linha 390 ThetaPiscium: [76 | 22 | 29.0 | 17 | 57 | 07.7] -> [76 | 22 | 29.0 | 17 | 57 | 07.7]
+      linha 391 IotaPiscium: [78 | 15 | 23.3 | 15 | 27 | 59.7] -> [78 | 15 | 23.3 | 15 | 27 | 59.7]
+      linha 392 OmegaPiscium: [78 | 49 | 46.9 | 10 | 33 | 28.2] -> [78 | 49 | 46.9 | 10 | 33 | 28.2]
+      linha 393 41Piscium: [79 | 24 | 35.3 | 05 | 13 | 15.2] -> [79 | 24 | 35.3 | 05 | 13 | 15.2]
+      linha 394 DeltaPiscium: [82 | 16 | 33.9 | -00 | 37 | 23.3] -> [82 | 16 | 33.9 | -00 | 37 | 23.3]
+      linha 395 EpsilonPiscium: [83 | 06 | 33.4 | -04 | 42 | 36.1] -> [83 | 06 | 33.4 | -04 | 42 | 36.1]
+      linha 396 MuPiscium: [86 | 54 | 18.6 | -10 | 37 | 57.6] -> [86 | 54 | 18.6 | -10 | 37 | 57.6]
+      linha 397 NuPiscium: [88 | 25 | 27.6 | -13 | 05 | 17.5] -> [88 | 25 | 27.6 | -13 | 05 | 17.5]
+      linha 398 XiPiscium: [91 | 39 | 14.0 | -15 | 14 | 14.6] -> [91 | 39 | 14.0 | -15 | 14 | 14.6]
+      linha 399 Alrescha: [92 | 46 | 42.9 | -17 | 06 | 36.6] -> [92 | 46 | 42.9 | -17 | 06 | 36.6]
+      linha 400 OmicronPiscium: [85 | 07 | 18.6 | -15 | 07 | 56.9] -> [85 | 07 | 18.6 | -15 | 07 | 56.9]
+      linha 401 EtaPiscium: [78 | 00 | 02.3 | -13 | 38 | 03.5] -> [78 | 00 | 02.3 | -13 | 38 | 03.5]
+      linha 402 PhiPiscium: [67 | 43 | 36.7 | -12 | 06 | 18.3] -> [67 | 43 | 36.7 | -12 | 06 | 18.3]
+      linha 403 SigmaPiscium: [59 | 57 | 47.3 | -11 | 39 | 37.0] -> [59 | 57 | 47.3 | -11 | 39 | 37.0]
+      linha 404 UpsilonPIscium: [65 | 24 | 01.4 | -14 | 01 | 43.3] -> [65 | 24 | 01.4 | -14 | 01 | 43.3]
