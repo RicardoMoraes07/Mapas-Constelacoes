@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+BetaPictoris	22/07/2026	-90	-90	-90	-90	-90	-90
+GammaPictoris	22/07/2026	-90	-90	-90	-90	-90	-90
+AlphaPictoris	22/07/2026	-90	-90	-90	-90	-90	-90

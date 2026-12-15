@@ -1,0 +1,109 @@
+LOG DA CONSTELAÇÃO: Pictor
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Pictor   |   Arquivos gerados: 31  (12 com dados da planilha, 19 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Pictor' (36 linhas)  -> padronizado como 'Pictor' / pasta 'Pictor'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   09/08/2026  (08-09-26.txt) — aba '09082026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   12/08/2026  (08-12-26.txt) — aba '12082026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   15/08/2026  (08-15-26.txt) — aba '15082026- Concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   21/08/2026  (08-21-26.txt) — aba '21082026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   24/08/2026  (08-24-26.txt) — aba '24082026 - Concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   27/08/2026  (08-27-26.txt) — aba '27082026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+   30/08/2026  (08-30-26.txt) — aba '30082026 - concluído' não contém Pictor. Lista de estrelas copiada do dia 04/07/2026: BetaPictoris, GammaPictoris, AlphaPictoris
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   Nada encontrado — o mesmo conjunto de estrelas em todos os dias.
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [10/06/2026] aba '10062026 - concluído'
+      - linha 216 BetaPictoris: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+   [16/06/2026] aba '16062026 - Concluído'
+      - linha 313 GammaPictoris: Alt(deg) = '-0' — o sinal negativo se perde na conversão numérica (float('-0') = 0), altitude ficará positiva no cálculo
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [01/06/2026] aba '01062026-Concluido' -> 06-01-26.txt
+      linha 216 BetaPictoris: [216° | 46' | 41.8" | 3 | 54' | 08.4"] -> [216 | 46 | 41.8 | 3 | 54 | 08.4]
+      linha 217 GammaPictoris: [212° | 17' | 31.8" | 6 | 19' | 46.5"] -> [212 | 17 | 31.8 | 6 | 19 | 46.5]
+      linha 218 AlphaPictoris: [209° | 04' | 49.2" | 15 | 08' | 38.0"] -> [209 | 04 | 49.2 | 15 | 08 | 38.0]
+   [04/06/2026] aba '04062026-Concluído' -> 06-04-26.txt
+      linha 335 AlphaPictoris: [208° | 45' | 41.6" | 13° | 47' | 39.6"] -> [208 | 45 | 41.6 | 13 | 47 | 39.6]
+      linha 336 GammaPictoris: [211° | 34' | 14.1" | 04° | 52' | 40.9"] -> [211 | 34 | 14.1 | 04 | 52 | 40.9]
+      linha 337 BetaPictoris: [215° | 56' | 34.8" | 02° | 19' | 02.3"] -> [215 | 56 | 34.8 | 02 | 19 | 02.3]
+   [07/06/2026] aba '07062026 - Concluído' -> 06-07-26.txt
+      linha 318 AlphaPictoris: Az(sec): célula convertida pelo Excel em data (20/04/2026) -> reconstruída como '20.4'
+      linha 318 AlphaPictoris: Alt(sec): célula convertida pelo Excel em data (10/07/2026) -> reconstruída como '10.7'
+      linha 318 AlphaPictoris: [208 | 24 | 20/04/2026 | 12 | 29 | 10/07/2026] -> [208 | 24 | 20.4 | 12 | 29 | 10.7]
+      linha 319 GammaPictoris: Alt(sec): célula convertida pelo Excel em data (27/04/2026) -> reconstruída como '27.4'
+      linha 319 GammaPictoris: [210 | 50 | 57.2 | 3 | 30 | 27/04/2026] -> [210 | 50 | 57.2 | 3 | 30 | 27.4]
+      linha 320 BetaPictoris: [215 | 6 | 54.5 | 0 | 52 | 45.6] -> [215 | 6 | 54.5 | 0 | 52 | 45.6]
+   [10/06/2026] aba '10062026 - concluído' -> 06-10-26.txt
+      linha 216 BetaPictoris: [214° | 04' | 47.1" | -00° | 30' | 39.2"] -> [214 | 04 | 47.1 | -00 | 30 | 39.2]
+      linha 217 GammaPictoris: [209° | 56' | 54.0" | 02° | 08' | 00.7"] -> [209 | 56 | 54.0 | 02 | 08 | 00.7]
+      linha 218 AlphaPictoris: [207° | 56' | 51.2" | 11° | 08' | 51.1"] -> [207 | 56 | 51.2 | 11 | 08 | 51.1]
+   [13/06/2026] aba '13062026 - Concluído' -> 06-13-26.txt
+      linha 248 BetaPictoris: [213° | 03' | 06.7" | -02° | 07' | 20.2"] -> [213 | 03 | 06.7 | -02 | 07 | 20.2]
+      linha 249 GammaPictoris: [209° | 02' | 56.1" | 00° | 52' | 36.4"] -> [209 | 02 | 56.1 | 00 | 52 | 36.4]
+      linha 250 AlphaPictoris: [207° | 27' | 17.1" | 09° | 51' | 16.4"] -> [207 | 27 | 17.1 | 09 | 51 | 16.4]
+   [16/06/2026] aba '16062026 - Concluído' -> 06-16-26.txt
+      linha 312 AlphaPictoris: [206 | 54 | 22.6 | 08 | 29 | 07.7] -> [206 | 54 | 22.6 | 08 | 29 | 07.7]
+      linha 313 GammaPictoris: [208 | 05 | 29.8 | -00 | 52 | 14.8] -> [208 | 05 | 29.8 | -00 | 52 | 14.8]
+      linha 314 BetaPictoris: [211 | 57 | 35.8 | -04 | 13 | 21.4] -> [211 | 57 | 35.8 | -04 | 13 | 21.4]
+   [19/06/2026] aba '19062026 - concluído' -> 06-19-26.txt
+      linha 185 BetaPictoris: [210° | 48' | 14.8" | -05° | 40' | 53.0"] -> [210 | 48 | 14.8 | -05 | 40 | 53.0]
+      linha 186 GammaPictoris: [207° | 04' | 37.6" | -01° | 27' | 19.2"] -> [207 | 04 | 37.6 | -01 | 27 | 19.2]
+      linha 187 AlphaPictoris: [206° | 18' | 11.9" | 07° | 20' | 52.5"] -> [206 | 18 | 11.9 | 07 | 20 | 52.5]
+   [22/06/2026] aba '22062026- Concluído' -> 06-22-26.txt
+      linha 240 BetaPictoris: [209 | 35 | 4.3 | -7 | 5 | 25.0] -> [209 | 35 | 4.3 | -7 | 5 | 25.0]
+      linha 241 GammaPictoris: Az(sec): célula convertida pelo Excel em data (22/03/2026) -> reconstruída como '22.3'
+      linha 241 GammaPictoris: Alt(sec): célula convertida pelo Excel em data (11/02/2026) -> reconstruída como '11.2'
+      linha 241 GammaPictoris: [206 | 0 | 22/03/2026 | -3 | 25 | 11/02/2026] -> [206 | 0 | 22.3 | -3 | 25 | 11.2]
+      linha 242 AlphaPictoris: [205 | 38 | 48.5 | 6 | 0 | 14.0] -> [205 | 38 | 48.5 | 6 | 0 | 14.0]
+   [25/06/2026] aba '25062026 - concluido' -> 06-25-26.txt
+      linha 314 BetaPictoris: [208 | 18 | 05.2 | -08 | 26 | 45.3] -> [208 | 18 | 05.2 | -08 | 26 | 45.3]
+      linha 315 GammaPictoris: [204 | 52 | 46.8 | -04 | 34 | 22.7] -> [204 | 52 | 46.8 | -04 | 34 | 22.7]
+      linha 316 AlphaPictoris: [204 | 56 | 15.9 | 04 | 57 | 10.5] -> [204 | 56 | 15.9 | 04 | 57 | 10.5]
+   [28/06/2026] aba '28062026 - concluído' -> 06-28-26.txt
+      linha 178 BetaPictoris: Az(sec): célula convertida pelo Excel em data (19/07/2026) -> reconstruída como '19.7'
+      linha 178 BetaPictoris: [206 | 57 | 19/07/2026 | -9 | 44 | 42] -> [206 | 57 | 19.7 | -9 | 44 | 42]
+      linha 179 GammaPictoris: [203 | 41 | 55.2 | -5 | 46 | 32.3] -> [203 | 41 | 55.2 | -5 | 46 | 32.3]
+      linha 180 AlphaPictoris: [204 | 10 | 38.1 | 3 | 50 | 23.0] -> [204 | 10 | 38.1 | 3 | 50 | 23.0]
+   [01/07/2026] aba '01072026- Concluído' -> 07-01-26.txt
+      linha 370 BetaPictoris: [205 | 32 | 50.4 | -10 | 59 | 2.9] -> [205 | 32 | 50.4 | -10 | 59 | 2.9]
+      linha 371 GammaPictoris: Alt(sec): célula convertida pelo Excel em data (26/03/2026) -> reconstruída como '26.3'
+      linha 371 GammaPictoris: [202 | 27 | 51.7 | -6 | 52 | 26/03/2026] -> [202 | 27 | 51.7 | -6 | 52 | 26.3]
+      linha 372 AlphaPictoris: [203 | 21 | 59.1 | 2 | 30 | 48.4] -> [203 | 21 | 59.1 | 2 | 30 | 48.4]
+   [04/07/2026] aba '04072026 - Concluído' -> 07-04-26.txt
+      linha 177 BetaPictoris: [204 | 4 | 41.2 | -12 | 9 | 35.3] -> [204 | 4 | 41.2 | -12 | 9 | 35.3]
+      linha 178 GammaPictoris: [201 | 10 | 41.7 | -7 | 54 | 55.3] -> [201 | 10 | 41.7 | -7 | 54 | 55.3]
+      linha 179 AlphaPictoris: [202 | 30 | 23.0 | 1 | 44 | 11.0] -> [202 | 30 | 23.0 | 1 | 44 | 11.0]

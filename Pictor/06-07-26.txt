@@ -1,0 +1,4 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+AlphaPictoris	07/06/2026	208	24	20.4	12	29	10.7
+GammaPictoris	07/06/2026	210	50	57.2	3	30	27.4
+BetaPictoris	07/06/2026	215	6	54.5	0	52	45.6
