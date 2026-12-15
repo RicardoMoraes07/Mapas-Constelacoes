@@ -1,0 +1,109 @@
+LOG DA CONSTELAÇÃO: Lacerta
+Gerado em 14/11/2026 a partir de 'Diário de Observação - Junho.xlsx' (abas de 01/06/2026 a 30/08/2026)
+Pasta: Lacerta   |   Arquivos gerados: 31  (7 com dados da planilha, 24 sem registro -> preenchidos com -90)
+Nome(s) da constelação na planilha: 'Lacerta' (36 linhas), 'Lacerta ' (6 linhas)  -> padronizado como 'Lacerta' / pasta 'Lacerta'
+
+==============================================================================
+1. DIAS EM QUE A CONSTELAÇÃO NÃO APARECE NA PLANILHA (arquivo criado com -90)
+==============================================================================
+   01/06/2026  (06-01-26.txt) — aba '01062026-Concluido' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   04/06/2026  (06-04-26.txt) — aba '04062026-Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   07/06/2026  (06-07-26.txt) — aba '07062026 - Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   10/06/2026  (06-10-26.txt) — aba '10062026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   13/06/2026  (06-13-26.txt) — aba '13062026 - Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   16/06/2026  (06-16-26.txt) — aba '16062026 - Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   19/06/2026  (06-19-26.txt) — aba '19062026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   22/06/2026  (06-22-26.txt) — aba '22062026- Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   25/06/2026  (06-25-26.txt) — aba '25062026 - concluido' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   28/06/2026  (06-28-26.txt) — aba '28062026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   01/07/2026  (07-01-26.txt) — aba '01072026- Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   04/07/2026  (07-04-26.txt) — aba '04072026 - Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   07/07/2026  (07-07-26.txt) — aba '07072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   10/07/2026  (07-10-26.txt) — aba '10072026- concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   13/07/2026  (07-13-26.txt) — aba '13072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   16/07/2026  (07-16-26.txt) — aba '16072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   19/07/2026  (07-19-26.txt) — aba '19072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   22/07/2026  (07-22-26.txt) — aba '22072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   25/07/2026  (07-25-26.txt) — aba '25072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   28/07/2026  (07-28-26.txt) — aba '28072026- Concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   31/07/2026  (07-31-26.txt) — aba '31072026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   03/08/2026  (08-03-26.txt) — aba '03082026-concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   06/08/2026  (08-06-26.txt) — aba '06082026 - concluído' não contém Lacerta. Lista de estrelas copiada do dia 09/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+   18/08/2026  (08-18-26.txt) — aba '18082026 - Concluído' não contém Lacerta. Lista de estrelas copiada do dia 15/08/2026: 1Lacertae, 6Lacertae, 5Lacertae, 4Lacertae, BetaLacertae, AlphaLacertae
+
+==============================================================================
+2. POSSÍVEIS INCONSISTÊNCIAS NOS DADOS (verificar na planilha)
+==============================================================================
+2.1 Nomes de estrelas
+   Nada encontrado.
+
+2.2 Estrelas que não aparecem em todos os dias observados
+   Nada encontrado — o mesmo conjunto de estrelas em todos os dias.
+
+2.3 Dias com coordenadas idênticas a outro dia (possível cópia/colagem de dados)
+   Nada encontrado.
+
+2.4 Problemas por dia
+   [15/08/2026] aba '15082026- Concluído'
+      - linha 153 4Lacertae: Alt(sec): segundos com 2 casas decimais ('02.20') — esperado 1
+      - linha 154 BetaLacertae: Alt(sec): segundos com 2 casas decimais ('06.70') — esperado 1
+
+==============================================================================
+3. ALTERAÇÕES REALIZADAS
+==============================================================================
+Regras aplicadas a todos os valores: removidos os símbolos ° º ' " '' ; vírgula decimal trocada por ponto;
+segundos no formato XX.0X corrigidos para XX.X; espaços removidos dos nomes das estrelas;
+valores que o Excel havia convertido em data (ex.: 30.5 -> 30/mai) reconstruídos como DIA.MÊS (ex.: 30.5);
+data de cada linha = data da aba. Abaixo, cada linha no formato [valores originais] -> [valores gravados].
+
+   [09/08/2026] aba '09082026 - concluído' -> 08-09-26.txt
+      linha 245 1Lacertae: [48 | 24 | 49.7 | 02 | 43 | 31.6] -> [48 | 24 | 49.7 | 02 | 43 | 31.6]
+      linha 246 6Lacertae: [44 | 42 | 21.4 | -01 | 38 | 07.2] -> [44 | 42 | 21.4 | -01 | 38 | 07.2]
+      linha 247 5Lacertae: [40 | 26 | 08.3 | -03 | 47 | 02.1] -> [40 | 26 | 08.3 | -03 | 47 | 02.1]
+      linha 248 4Lacertae: [38 | 28 | 38.3 | -03 | 44 | 24.6] -> [38 | 28 | 38.3 | -03 | 44 | 24.6]
+      linha 249 BetaLacertae: [35 | 54 | 11.0 | 04 | 54 | 36.6] -> [35 | 54 | 11.0 | 04 | 54 | 36.6]
+      linha 250 AlphaLacertae: [38 | 10 | 48.1 | -05 | 14 | 43.5] -> [38 | 10 | 48.1 | -05 | 14 | 43.5]
+   [12/08/2026] aba '12082026 - concluído' -> 08-12-26.txt
+      linha 530 1Lacertae: [47 | 19 | 50.2 | 04 | 44 | 45.9] -> [47 | 19 | 50.2 | 04 | 44 | 45.9]
+      linha 531 6Lacertae: [43 | 47 | 21.3 | 00 | 11 | 50.3] -> [43 | 47 | 21.3 | 00 | 11 | 50.3]
+      linha 532 5Lacertae: [39 | 35 | 24.5 | -01 | 27 | 24.6] -> [39 | 35 | 24.5 | -01 | 27 | 24.6]
+      linha 533 4Lacertae: [37 | 38 | 06.4 | -01 | 30 | 07.6] -> [37 | 38 | 06.4 | -01 | 30 | 07.6]
+      linha 534 BetaLacertae: [35 | 06 | 28.6 | -02 | 55 | 10.1] -> [35 | 06 | 28.6 | -02 | 55 | 10.1]
+      linha 535 AlphaLacertae: [37 | 23 | 28.4 | -03 | 13 | 46.7] -> [37 | 23 | 28.4 | -03 | 13 | 46.7]
+   [15/08/2026] aba '15082026- Concluído' -> 08-15-26.txt
+      linha 150 1Lacertae: Alt(sec): célula convertida pelo Excel em data (19/06/2026) -> reconstruída como '19.6'
+      linha 150 1Lacertae: [46 | 12 | 40.5 | 6 | 37 | 19/06/2026] -> [46 | 12 | 40.5 | 6 | 37 | 19.6]
+      linha 151 6Lacertae: [42 | 49 | 47.6 | 1 | 36 | 33.4] -> [42 | 49 | 47.6 | 1 | 36 | 33.4]
+      linha 152 5Lacertae: [38 | 42 | 00.5 | 0 | 23 | 12.0] -> [38 | 42 | 00.5 | 0 | 23 | 12.0]
+      linha 153 4Lacertae: [36 | 44 | 57.8 | 0 | 30 | 02.20] -> [36 | 44 | 57.8 | 0 | 30 | 02.20]
+      linha 154 BetaLacertae: [34 | 16 | 09.0 | -1 | 42 | 06.70] -> [34 | 16 | 09.0 | -1 | 42 | 06.70]
+      linha 155 AlphaLacertae: Az(sec): célula convertida pelo Excel em data (24/01/2026) -> reconstruída como '24.1'
+      linha 155 AlphaLacertae: [36 | 33 | 24/01/2026 | -1 | 50 | 40.7] -> [36 | 33 | 24.1 | -1 | 50 | 40.7]
+   [21/08/2026] aba '21082026 - concluído' -> 08-21-26.txt
+      linha 235 1Lacertae: [43 | 42 | 42.8 | 10 | 39 | 54.8] -> [43 | 42 | 42.8 | 10 | 39 | 54.8]
+      linha 236 6Lacertae: [40 | 40 | 35.6 | 05 | 29 | 26.5] -> [40 | 40 | 35.6 | 05 | 29 | 26.5]
+      linha 237 5Lacertae: [36 | 41 | 52.9 | 03 | 15 | 39.6] -> [36 | 41 | 52.9 | 03 | 15 | 39.6]
+      linha 238 4Lacertae: [34 | 45 | 34.9 | 03 | 00 | 24.8] -> [34 | 45 | 34.9 | 03 | 00 | 24.8]
+      linha 239 BetaLacertae: [32 | 22 | 58.9 | 01 | 41 | 53.0] -> [32 | 22 | 58.9 | 01 | 41 | 53.0]
+      linha 240 AlphaLacertae: [34 | 40 | 27.1 | 01 | 44 | 11.0] -> [34 | 40 | 27.1 | 01 | 44 | 11.0]
+   [24/08/2026] aba '24082026 - Concluído' -> 08-24-26.txt
+      linha 232 1Lacertae: [42 | 20 | 41.9 | 12 | 33 | 47.3] -> [42 | 20 | 41.9 | 12 | 33 | 47.3]
+      linha 233 6Lacertae: [39 | 29 | 35.5 | 07 | 15 | 40.3] -> [39 | 29 | 35.5 | 07 | 15 | 40.3]
+      linha 234 5Lacertae: [35 | 35 | 46.3 | 04 | 51 | 19.9] -> [35 | 35 | 46.3 | 04 | 51 | 19.9]
+      linha 235 4Lacertae: [33 | 39 | 59.7 | 04 | 31 | 16.6] -> [33 | 39 | 59.7 | 04 | 31 | 16.6]
+      linha 236 BetaLacertae: [31 | 20 | 46.1 | 03 | 04 | 56.4] -> [31 | 20 | 46.1 | 03 | 04 | 56.4]
+      linha 237 AlphaLacertae: [33 | 38 | 09.6 | 03 | 12 | 42.6] -> [33 | 38 | 09.6 | 03 | 12 | 42.6]
+   [27/08/2026] aba '27082026 - concluído' -> 08-27-26.txt
+      linha 284 1Lacertae: [40 | 53 | 46.3 | 14 | 24 | 30.8] -> [40 | 53 | 46.3 | 14 | 24 | 30.8]
+      linha 285 6Lacertae: [38 | 14 | 12.3 | 08 | 59 | 20.3] -> [38 | 14 | 12.3 | 08 | 59 | 20.3]
+      linha 286 5Lacertae: [34 | 25 | 35.1 | 06 | 24 | 59.8] -> [34 | 25 | 35.1 | 06 | 24 | 59.8]
+      linha 287 4Lacertae: [32 | 30 | 27.1 | 06 | 00 | 07.0] -> [32 | 30 | 27.1 | 06 | 00 | 07.0]
+      linha 288 BetaLacertae: [30 | 14 | 48.7 | 04 | 26 | 50.5] -> [30 | 14 | 48.7 | 04 | 26 | 50.5]
+      linha 289 AlphaLacertae: [32 | 31 | 58.3 | 04 | 40 | 19.2] -> [32 | 31 | 58.3 | 04 | 40 | 19.2]
+   [30/08/2026] aba '30082026 - concluído' -> 08-30-26.txt
+      linha 288 1Lacertae: [39 | 21 | 46.6 | 16 | 12 | 48.4] -> [39 | 21 | 46.6 | 16 | 12 | 48.4]
+      linha 289 6Lacertae: [36 | 54 | 21.2 | 10 | 41 | 33.2] -> [36 | 54 | 21.2 | 10 | 41 | 33.2]
+      linha 290 5Lacertae: [33 | 11 | 17.8 | 07 | 57 | 58.9] -> [33 | 11 | 17.8 | 07 | 57 | 58.9]
+      linha 291 4Lacertae: [31 | 16 | 56.9 | 07 | 28 | 21.8] -> [31 | 16 | 56.9 | 07 | 28 | 21.8]
+      linha 292 BetaLacertae: [29 | 05 | 07.8 | 05 | 49 | 06.6] -> [29 | 05 | 07.8 | 05 | 49 | 06.6]
+      linha 293 AlphaLacertae: [31 | 21 | 53.5 | 06 | 08 | 19.0] -> [31 | 21 | 53.5 | 06 | 08 | 19.0]

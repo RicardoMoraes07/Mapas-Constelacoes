@@ -1,0 +1,7 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+1Lacertae	15/08/2026	46	12	40.5	6	37	19.6
+6Lacertae	15/08/2026	42	49	47.6	1	36	33.4
+5Lacertae	15/08/2026	38	42	00.5	0	23	12.0
+4Lacertae	15/08/2026	36	44	57.8	0	30	02.20
+BetaLacertae	15/08/2026	34	16	09.0	-1	42	06.70
+AlphaLacertae	15/08/2026	36	33	24.1	-1	50	40.7

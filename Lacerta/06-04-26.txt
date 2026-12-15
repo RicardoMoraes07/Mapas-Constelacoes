@@ -1,0 +1,7 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+1Lacertae	04/06/2026	-90	-90	-90	-90	-90	-90
+6Lacertae	04/06/2026	-90	-90	-90	-90	-90	-90
+5Lacertae	04/06/2026	-90	-90	-90	-90	-90	-90
+4Lacertae	04/06/2026	-90	-90	-90	-90	-90	-90
+BetaLacertae	04/06/2026	-90	-90	-90	-90	-90	-90
+AlphaLacertae	04/06/2026	-90	-90	-90	-90	-90	-90
