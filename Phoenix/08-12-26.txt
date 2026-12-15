@@ -1,0 +1,9 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Ankaa	12/08/2026	133	04	15.6	04	54	45.6
+EpsilonPhoenicis	12/08/2026	135	19	01.9	08	51	19.4
+KappaPhoenicis	12/08/2026	134	21	00.6	05	24	24.0
+GammaPhoenicis	12/08/2026	139	00	33.2	-04	59	48.0
+BetaPhoenicis	12/08/2026	140	00	29.4	00	33	23.3
+ZetaPhoenicis	12/08/2026	147	43	12.5	03	57	44.5
+DeltaPhoenicis	12/08/2026	144	09	31.5	-01	41	17.7
+PsiPhoenicis	12/08/2026	144	01	06.1	-07	02	10.5

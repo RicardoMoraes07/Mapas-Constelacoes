@@ -1,0 +1,9 @@
+Star    Data    Az(deg)    Az(min)    Az(sec)    Alt(deg)    Alt(min)    Alt(sec)
+Ankaa	13/07/2026	-90	-90	-90	-90	-90	-90
+EpsilonPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90
+KappaPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90
+GammaPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90
+BetaPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90
+ZetaPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90
+DeltaPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90
+PsiPhoenicis	13/07/2026	-90	-90	-90	-90	-90	-90

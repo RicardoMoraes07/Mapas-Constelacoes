@@ -1,0 +1,7 @@
+CORREÇÕES DE COORDENADAS — Phoenix
+Referência: Stellarium Web, Nova Venécia (lat 18°42'49" S, long 40°22'41" O), sempre às 20:00 (UTC-3).
+Revisão feita em 15/11/2026. Formato: ARQUIVO | ESTRELA | DADO ANTERIOR (Az° ' " / Alt° ' ") -> DADO NOVO | MOTIVO
+
+08-15-26.txt | DeltaPhoenicis | 143 8 58.4 / 0 42 21.6 -> 143 08 58.4 / -0 07 04.9 | desvio de 0.8° em relação ao Stellarium
+
+Total: 1 linha(s) corrigida(s) em 1 arquivo(s).
